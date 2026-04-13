@@ -1,0 +1,24 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "other",
+      "accession": "https://meps.ahrq.gov/mepsweb/survey_comp/survey.jsp",
+      "success": true,
+      "file_count": 1,
+      "size_bytes": 83155,
+      "error": "",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp",
+      "success": true,
+      "file_count": 1,
+      "size_bytes": 40387,
+      "error": "",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

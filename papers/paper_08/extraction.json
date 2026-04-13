@@ -1,0 +1,54 @@
+{
+  "data_references": [
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": null,
+      "description": "publicly available dataset of ~200,000 Mtb whole genome sequences",
+      "is_primary": true
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "clade_identification",
+      "type": "claim",
+      "description": "identification of a clade of 1604 drug-resistant Mtb sequences harboring conserved resistance-conferring mutations",
+      "value": "1604 sequences",
+      "is_primary": true
+    },
+    {
+      "result_id": "origin_inference",
+      "type": "claim",
+      "description": "Russian Federation identified as the most likely country of origin for this clade",
+      "value": null,
+      "is_primary": true
+    },
+    {
+      "result_id": "expansion_rate",
+      "type": "claim",
+      "description": "this clade is expanding more rapidly than comparable clades of lineage 4.2.1/Ural",
+      "value": null,
+      "is_primary": true
+    }
+  ],
+  "methods_summary": {
+    "study_design": "phylogeographic analysis",
+    "sample_size": "~200,000 Mtb whole genome sequences, with 1604 drug-resistant sequences in the focal clade",
+    "analysis_pipeline": "search publicly available dataset for strains related to MDR clade from Moldova, characterize drug-resistant sequences, infer phylogeographic patterns and migration events",
+    "statistical_methods": [],
+    "software_tools": []
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [],
+    "key_packages": [],
+    "containerization": null,
+    "workflow_manager": null
+  },
+  "data_availability_statement": null,
+  "code_availability_statement": null,
+  "text_source": "abstract_only",
+  "text_length": 2239,
+  "raw_text_available": false
+}

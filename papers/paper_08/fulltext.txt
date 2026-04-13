@@ -1,0 +1,808 @@
+
+=== PAGE 1 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+https://doi.org/10.1038/s41467-026-71193-6
+Received: 21 August 2025
+Accepted: 16 March 2026
+Cite this article as: Chitwood, M.H.,
+Rancu, I., Song, Y. et al. The global
+phylogeography of rapidly
+expanding multidrug resistant Ural
+lineage 4.2 Mycobacterium
+tuberculosis. Nat Commun (2026).
+https://doi.org/10.1038/
+s41467-026-71193-6
+Melanie H. Chitwood, Isabel Rancu, Yexuan Song, Barney I. Potter, Yi Ting Chew, Nelly
+Ciobanu, Valeriu Crudu, Caroline Colijn, Ted Cohen & Benjamin Sobkowiak
+We are providing an unedited version of this manuscript to give early access to its
+findings. Before final publication, the manuscript will undergo further editing. Please
+note there may be errors present which affect the content, and all legal disclaimers
+apply.
+If this paper is publishing under a Transparent Peer Review model then Peer
+Review reports will publish with the final article.
+© The Author(s) 2026. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source,
+provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included
+in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative
+Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission
+directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+Nature Communications
+Article in Press
+The global phylogeography of rapidly expanding
+multidrug resistant Ural lineage 4.2 Mycobacterium
+tuberculosis
+
+
+=== PAGE 2 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Title: The global phylogeography of rapidly expanding multidrug resistant Ural lineage 4.2 
+Mycobacterium tuberculosis  
+ 
+Authors: Melanie H. Chitwood1, Isabel Rancu1, Yexuan Song2, Barney I. Potter1, Yi Ting 
+Chew1, Nelly Ciobanu3, Valeriu Crudu3, Caroline Colijn2, Ted Cohen1*, Benjamin Sobkowiak1,4* 
+ 
+Affiliations 
+1. Department of Epidemiology of Microbial Diseases, Yale School of Public Health, 60 
+College St New Haven, Conn., USA 
+2. Department of Mathematics, Simon Fraser University, 8888 University Drive, Burnaby, 
+BC, Canada 
+3. Phthisiopneumology Institute, Strada Constantin Vârnav 13, Chisinau, Republic of 
+Moldova 
+4. Department of Infection, Immunity and Inflammation, University College London, 30 
+Guilford St, London, UK 
+* These authors contributed equally 
+ 
+Corresponding Authors: Melanie H. Chitwood (melanie.chitwood@yale.edu) and Ted Cohen 
+(theodore.cohen@yale.edu)  
+ 
+Word count: abstract 150; main text 2334 (excluding abstract, online methods, and figure 
+legends)  
+ 
+Key words: tuberculosis, phylogeography, antimicrobial resistance 
+ 
+
+
+=== PAGE 3 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Abstract  
+ 
+Multidrug resistant tuberculosis (MDR-TB) epidemics are sustained by transmission of 
+reproductively fit MDR M. tuberculosis (Mtb) strains. We search a large publicly available 
+dataset of ~200,000 Mtb whole genome sequences to identify strains related to a highly 
+successful MDR clade circulating in Moldova belonging to lineage 4.2.1/Ural. We characterize a 
+clade of 1604 drug-resistant Mtb sequences harboring conserved resistance-conferring mutations. 
+We identify the Russian Federation as the most likely country of origin for this clade and infer 
+several independent migration events from Russia and Moldova to other European and Asian 
+countries. We estimate that this clade is expanding more rapidly than comparable clades of 
+lineage 4.2.1/Ural. The broad dispersal of this highly successful clade is an urgent global health 
+threat. Genomic surveillance is essential to track the evolution and spread of this and other 
+strains of concern. 
+ 
+
+
+=== PAGE 4 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Introduction  
+ 
+Multidrug resistant tuberculosis (MDR-TB) is an emerging global health challenge for TB 
+elimination efforts. While drug resistance-conferring mutations can arise over the course of 
+treatment, transmission of drug-resistant Mycobacterium tuberculosis (Mtb) strains sustains 
+MDR-TB epidemics in high burden settings.(1) Several recent studies have highlighted the role of 
+MDR Mtb transmission in the Russian Federation and former Soviet Republics,(2-5) where, in 
+some settings, over 40% of new TB cases have a drug-resistant phenotype.(6) Of the ten human-
+adapted Mtb lineages, lineages 2 and 4 are the most strongly associated with MDR phenotypes, 
+and the dominant multidrug resistant strains within local epidemics often have lineage 2 or 4 
+backgrounds.(7) Lineage 4 is genetically diverse and geographically widespread, supporting both 
+globally represented “generalist” strains and geographically restricted “specialist” strains.(8) The 
+lineage 4.2.1/Ural has been described as an “intermediate” strain; strains belonging to this 
+sublineage have been identified in eastern European, central Asian(8, 9), and east African 
+countries,(8) and may have the potential to spread widely.    
+ 
+Several recent studies have described a highly successful strain of MDR lineage 4.2.1/Ural Mtb. 
+A study of lineage 4.2.1/Ural Mtb in eastern Europe identified an epidemic clone resistant to 
+rifampin, isoniazid and kanamycin that had reached epidemic proportions in the Republic of 
+Moldova within the last 25 years.(10) A study in the Moldovan capital of Chisinau described a 
+similar MDR lineage 4.2.1/Ural strain that emerged in the 1990s and underwent significant 
+expansion over the same time period.(11) Most recently, a country-wide Mtb phylogeographic 
+analysis identified a large clade of the same Ural strain with evidence of high levels of 
+transmission throughout Moldova.(2, 12) This strain was estimated to have an effective 
+reproduction number twice that of drug-susceptible lineage 4.2.1/Ural strains, and appeared to be 
+expanding more rapidly than lineage 2 MDR strains in Moldova.(13) Global data suggest that the 
+emergence of multidrug resistant lineage 4 strains is a local phenomenon, with limited evidence 
+of migration of resistant strains across borders.(14) However, some Ural MDR-TB strains isolated 
+in the Republic of Georgia(4) appear to be genetically similar to the rapidly spreading Ural MDR-
+TB strains in Moldova(13), suggesting there may be more widespread dispersal of this lineage.  
+ 
+In this study, we constructed a global dataset of approximately 200,000 Mtb whole genome 
+sequences available from public databases to assess the prevalence of lineage 4.2.1/Ural strains 
+and identify strains genetically similar to the highly successful lineage circulating in the 
+Republic of Moldova. Using genomic epidemiological analyses, we described the geographic 
+spread, relative transmission fitness, and evolutionary history of this strain.  
+ 
+Results 
+ 
+Identification and global dispersion of lineage 4.2/Ural sequences 
+We analyzed 5909 Mtb whole genome sequences classified as lineage 4.2.1/Ural strains that were 
+downloaded from the European Nucleotide Archive (ENA) (Supplementary Figure 1). The 
+country of origin was available for 5440 sequences (92%) and the date of specimen collection 
+was available for 4062 sequences (69%). The completeness of date information varied: 1373 
+(23%) had complete dates, 2452 (41%) had partial dates, and 237 (4%) had a range of possible 
+collection years. The oldest included sample was collected in 1994, and the newest included 
+
+
+=== PAGE 5 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+sample was collected in 2023. We identified sequences from 61 countries across 6 continents 
+(Figure 1). The countries with the largest share of lineage 4.2.1/Ural sequences were the 
+Republic of Moldova (1546; 26%) and the Republic of Georgia (602; 10%). Notably, for several 
+European countries, we did not identify any lineage 4.2.1/Ural sequences in publicly available 
+datasets.  
+ 
+Identification and dispersion of lineage 4.2.1.2  
+We inferred a maximum-likelihood phylogeny (Supplementary Figure 2) and subsequently 
+constructed a time-calibrated phylogeny by time-scaling branches using sampling dates. We 
+identified a large clade (n = 1604) of MDR Mtb sequences that harbored clade-defining 
+mutations (70 SNPs and 5 small insertions and deletions indels)(13) and were genetically similar 
+to the previously identified MDR Mtb strain in Moldova(2, 10, 11, 13) (Figure 2). Strains with this 
+genetic background have previously been called Ural Clade C,(10) multidrug resistant outbreak 
+strain,(11) Ural Clade 1,(2) and Ural_A.(13) The divergence of this clade from other Ural 4.2.1 
+strains may constitute its designation as a novel sub-lineage (e.g., lineage 4.2.1.2). Of the 70 
+clade-defining SNPs previously identified,(13) there were 28 synonymous SNPs found outside of 
+drug resistance determining loci and PE/PPE gene families that may be incorporated into 
+existing SNP barcoding schemes (Supplemental Table 1).(15) We therefore refer to this clade as 
+lineage 4.2.1.2.  
+ 
+All lineage 4.2.1.2 isolates had mutations associated with isoniazid (INH) resistance. 
+Additionally, 1528 (95%) also carried mutations associated with rifampin (RIF) resistance and 
+thus were MDR; this group included 399 pre-extensively drug resistant (XDR) isolates (MDR 
+plus resistance to fluroquinolones [FLQ]) and 16 XDR isolates (pre-XDR plus resistance to one 
+Group A drug, e.g., bedaquiline [BDQ] or linezolid [LZD]). The country of collection for 
+sequences in lineage 4.2.1.2 was predominately Moldova (n = 1256; 78%), with sequences from 
+eastern European and central and western Asian countries comprising 5% of the dataset (n = 78) 
+and 10% from other European countries (n = 155). Based on the time of most recent common 
+ancestor (tMRCA) of the timed clade, we estimated that lineage 4.2.1.2 emerged in 1971 (95% 
+CI: 1965, 1976).  
+ 
+To characterize the movement of this strain across national borders, we inferred the country of 
+origin for internal nodes of the lineage 4.2.1.2 clade using Sampling Aware Ancestral State 
+Inference (SAASI)(16), an ancestral state inference method that explicitly accounts for sampling 
+differences (Figure 3). We infer that lineage 4.2.1.2 emerged first in Russia (root state probability 
+= 0.98) and that Russia was the source country for 128 migration events (45%). Migration events 
+from Russia to Moldova accounted for 73% of outflow from Russia and 72% of inflow to 
+Moldova. We inferred a relatively small number of migration events into other eastern European 
+and central and western Asian countries; of the 31 events, Russia was the source country for 17 
+(55%) events and Moldova was the source country for 6 (19%). Moldova was the inferred 
+country of origin in 96 total migration events; the majority (84 events, 88%) were migrations 
+from Moldova into countries in western and southern Europe, primarily Germany 
+(Supplementary Figure 3A).  
+ 
+As a sensitivity analysis, we performed a conventional ancestral state reconstruction using the R 
+package ape (which does not account for the sampling variability present in the data).(17) Even 
+
+
+=== PAGE 6 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+when we ignored sampling variability, we found that Russia was still the most likely source of 
+lineage 4.2.1.2 (root state probability = 0.71). As expected, the method inferred a higher rate of 
+migration events from Moldova (Supplementary Figure 3B).  
+ 
+Evolution of drug resistance in the EC1 clade  
+We used ancestral state reconstruction to characterize the emergence and distribution of 24 key 
+drug resistance-conferring mutations to eight antimicrobials (RIF, INH, ethambutol [ETH], FLQ, 
+kanamycin [KAN], streptomycin [STR], LZD), as well as RIF compensatory mutations (Figure 
+4). All lineage 4.2.1.2 isolates carried the katG Ser315Thr mutation that confers resistance to 
+INH. Of those, 1442 (90%) also had an inhA .-777C>T mutation (also referred to as fabG1 .-
+15C>T) in the upstream regulatory region of the fabG1-inhA operon, which confers low-level 
+resistance to INH and was predicted to have emerged in the mid 1980s. A smaller number of 
+other isolates (84; 5.2%) instead carried the inhA .-154G>A mutation in the same regulatory 
+region, which emerged in the late 1980s. 
+ 
+Most isolates (1406; 88%) harboured the rpoB Ser450Leu mutation conferring RIF resistance, 
+which emerged in lineage 4.2.1.2 in the late 1970s. Of the remaining isolates, 123 contained a 
+single other RIF resistance-associated mutation in rpoB and 21 strains had a double mutation in 
+rpoB His445Asn and Ser493Leu that conferred RIF resistance. These mutations emerged several 
+times from the late 1990s onwards. There were also 12 isolates that had mutations in rpoC that 
+have previously been associated with compensatory mechanisms to RIF resistance (rpoC 
+Gly332Arg(18) and Asp485Asn(19)) and emerged in the late 1990s in the clade.  
+ 
+We infer that resistance to STR first evolved in the clade in the mid 1970s as a result of the rpsL 
+Lys88Arg mutation, which was carried by 1579 isolates (98%); 23 of the 25 remaining isolates 
+later acquired the alternative rpsL Lys88Met mutation at the same locus. From the mid 2000s 
+onwards, there were many occurrences of three FLQ resistance-conferring mutations evolving 
+independently in the gyrA gene. Additionally, 1427 (89%) isolates carried the eis .-12C>T 
+mutation—associated with resistance to KAN—that emerged around 1990, with 14 of these also 
+possessing the rrs .1401A>G KAN resistance-conferring mutation and 14 additional KAN 
+resistant isolates carrying only this rrs mutation. Finally, we found that resistance to newer 
+antimicrobials was uncommon in lineage 4.2.1.2. Recent evolution of LZD resistance was 
+identified in 11 isolates that carried the rplC Cys154Arg mutation, and four isolates contained a 
+duplication in mmpR5 that is associated with BDQ resistance.(20)  
+ 
+Recent Expansion  
+We compared the distribution of the local branching index (LBI)(21) of taxa in lineage 4.2.1.2 to 
+taxa in comparison clades. LBI is a measure of relative transmission fitness based on the 
+topology of the phylogenetic tree. High fitness ancestors (internal nodes) will produce more 
+rapid branching patterns in the phylogeny, and sampled isolates (taxa) of higher reproductive 
+fitness can be identified as their recent descendants. 
+ 
+Four other lineage 4.2.1/Ural clades with at least 150 taxa and a tMRCA within 50 years of the 
+emergence of lineage 4.2.1.2 were used for comparisons: clade 1 (tMRCA = 1960 [1954, 1967], 
+n = 212), clade 2 (tMRCA = 1949 [1945, 1953], n = 251), clade 3 (tMRCA = 1987 [1982, 1991], 
+n = 185), and clade 4 (tMRCA = 1945 [1937, 1952], n = 152) (Supplementary Figure 4). We 
+
+
+=== PAGE 7 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+found that lineage 4.2.1.2 had a higher median LBI than the taxa in other clades (Tukey test p 
+value < 0.001 for all comparisons to other clades) (Figure 5a). We also found that, across 
+countries, lineage 4.2.1.2 had a higher LBI on average than taxa in comparison clades (Figure 
+5b).  
+ 
+Within lineage 4.2.1.2, the LBI for taxa from Russia did not differ significantly from those of 
+other eastern European countries (excluding Moldova) and central and western Asian countries  
+(Tukey test p value = 0.48). However, taxa from Moldova had a higher average LBI than taxa 
+from other eastern European (excluding Russia) and central and western Asian countries (Tukey 
+test p value < 0.001) and from Russia (Tukey test p value < 0.001). In eastern European and 
+central and western Asian countries (excluding Russia and Moldova), we observed a bimodal 
+distribution of LBI within lineage 4.2.1.2. Most sequences in this group come from Georgia and 
+Ukraine; strains from Georgia had a lower LBI on average than those from Ukraine (Tukey test p 
+value < 0.001).  
+ 
+Discussion  
+ 
+We identified almost 6000 Mtb sequences belonging to the Mycobacterium tuberculosis complex 
+lineage 4.2.1/Ural in publicly available sequence repositories. Among those sequences, 1604 
+belonged to a large clade of drug-resistant Mtb that contains MDR Mtb strains from Moldova 
+with a high effective reproduction number.(13) Using LBI, we estimated that lineage 4.2.1.2 is 
+growing more rapidly than other Mtb lineage 4.2.1/Ural clades emerging over similar time 
+periods.  
+ 
+Our analysis suggested that lineage 4.2.1.2 likely emerged in Russia around 1971 and 
+subsequently spread throughout Europe and central and western Asia. This finding differs from 
+an earlier analysis that suggested similar strains emerged in Moldova and spread to neighboring 
+countries, including Georgia and Russia.(11) In that study, the authors included a limited number 
+of sequences from outside of Moldova and identified Moldova as the country of origin with only 
+moderate certainty (posterior probability = 0.66). Our analysis included a larger sample of 
+isolates from a broader set of countries, and we identified Russia as the country of origin with a 
+high degree of certainty (probability = 0.98). Both studies conclude that there has been 
+subsequent spread of this strain from Moldova into neighboring countries. However, our analysis 
+suggests that migration events out of Russia also played an important role in the international 
+spread of lineage 4.2.1.2.  
+ 
+We found evidence that most MDR isolates in lineage 4.2.1.2 carried the same rpoB mutations 
+and all had a fixed katG mutation; these confer resistance to rifampin and isoniazid, respectively. 
+Ancestral state reconstruction suggested that these mutations first evolved in the 1970s and were 
+conserved in subsequent generations. Conversely, we found that the evolution of fluroquinolone 
+resistance was likely driven by recent, independent acquisitions of mutations in the gyrA gene. 
+Rifampin and isoniazid are first-line drugs that have been used to treat TB for decades; mutations 
+that confer resistance to these first-line drugs have had many years of selective pressure pushing 
+them towards fixation. Fluroquinolones are newer, second-line drugs used to treat individuals 
+with MDR-TB, and there have been fewer opportunities for positive selection to favor mutations 
+which confer resistance to these antimicrobials.  
+
+
+=== PAGE 8 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+ 
+We attempted to include every publicly available lineage 4.2,1 Mtb sequence from ENA. This 
+allowed us to describe the global distribution of lineage 4.2.1 strains and identify migration 
+events in greater detail than in previous analyses.(14) In some settings, isolates were collected as 
+part of a city- or country-wide prospective whole genome sequencing study,(19, 22) though in other 
+settings sequences were part of dedicated studies on MDR-TB.(23, 24) Because of the variable 
+sampling strategies, it is challenging to fit phylodynamic models to these data. In the case of the 
+country-level ancestral state reconstruction, we were able to overcome this challenge by using an 
+approach that adjusts for heterogenous sampling (SAASI, see Methods). However, this still 
+presents a limitation when determining the extent to which MDR lineage 4.2.1 isolates are 
+present outside of Moldova, where there have been several large sequencing studies.(2, 10, 11)  
+ 
+We were also limited by the availability of strain metadata; for example, data was not available 
+on the country of origin for 8% of isolates or the date of isolation for 31% of isolates. Finally, 
+several European countries had no available lineage 4.2.1 Mtb sequences. In many of these 
+settings, we are aware of the existence of Mtb whole genome sequence data that have not been 
+made publicly available (e.g. EuSeqMyTB).  
+ 
+We present evidence to suggest that a rapidly expanding strain of MDR Mtb, which was 
+previously believed to be restricted to the Republic of Moldova, has spread to other European 
+and central and western Asian countries. The broad dispersal of lineage 4.2.1.2 is an urgent threat 
+to TB control in the region. While rapid molecular tests can quickly identify drug resistant 
+disease, they cannot identify specific bacterial lineages or strains. Routine whole genome 
+sequencing is therefore essential to support surveillance of lineage 4.2.1.2 and other strains of 
+concern.  
+ 
+Methods 
+ 
+Global collection of Mtb Ural lineage 4.2 whole genome sequence data 
+We queried ENA on 18 February 2024 for all M. tuberculosis genomes (n = 196,547 accessions). 
+ENA is synchronized with GenBank, making it the most complete public source of whole 
+genome sequencing data for Mycobacterium tuberculosis complex (MTBC). We excluded 
+laboratory and reference strains, other Mycobacteria species in the MTBC, and samples isolated 
+from non-human hosts. We compared the remaining sample accession numbers (n = 177,856) in 
+ENA to the TB-Profiler (TBP) database,(25) which contains lineage assignments and drug 
+resistance predictions for publicly available Mtb sequences on the Sequence Read Archive 
+(https://www.ncbi.nlm.nih.gov/sra). While the TBP dataset is updated regularly, we found a 
+subset of sample accession numbers from ENA that did not already have an established lineage 
+or sub-lineage assignment in this database (n = 41,233). These sequences were subsequently 
+profiled by downloading the sequencing files from ENA and running TB-Profiler. We identified 
+7165 unique sample accessions that were profiled as Mtb lineage 4.2, which comprised 7563 
+whole genome sequencing data files (including samples with duplicate sequencing data or that 
+were re-sequenced). 
+ 
+The 7563 sequencing data files were downloaded from ENA and aligned to the H37Rv reference 
+strain (NC_000962.3) using BWA-MEM(26) for both paired and single end read data. Binary 
+
+
+=== PAGE 9 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+alignment (BAM) files were indexed and sorted with SAMtools.(27) Alignments with less than 
+80% mapping to the H37Rv reference strain and an average read depth below 50x were removed, 
+along with any sample with evidence of mixed infection detected using MixInfect2.(28) In cases 
+where samples had multiple run accessions (duplicate or re-sequenced isolates), alignments with 
+the highest mapping and average read depth were retained for a final dataset of n = 5909 Mtb 
+lineage 4.2 sequences (one clinical sequence per sample specimen) (Supplementary Data 1).  
+ 
+Variant calling was conducted using GATK(29) ‘HaplotypeCaller’ and ‘GenetypeGVCFs’; low-
+confidence variants (Q < 20, read depth < 5) and sites with an ambiguous or missing call in more 
+than 10% of isolates were removed. The consensus nucleotide (≥80% of mapped reads) was 
+assigned at loci with mixed calls, otherwise the nucleotide ‘N’ was assigned. Finally, variants in 
+repetitive regions, in PE/PPE genes, and at known resistance-conferring loci, were removed. A 
+multi-sequence alignment of variant SNPs was constructed for subsequent analyses. 
+ 
+We cross-referenced sample country and collection date between ENA and TBP. In cases of 
+conflicting country metadata, we preferentially used the value from ENA. For conflicting dates, 
+we used the most complete date available; when both dates were complete, we used the date 
+recorded in ENA. For isolates belonging to large projects (10 or more sequences included in this 
+study) with missing collection country or date, we queried PubMed for publications associated 
+with the BioProject ID. If metadata were not available as a supplement to these studies, we 
+requested these data from corresponding authors.  
+ 
+Phylogenetic reconstruction  
+We performed maximum-likelihood phylogenetic reconstruction using IQ-TREE 2(30) from a 
+multi-sequence alignment of concatenated SNPs. The optimal substitution model (TVM+F+G4) 
+was determined using the model test (‘-m’) option, and branch support was calculated using 
+1000 bootstrap replicates. We then performed Bayesian inference of a time-calibrated 
+phylogenetic tree using the R package BactDating,(31) fitting the model using the maximum-
+likelihood phylogeny after scaling the branch lengths to SNPs/genome/year, and calibrating the 
+tree using sampling dates. Where sampling dates were uncertain or unavailable, we used uniform 
+priors with bounds indicating the earliest and latest possible sampling date. We fit the model 
+using a fixed mean clock rate of 0.5 SNPs/genome/year (approx. 1.145x10^-7 SNPs/site/year)(32) 
+and a strict gamma clock model. We ran the model for 5 x 105 MCMC samples, thinning the 
+posterior by a factor of 500, resulting in 1,000 posterior samples. 
+ 
+We characterized a monophyletic clade within the time-calibrated phylogeny that included all 
+isolates previously identified as part of a rapidly expanding MDR-TB strain in Moldova that 
+harbored clade-defining mutations; 70 SNPs and 5 small insertions and deletions (indels).(13) 
+Finally, we used the R package treestructure(33) to identify comparable lineage 4.2 clades, each 
+with 150 or more taxa and a tMRCA within 50 years of lineage 4.2.1.2’s most recent common 
+ancestor. 
+ 
+Phylodynamic and genomic analyses 
+We performed ancestral state reconstruction using SAASI, an ancestral state inference method 
+that explicitly accounts for sampling differences and is computationally feasible on large 
+trees.(16) We used SAASI to infer the ancestral states of EC1 strains from Belarus (n = 6), 
+
+
+=== PAGE 10 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Georgia (n = 12), Germany (n = 92), Italy (n = 23), Lithuania (n = 21), Moldova (n = 1256), 
+Portugal (n = 8), Russia (n = 18), Ukraine (n = 16), and the United Kingdom (n = 19). 
+ 
+SAASI requires estimates of the branching rate and the removal rate (termed the "speciation" and 
+"extinction" rates, with reference to the evolution literature in which state-dependent speciation and 
+extinction models were conceived(34)), as well as the rates of transition among states (geographic regions) 
+and sampling rates. We estimated the speciation (estimate: 0.174) and extinction (estimate: 
+0.001) rates using a maximum likelihood approach,(35) assuming that the sampling rate is known. 
+We estimated the transition rates between different countries using ace in the ape package in 
+R.(17) We specified a three-parameter model: (i) a transition rate from Moldova to other countries 
+(estimate: 0.001), (ii) a transition rate from other countries to Moldova (estimate: 0.009), (iii) a 
+transition rate from any pair of the non-Moldova countries (estimate: 0.004).  
+ 
+Finally, we estimated sampling rates by first estimating sequencing coverage by country and then 
+scaling that to the average sequencing coverage in the clade and the inferred speciation rate. We 
+use the following equations:  
+𝜓𝑐=
+𝑆𝑐
+𝐹𝑐⋅𝑊𝑐
+ 
+(1) 
+ 
+𝑎= ∑(𝜓𝑐⋅𝑆𝐸𝐶1,𝑐) 
+∑𝑆𝐸𝐶1,𝑐
+ 
+(2) 
+ 
+𝜓𝑐
+𝑎 ⋅𝑀⋅𝑏 
+(3) 
+ 
+where Sc is the observed number of lineage 4.2 sequences, Wc is the estimated number of TB 
+cases using WHO notification data, Fc is the estimate fraction of cases belonging to Lineage 4.2. 
+We estimate this fraction using data from 2015-2019, the same period in which 50% of the 
+sequences in the clade were collected. We assumed 10% sequencing coverage when data on TB 
+incidence were unavailable, and we assumed no country had a sequencing coverage > 50%. In a 
+sensitivity analysis we assumed 5% sequencing coverage when data on TB incidence were 
+unavailable; we found that our results were not overly sensitive to this choice (Supplementary 
+Figure 5). We normalize ψc by a, the weighted average sequencing coverage in the lineage 
+4.2.1.2 clade. Since this results in a fraction, not a rate per unit time, we multiply this value by 
+the inferred speciation rate M, scaled by a factor b (chosen such that no sampling rate exceeds 
+the inferred speciation rate; b = 0.8). 
+ 
+The emergence of key drug resistance mutations in lineage 4.2.1.2 was inferred using a 
+maximum likelihood marginal reconstruction of ancestral sequences at nodes in the timed 
+phylogeny, implemented in the R package Phangorn.(36) We included ambiguous sites and 
+missing calls to reflect prior probabilities of all character states. Mutations conferring resistance 
+to RIF, INH, ETH,  FLQ, KAN, STR, and LZD, along with rifampin resistance compensatory 
+mutations, were determined using the WHO catalogue.(37)  
+
+
+=== PAGE 11 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+ 
+Finally, we calculated LBI(21) at every node in the maximum likelihood phylogeny of lineage 4.2 
+(n = 11817, taxa = 5909) using a neighborhood size of 2.18 x 10-4 (0.0625 times the average 
+pairwise patristic distance [3.5 x 10-3 substitutions/site]). We report the distribution of LBI for 
+each terminal node. We compare the distribution of LBI across groups using Tukey’s test for 
+multiple comparisons.  
+ 
+This manuscript follows the STROME-ID guidelines.(38) 
+ 
+Data Availability  
+ 
+All data were accessed from the European Nucleotide Archive. Run accession numbers, country 
+of origin, and inferred sample dates are available in Supplementary Data 1.  
+ 
+References 
+ 
+1. 
+Kendall EA, Fofana MO, Dowdy DW. Burden of transmitted multidrug resistance in 
+epidemics of tuberculosis: a transmission modelling analysis. The Lancet Respiratory 
+Medicine. 2015;3(12):963-72. 
+2. 
+Yang C, Sobkowiak B, Naidu V, Codreanu A, Ciobanu N, Gunasekera KS, et al. 
+Phylogeography and transmission of M. tuberculosis in Moldova: A prospective genomic 
+analysis. PLOS Medicine. 2022;19(2):e1003933. 
+3. 
+Merker M, Rasigade J-P, Barbier M, Cox H, Feuerriegel S, Kohl TA, et al. 
+Transcontinental spread and evolution of Mycobacterium tuberculosis W148 
+European/Russian clade toward extensively drug resistant tuberculosis. Nature 
+Communications. 2022;13(1):5105. 
+4. 
+Loiseau C, Windels EM, Gygli SM, Jugheli L, Maghradze N, Brites D, et al. The relative 
+transmission fitness of multidrug-resistant Mycobacterium tuberculosis in a drug 
+resistance hotspot. Nature Communications. 2023;14(1):1988. 
+5. 
+Eldholm V, Pettersson JH-O, Brynildsrud OB, Kitchen A, Rasmussen EM, Lillebaek T, et 
+al. Armed conflict and population displacement as drivers of the evolution and dispersal 
+of Mycobacterium tuberculosis. Proceedings of the National Academy of Sciences. 
+2016;113(48):13881-6. 
+6. 
+Global Tuberculosis Report 2024. World Health Organization 2024. 
+https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-
+tuberculosis-report-2024.  
+7. 
+Goig GA, Windels EM, Loiseau C, Stritt C, Biru L, Borrell S, et al. Ecology, global 
+diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. 
+Nature Reviews Microbiology. 2025. 
+8. 
+Stucki D, Brites D, Jeljeli L, Coscolla M, Liu Q, Trauner A, et al. Mycobacterium 
+tuberculosis lineage 4 comprises globally distributed and geographically restricted 
+sublineages. Nat Genet. 2016;48(12):1535-43. 
+9. 
+Mokrousov I. The quiet and controversial: Ural family of Mycobacterium tuberculosis. 
+Infection, Genetics and Evolution. 2012;12(4):619-29. 
+
+
+=== PAGE 12 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+10. 
+Sinkov V, Ogarkov O, Mokrousov I, Bukin Y, Zhdanova S, Heysell SK. New epidemic 
+cluster of pre-extensively drug resistant isolates of Mycobacterium tuberculosis Ural 
+family emerging in Eastern Europe. BMC Genomics. 2018;19(1):762. 
+11. 
+Brown TS, Eldholm V, Brynildsrud O, Osnes M, Levy N, Stimson J, et al. Evolution and 
+emergence of multidrug-resistant Mycobacterium tuberculosis in Chisinau, Moldova. 
+Microb Genom. 2021;7(8). 
+12. 
+Lan Y, Crudu V, Ciobanu N, Codreanu A, Chitwood MH, Sobkowiak B, et al. Identifying 
+local foci of tuberculosis transmission in Moldova using a spatial multinomial logistic 
+regression model. eBioMedicine. 2024;102. 
+13. 
+Chitwood MH, Colijn C, Yang C, Crudu V, Ciobanu N, Codreanu A, et al. The recent 
+rapid expansion of multidrug resistant Ural lineage Mycobacterium tuberculosis in 
+Moldova. Nat Commun. 2024;15(1):2962. 
+14. 
+Brynildsrud OB, Pepperell CS, Suffys P, Grandjean L, Monteserin J, Debech N, et al. 
+Global expansion of <i>Mycobacterium tuberculosis</i> lineage 4 shaped by colonial 
+migration and local adaptation. Science Advances. 2018;4(10):eaat5869. 
+15. 
+Napier G, Campino S, Phelan JE, Clark TG. Large-scale genomic analysis of 
+Mycobacterium tuberculosis reveals extent of target and compensatory mutations linked 
+to multi-drug resistant tuberculosis. Scientific Reports. 2023;13(1):623. 
+16. 
+Song Y, Gill I, MacPherson A, Colijn C. Sampling Aware Ancestral State Inference. 
+bioRxiv. 2025:2025.05.20.655151. 
+17. 
+Paradis E, Schliep K. ape 5.0: an environment for modern phylogenetics and evolutionary 
+analyses in R. Bioinformatics. 2018;35(3):526-8. 
+18. 
+Kidenya BR, Mshana SE, Fitzgerald DW, Ocheretina O. Genotypic drug resistance using 
+whole-genome sequencing of Mycobacterium tuberculosis clinical isolates from North-
+western Tanzania. Tuberculosis (Edinb). 2018;109:97-101. 
+19. 
+Napier G, Khan AS, Jabbar A, Khan MT, Ali S, Qasim M, et al. Characterisation of drug-
+resistant Mycobacterium tuberculosis mutations and transmission in Pakistan. Sci Rep. 
+2022;12(1):7703. 
+20. 
+Roberts LW, Malone KM, Hunt M, Joseph L, Wintringer P, Knaggs J, et al. MmpR5 
+protein truncation and bedaquiline resistance in <em>Mycobacterium tuberculosis</em> 
+isolates from South Africa: a genomic analysis. The Lancet Microbe. 2024;5(8). 
+21. 
+Neher RA, Russell CA, Shraiman BI. Predicting evolution from the shape of genealogical 
+trees. eLife. 2014;3:e03568. 
+22. 
+Zwyer M, Rutaihwa LK, Windels E, Hella J, Menardo F, Sasamalo M, et al. Back-to-
+Africa introductions of Mycobacterium tuberculosis as the main cause of tuberculosis in 
+Dar es Salaam, Tanzania. PLOS Pathogens. 2023;19(4):e1010893. 
+23. 
+Gygli SM, Loiseau C, Jugheli L, Adamia N, Trauner A, Reinhard M, et al. Prisons as 
+ecological drivers of fitness-compensated multidrug-resistant Mycobacterium 
+tuberculosis. Nat Med. 2021;27(7):1171-7. 
+24. 
+Arandjelović I, Merker M, Richter E, Kohl TA, Savić B, Soldatović I, et al. Longitudinal 
+Outbreak of Multidrug-Resistant Tuberculosis in a Hospital Setting, Serbia. Emerg Infect 
+Dis. 2019;25(3):555-8. 
+25. 
+Phelan JE, O’Sullivan DM, Machado D, Ramos J, Oppong YEA, Campino S, et al. 
+Integrating informatics tools and portable sequencing technology for rapid detection of 
+resistance to anti-tuberculous drugs. Genome Medicine. 2019;11(1):41. 
+
+
+=== PAGE 13 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+26. 
+Li H, Durbin R. Fast and accurate short read alignment with Burrows-Wheeler transform. 
+Bioinformatics. 2009;25(14):1754-60. 
+27. 
+Li H, Handsaker B, Wysoker A, Fennell T, Ruan J, Homer N, et al. The Sequence 
+Alignment/Map format and SAMtools. Bioinformatics. 2009;25(16):2078-9. 
+28. 
+Sobkowiak B, Cudahy P, Chitwood MH, Clark TG, Colijn C, Grandjean L, et al. A new 
+method for detecting mixed Mycobacterium tuberculosis infection and reconstructing 
+constituent strains provides insights into transmission. Genome Medicine. 2025;17(1):8. 
+29. 
+McKenna A, Hanna M, Banks E, Sivachenko A, Cibulskis K, Kernytsky A, et al. The 
+Genome Analysis Toolkit: a MapReduce framework for analyzing next-generation DNA 
+sequencing data. Genome Res. 2010;20(9):1297-303. 
+30. 
+Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, et 
+al. IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the 
+Genomic Era. Molecular Biology and Evolution. 2020;37(5):1530-4. 
+31. 
+Didelot X, Croucher NJ, Bentley SD, Harris SR, Wilson DJ. Bayesian inference of 
+ancestral dates on bacterial phylogenetic trees. Nucleic acids research. 2018;46(22):e134-
+e. 
+32. 
+Walker TM, Ip CL, Harrell RH, Evans JT, Kapatai G, Dedicoat MJ, et al. Whole-genome 
+sequencing to delineate Mycobacterium tuberculosis outbreaks: a retrospective 
+observational study. Lancet Infect Dis. 2013;13(2):137-46. 
+33. 
+Volz EM, Carsten W, Grad YH, Frost SDW, Dennis AM, Didelot X. Identification of 
+Hidden Population Structure in Time-Scaled Phylogenies. Systematic Biology. 
+2020;69(5):884-96. 
+34. 
+Maddison WP, Midford PE, Otto SP. Estimating a Binary Character's Effect on 
+Speciation and Extinction. Systematic Biology. 2007;56(5):701-10. 
+35. 
+Stadler T, Kouyos R, von Wyl V, Yerly S, Böni J, Bürgisser P, et al. Estimating the Basic 
+Reproductive Number from Viral Sequence Data. Molecular Biology and Evolution. 
+2011;29(1):347-57. 
+36. 
+Schliep KP. phangorn: phylogenetic analysis in R. Bioinformatics. 2010;27(4):592-3. 
+37. 
+Organization WH. Catalogue of mutations in Mycobacterium tuberculosis complex and 
+their association with drug resistance: World Health Organization; 2023. 
+38. 
+Field N, Cohen T, Struelens MJ, Palm D, Cookson B, Glynn JR, et al. Strengthening the 
+Reporting of Molecular Epidemiology for Infectious Diseases (STROME-ID): an 
+extension of the STROBE statement. The Lancet Infectious Diseases. 2014;14(4):341-52. 
+ 
+Acknowledgements  
+ 
+The authors report funding from the National Institutes of Health (R01AI180209: MHC, BP, TC, 
+BS and P01AI159402: MHC, TC, BS), and the Medical Research Council (UKRI1414: BS).  
+ 
+Author Contributions Statement 
+ 
+CC and BS conceived the study. IR and YTC assembled the data. MHC, YS, and BS analyzed 
+the data. MHC, YS, BIP, and BS visualized results. TC secured funding. MHC, IR, YS, BIP, 
+YTC, NC, VC, CC, TC, and BS reviewed results, contributed to manuscript drafting, and revised 
+the manuscript.  
+ 
+
+
+=== PAGE 14 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Competing Interests Statement 
+ 
+The authors declare no competing interests.  
+ 
+Figure Legends 
+ 
+Figure 1: Global Dispersion of lineage 4.2 Mtb strains (A) Time-calibrated phylogeny 
+containing 5909 Mtb sequences included in the study; taxa are colored according to sequence 
+region of origin. Lineage 4.2.1.2 is marked with a vertical black line. (B) Map of countries of 
+origin for included sequences; circle is proportional to the number of sequences included from 
+each country.  
+ 
+Figure 2: Lineage 4.2.1.2 Phylogeny and Geographic Dispersion (A) Time-calibrated 
+phylogeny containing 1604 Mtb sequences identified as part of lineage 4.2.1.2; taxa are colored 
+according to sequence region of origin. (B) Map of countries of origin for sequences in lineage 
+4.2.1.2; circle is proportional to the number of sequences included from each country.  
+ 
+Figure 3: Migration of Lineage 4.2.1.2 strains Alluvial plot showing the inferred origin and 
+destination for each migration event. Sequences from countries with fewer than five isolates have 
+been excluded. “Eastern Europe, Western Asia” includes Belarus, Georgia, and Ukraine; 
+“Norther, Western, Southern Europe” includes Germany, Italy, Lithuania, Portugal, and the 
+United Kingdom. Migration events between countries within these groups have been included in 
+the plot.  
+ 
+Figure 4: Ancestral state reconstruction of drug resistance-conferring mutations 
+Phylogenetic tree of lineage 4.2.1.2 with the inferred drug resistance genotypes.  
+ 
+Figure 5: Local Branching Index (A) Distribution of LBI for taxa in lineage 4.2.1.2 and 
+comparison clades. (B) Distribution of LBI for taxa in lineage 4.2.1.2 by country or region of 
+origin, colored by clade. 
+ 
+ 
+
+
+=== PAGE 15 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Editor’s Summary 
+Multidrug resistant tuberculosis (MDR-TB) is a major global health concern. This study uses 
+novel phylogeographic approaches to determine the origin and global dispersion of a highly 
+transmissible MDR-TB lineage first identified in Eastern Europe 
+ 
+Peer review information: Nature Communications thanks David Couvin and the other, 
+anonymous, reviewer(s) for their contribution to the peer review of this work. A peer review file 
+is available. 
+ 
+ 
+
+
+=== PAGE 16 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+180° 
+120° W
+60° W
+0° 
+60° E
+120° E
+180° 
+
+
+=== PAGE 17 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+20°W
+0°
+20°E
+40°E
+60°E
+40°N
+45°N
+50°N
+55°N
+60°N
+© Natural Earth; license: Public Domain
+1970
+1980
+1990
+2000
+2010
+2020
+year
+Northern, Western,
+Southern Europe
+Eastern Europe,
+Central & Western Asia
+Moldova
+Russia
+Africa
+Americas
+Asia & Oceania
+No Data
+
+
+=== PAGE 18 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+0
+100
+200
+Origin
+Destination
+Generation
+Count
+Location
+Russia
+Moldova
+Eastern Europe, Western Asia
+Northern, Western, Southern Europe
+
+
+=== PAGE 19 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+
+
+=== PAGE 20 ===
+ARTICLE IN PRESS
+ARTICLE IN PRESS
+Clade 4
+Clade 3
+Clade 2
+Clade 1
+Lineage 4.2.1.2
+0.00
+0.01
+0.02
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+LBI
+Density by clade
+A
+Russia
+Northern, Western, Southern Europe
+Moldova
+Eastern Europe, Western & Central Asia
+0.00
+0.01
+0.02
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+0.0
+0.5
+1.0
+LBI
+Density by location
+B
+Lineage 4.2.1.2
+Clade 1
+Clade 2
+Clade 3
+Clade 4

@@ -1,0 +1,1 @@
+{"timestamp": "2026-04-11T22:11:43Z", "model": "claude-sonnet-4-20250514", "input_tokens": 10945, "output_tokens": 1362, "cost_usd": 0.053265, "elapsed_seconds": 23.64, "purpose": "You are analyzing a biomedical research paper for a reproducibility audit.\nExtra"}

@@ -1,0 +1,12 @@
+{
+  "pmid": "41917024",
+  "doi": "10.1038/s41467-026-71193-6",
+  "pmc_id": null,
+  "title": "The global phylogeography of rapidly expanding multidrug resistant Ural lineage 4.2 Mycobacterium tuberculosis",
+  "journal": "Nature Communications",
+  "funding_type": "extramural",
+  "modality": "epidemiology",
+  "modality_label": "Epidemiology",
+  "is_computational": true,
+  "selection_reason": "Uses ~200,000 PUBLIC whole genome sequences from large surveillance dataset. Phylogeographic analysis. Yale SPH. Nat Commun open access."
+}

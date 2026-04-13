@@ -1,0 +1,85 @@
+{
+  "data_references": [
+    {
+      "repo_type": "ClinicalTrials.gov",
+      "accession_id": "NCT06119308",
+      "url": null,
+      "description": "Clinical trial registration for the CSTARS intervention study",
+      "is_primary": true
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "primary_outcome_dose_reduction",
+      "type": "statistic",
+      "description": "Mean percentage reduction in benzodiazepine dose from baseline to week 10",
+      "value": "60.5% reduction (95% CI \u221269.9% to \u221251.3%; p<.001)",
+      "is_primary": true
+    },
+    {
+      "result_id": "anxiety_improvement",
+      "type": "statistic",
+      "description": "Change in PROMIS anxiety scores from baseline to week 10",
+      "value": "\u22123.5 point change (95% CI \u22126.5 to \u22120.7; p=0.02)",
+      "is_primary": false
+    },
+    {
+      "result_id": "sleep_disturbance",
+      "type": "statistic",
+      "description": "Change in PROMIS sleep disturbance scores from baseline to week 10",
+      "value": "\u22121.7 point change (95% CI \u22124.9 to 1.5; p=0.30)",
+      "is_primary": false
+    },
+    {
+      "result_id": "recruitment_rate",
+      "type": "statistic",
+      "description": "Recruitment rate from contacted individuals",
+      "value": "6.3% (17 out of 268 eligible participants)",
+      "is_primary": false
+    },
+    {
+      "result_id": "retention_rate",
+      "type": "statistic",
+      "description": "Study completion and retention rate",
+      "value": "100% (17/17 participants completed all 6 study visits)",
+      "is_primary": false
+    },
+    {
+      "result_id": "sustainability_6months",
+      "type": "statistic",
+      "description": "Participants maintaining dose reduction at 6 months post-intervention",
+      "value": "82.4% (14/17 participants)",
+      "is_primary": false
+    }
+  ],
+  "methods_summary": {
+    "study_design": "Single arm prospective clinical trial",
+    "sample_size": "N=17",
+    "analysis_pipeline": "Mixed effect linear regression models for longitudinal outcomes (dose, PROMIS scores), Wilcoxon Signed-Rank tests for patient reported outcomes, McNemar's Tests for binary outcomes, qualitative analysis using mixed deductive and inductive approach with thematic saturation",
+    "statistical_methods": [
+      "Mixed effect linear regression",
+      "Wilcoxon Signed-Rank tests",
+      "McNemar's Tests",
+      "Descriptive statistics",
+      "Qualitative thematic analysis"
+    ],
+    "software_tools": [
+      "Stata 18.0"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [],
+    "key_packages": [
+      "Stata==18.0"
+    ],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": null,
+  "code_availability_statement": null,
+  "text_source": "pmc_fulltext",
+  "text_length": 50503,
+  "raw_text_available": true
+}

@@ -1,0 +1,101 @@
+{
+  "data_references": [
+    {
+      "repo_type": "ClinicalTrials.gov",
+      "accession_id": "NCT00001595",
+      "url": null,
+      "description": "Protocol 97-CH-0076 for pediatric patients with confirmed CD",
+      "is_primary": true
+    },
+    {
+      "repo_type": "ClinicalTrials.gov",
+      "accession_id": "NCT00001522",
+      "url": null,
+      "description": "Protocol 96-CH-0101 for healthy volunteers as controls",
+      "is_primary": false
+    },
+    {
+      "repo_type": "ClinicalTrials.gov",
+      "accession_id": "NCT00001723",
+      "url": null,
+      "description": "Protocol 98-CH-0111 for healthy volunteers as controls",
+      "is_primary": false
+    },
+    {
+      "repo_type": "Figshare",
+      "accession_id": null,
+      "url": "https://figsharecom/s/799b08517465b6a7df98",
+      "description": "Supplementary Data - Generated datasets from the study",
+      "is_primary": false
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "Fig2_total_fat",
+      "type": "statistic",
+      "description": "Total body fat percentage in CD vs controls",
+      "value": "47.8% (SD 7.8) in females with CD vs 40.0% (SD 10.1) in controls, P=0.016; 46.6% (SD 8.5) in males with CD vs 38.3% (SD 9.9) in controls, P=0.019",
+      "is_primary": true
+    },
+    {
+      "result_id": "height_difference",
+      "type": "statistic",
+      "description": "Height z-score difference between CD and controls",
+      "value": "median height z-score in CD \u22120.83 [\u22121.60, \u22120.34] vs 0.78 [0.29, 1.72] in controls, p<0.001",
+      "is_primary": false
+    },
+    {
+      "result_id": "lean_mass_difference",
+      "type": "statistic",
+      "description": "Total body lean mass percentage in CD vs controls",
+      "value": "50.3% (7.2) in female patients with CD vs 57.6% (9.7) in female controls, p=0.016; 51.7% (8.1) in male patients with CD vs 59.4% (9.5) in male controls, p=0.023",
+      "is_primary": false
+    },
+    {
+      "result_id": "bone_mass_difference",
+      "type": "statistic",
+      "description": "Total body bone mass percentage in CD vs controls",
+      "value": "1.95% (0.7) in female patients with CD vs 2.43% (0.6) in female controls, p=0.049; 1.75% (0.4) in male patients with CD vs 2.39% (0.5) in male controls, p=0.001",
+      "is_primary": false
+    },
+    {
+      "result_id": "fat_distribution",
+      "type": "statistic",
+      "description": "Trunk-to-limb fat mass ratio showing no significant difference in fat distribution",
+      "value": "TLFMR: 0.89 (0.17) in female patients with CD vs 0.81 (0.16) in female controls, p=0.30; TLFMR: 0.82 (0.26) in male patients with CD vs 0.79 (0.18) in male controls, p=0.30",
+      "is_primary": true
+    }
+  ],
+  "methods_summary": {
+    "study_design": "retrospective cohort study",
+    "sample_size": "23 pediatric patients with active CD and 46 age-, sex-, and BMI z-score-similar controls",
+    "analysis_pipeline": "1) Anthropometric measurements and fasting biochemistry collected; 2) Whole-body dual-energy X-ray absorptiometry (DXA) performed; 3) Body composition measures extracted including total body, trunk and limb percentage fat mass, lean mass, bone mass, fat mass index, and markers of fat distribution; 4) Statistical comparisons between groups using t-tests or Wilcoxon rank-sum tests; 5) Partial Spearman correlation analysis for cardiometabolic risk factors adjusting for age and sex",
+    "statistical_methods": [
+      "t-tests",
+      "Wilcoxon rank-sum test",
+      "Fisher's exact test",
+      "chi-square test",
+      "Partial Spearman correlation analysis",
+      "Shapiro-Wilk test for normality"
+    ],
+    "software_tools": [
+      "R",
+      "Hologic densitometers (QDR4500, Horizon A, Discovery A)"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [
+      "R"
+    ],
+    "key_packages": [],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": "Generated datasets are available in public repository as Supplementary data.",
+  "code_availability_statement": null,
+  "text_source": "pmc_fulltext",
+  "text_length": 32506,
+  "raw_text_available": true
+}

@@ -1,0 +1,12 @@
+{
+  "pmid": "41483724",
+  "doi": "10.1016/j.neurobiolaging.2025.12.006",
+  "pmc_id": "PMC12951793",
+  "title": "Regional growth rates of white matter hyperintensities are associated with beta-amyloid burden",
+  "journal": "Neurobiology of Aging",
+  "funding_type": "intramural",
+  "modality": "imaging",
+  "modality_label": "Imaging",
+  "is_computational": true,
+  "selection_reason": "Uses 3 PUBLIC datasets (ADNI, AIBL, OASIS3) with harmonized centiloid estimates. MRI + PET imaging. Linear mixed effects models. PMC available."
+}

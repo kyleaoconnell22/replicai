@@ -1,0 +1,94 @@
+{
+  "data_references": [
+    {
+      "repo_type": "other",
+      "accession_id": "ADNI",
+      "url": "adni.loni.usc.edu",
+      "description": "Alzheimer's Disease Neuroimaging Initiative - serial MRI, PET, biological markers, and clinical/cognitive assessments",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": "AIBL",
+      "url": "aibl.org.au",
+      "description": "Australian Imaging, Biomarker, & Lifestyle study - imaging, fluid biomarker, clinical and cognitive data",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": "OASIS3",
+      "url": "www.oasis-brains.org",
+      "description": "Open Access Series of Imaging Studies - imaging and clinical data from Knight ADRC",
+      "is_primary": true
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "main_finding_1",
+      "type": "statistic",
+      "description": "Cross-sectional association between WMH and baseline beta-amyloid burden",
+      "value": "beta coefficient=0.27, p<0.001",
+      "is_primary": true
+    },
+    {
+      "result_id": "main_finding_2",
+      "type": "statistic",
+      "description": "WMH growth rate increased with baseline beta-amyloid burden",
+      "value": "slope=0.021, p<0.001",
+      "is_primary": true
+    },
+    {
+      "result_id": "main_finding_3",
+      "type": "statistic",
+      "description": "Anti-hypertensive medications decreased WMH growth rate",
+      "value": "slope=-0.019, p=0.002",
+      "is_primary": true
+    },
+    {
+      "result_id": "parietal_finding",
+      "type": "statistic",
+      "description": "Parietal white matter WMH growth associated with baseline beta-amyloid",
+      "value": "slope=0.01, p=0.003",
+      "is_primary": false
+    },
+    {
+      "result_id": "sample_size",
+      "type": "statistic",
+      "description": "Total participants with at least 3 brain MRIs",
+      "value": "N=1243",
+      "is_primary": false
+    }
+  ],
+  "methods_summary": {
+    "study_design": "longitudinal cohort study combining three AD research cohorts",
+    "sample_size": "1243 participants with at least 3 brain MRIs",
+    "analysis_pipeline": "1) WMH segmentation using TrUE-Net algorithm on FLAIR images, 2) Regional WMH analysis in 5 white matter patterns, 3) Beta-amyloid PET harmonization using centiloid measures, 4) Vascular risk assessment using revised Framingham Stroke Risk Profile, 5) Linear mixed effects modeling to assess WMH growth rates",
+    "statistical_methods": [
+      "Linear mixed effects modeling",
+      "Kruskal-Wallis tests",
+      "Multiple imputation via chained equation algorithm",
+      "Log transformation",
+      "Standardization"
+    ],
+    "software_tools": [
+      "TrUE-Net",
+      "FSL FLIRT",
+      "FSL FNIRT",
+      "FSL FAST",
+      "CapAIBL pipeline"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [],
+    "key_packages": [],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": null,
+  "code_availability_statement": null,
+  "text_source": "pmc_fulltext",
+  "text_length": 73030,
+  "raw_text_available": true
+}

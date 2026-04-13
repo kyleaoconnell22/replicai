@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Barriers encountered during AI agent reproduction and workarounds employed. Each row represents the primary barrier for one paper.}
+\label{tab:barriers}
+\small
+\begin{tabular}{llp{4.5cm}p{5cm}}
+\toprule
+\# & Paper & Barrier & Agent Workaround \\
+\midrule
+  01 & HDM Multi-omics & Empty GitHub repo; ambiguous GEO metadata & Reconstructed DESeq2 from methods; inferred sample mapping \\
+  02 & cosmoDA & GitHub repo deleted (404); PyPI v0.1.0 broken import & Recovered code from PyPI tarball; import error unresolvable \\
+  03 & WMH Amyloid PET & All 3 datasets behind DUA & None possible without human registration \\
+  04 & Diffusion MRI & MATLAB \texttt{patternsearch} required; cost function saddle at $g$=0 & Translated to Python; 3 optimizer strategies all fail \\
+  05 & Cushing DXA & Published URL has typo & Corrected figsharecom $\to$ figshare.com \\
+  06 & Benzo Pilot & No individual-level data & Back-calculated CIs from summary statistics \\
+  07 & MEPS Preventive & SAS/SUDAAN proprietary; variables undocumented & Translated SAS$\to$Python; found variable names via codebook search \\
+  08 & TB Phylogeo & Missing coverage QC threshold in methods & Reconstructed pipeline; IQ-TREE fails on truncated low-coverage alignments \\
+  09 & VDAC Proteomics & MassIVE FTP inaccessible from cloud; HTTPS returns 0 bytes & Found LFQ table hidden in PMC supplementary file (not in DAS) \\
+  10 & EpiFlow & renv 284-package restore environment mismatch & Cross-language reproduction (R$\to$Python); 100\% match \\
+\bottomrule
+\end{tabular}
+\end{table}

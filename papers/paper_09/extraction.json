@@ -1,0 +1,90 @@
+{
+  "data_references": [
+    {
+      "repo_type": "MassIVE",
+      "accession_id": "MSV000097150",
+      "url": null,
+      "description": "Raw and processed proteomics data underlying Figures 1A, B, 4, 6, 7A and 8A",
+      "is_primary": true
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "Fig1A",
+      "type": "figure",
+      "description": "VDAC isoform expression levels in HeLa cells measured by mass spectrometry",
+      "value": "VDAC1 ~50%, VDAC2 ~30%, VDAC3 ~18%",
+      "is_primary": false
+    },
+    {
+      "result_id": "Fig2B",
+      "type": "figure",
+      "description": "VDAC1 KO decreases basal glycolysis",
+      "value": "p < 0.05",
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig3B",
+      "type": "figure",
+      "description": "VDAC3 KO significantly decreases basal and maximal respiration",
+      "value": "p < 0.05, p < 0.01",
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig3C",
+      "type": "figure",
+      "description": "VDAC3 KO results in complete loss of spare respiratory capacity",
+      "value": "p < 0.01",
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig8D",
+      "type": "figure",
+      "description": "VDAC3 KO shifts metabolism towards increased glutamine dependence",
+      "value": "~30% increase in glutamine dependence",
+      "is_primary": true
+    }
+  ],
+  "methods_summary": {
+    "study_design": "in vitro cell culture study with CRISPR-Cas9 knockout cell lines",
+    "sample_size": "N=3 biological replicates for most experiments",
+    "analysis_pipeline": "1) Generated VDAC isoform knockout HeLa cell lines using CRISPR-Cas9, 2) Characterized metabolic activity using Seahorse XF analyzer for glycolysis and mitochondrial respiration, 3) Performed label-free proteomics using LC-MS/MS, 4) Analyzed mitochondrial morphology using fluorescence microscopy and electron microscopy, 5) Assessed hexokinase localization and fuel dependencies",
+    "statistical_methods": [
+      "one-way ANOVA",
+      "Dunnett's post hoc test",
+      "one-tailed Student's t test",
+      "principal component analysis",
+      "differential protein expression analysis"
+    ],
+    "software_tools": [
+      "Proteome Discoverer 2.4",
+      "Xcalibur",
+      "ImageJ",
+      "Prism 10.0",
+      "Python",
+      "R",
+      "g:Profiler"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [
+      "Python",
+      "R"
+    ],
+    "key_packages": [
+      "Tidy Proteomics",
+      "Enhanced Volcano plot",
+      "BIOP JACoP plugin",
+      "Mitochondria analyzer"
+    ],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": "The raw and processed proteomics data underlying Figures 1A, B, 4, 6, 7A and 8A are accessible from MassIVE database under the identifier MSV000097150. The authors can provide any additional information required to reanalyze the data reported in this paper upon request.",
+  "code_availability_statement": null,
+  "text_source": "pmc_fulltext",
+  "text_length": 79427,
+  "raw_text_available": true
+}

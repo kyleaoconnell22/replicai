@@ -1,0 +1,11 @@
+pmid,doi,modality,funding_type,is_computational,total_score,max_possible_score,reproducibility_pct,audit_minutes,D1_data_findable_score,D1_data_findable_applicable,D1_data_findable_confidence,D2_data_accessible_score,D2_data_accessible_applicable,D2_data_accessible_confidence,D3_code_methods_available_score,D3_code_methods_available_applicable,D3_code_methods_available_confidence,D4_environment_reconstructable_score,D4_environment_reconstructable_applicable,D4_environment_reconstructable_confidence,D5_results_match_score,D5_results_match_applicable,D5_results_match_confidence
+41610471,10.1016/j.neo.2026.101275,genomics_omics,intramural,True,4,10,40.0,0.8,2,True,0.85,0,True,0.8,1,True,0.95,1.0,True,0.7,0.0,True,0.9
+41944570,10.1002/sim.70534,genomics_omics,extramural,True,5,10,50.0,0.6,2,True,0.95,1,True,0.95,2,True,0.95,0.0,True,0.9,0.0,True,0.9
+41483724,10.1016/j.neurobiolaging.2025.12.006,imaging,intramural,True,1,10,10.0,0.3,1,True,0.95,0,True,0.8,0,True,0.8,0.0,True,0.9,0.0,True,0.9
+41578418,10.1002/mrm.70258,imaging,extramural,True,7,10,70.0,0.6,2,True,0.95,2,True,0.95,2,True,0.95,1.0,True,0.95,0.0,True,0.9
+41349930,10.1016/j.jpeds.2025.114933,clinical_ehr,intramural,True,5,10,50.0,0.4,2,True,0.95,1,True,0.95,0,True,0.8,0.0,True,0.9,2.0,True,0.95
+41840339,10.1007/s11606-026-10356-z,clinical_ehr,extramural,True,3,10,30.0,0.3,2,True,0.85,0,True,0.8,0,True,0.8,0.0,True,0.9,1.0,True,0.85
+40461740,10.1007/s11606-025-09631-2,epidemiology,intramural,True,6,10,60.0,0.4,2,True,0.85,2,True,0.8,1,True,0.8,0.0,True,0.9,1.0,True,0.8
+41917024,10.1038/s41467-026-71193-6,epidemiology,extramural,True,6,10,60.0,0.1,2,True,0.95,2,True,0.95,1,True,0.95,1.0,True,0.95,0.0,True,0.9
+41354339,10.1016/j.jbc.2025.111009,wet_lab,intramural,False,5,6,83.3,0.3,2,True,0.85,1,True,0.9,2,True,0.8,,False,,,False,
+41676480,10.1101/2024.10.03.616268,wet_lab,extramural,False,6,6,100.0,0.5,2,True,0.85,2,True,0.95,2,True,0.95,,False,,,False,

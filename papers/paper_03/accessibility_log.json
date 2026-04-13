@@ -1,0 +1,33 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "other",
+      "accession": "ADNI",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "AIBL",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "OASIS3",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

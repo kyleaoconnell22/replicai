@@ -1,0 +1,12 @@
+{
+  "pmid": "40461740",
+  "doi": "10.1007/s11606-025-09631-2",
+  "pmc_id": "PMC12332972",
+  "title": "Patient-Clinician Sex and Race/Ethnicity Concordance and Adherence to Preventive Services Guidelines: MEPS 2018-2020",
+  "journal": "Journal of General Internal Medicine",
+  "funding_type": "intramural",
+  "modality": "epidemiology",
+  "modality_label": "Epidemiology",
+  "is_computational": true,
+  "selection_reason": "NIMHD + NHLBI intramural. Uses PUBLIC MEPS data (ahrq.gov). Multivariable logistic regression. Excellent audit target -- public data + statistical analysis."
+}

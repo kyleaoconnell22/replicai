@@ -1,0 +1,12 @@
+{
+  "pmid": "41578418",
+  "doi": "10.1002/mrm.70258",
+  "pmc_id": "PMC12962220",
+  "title": "Spatial Image Gradient Estimation From the Diffusion MRI Profile",
+  "journal": "Magnetic Resonance in Medicine",
+  "funding_type": "extramural",
+  "modality": "imaging",
+  "modality_label": "Imaging",
+  "is_computational": true,
+  "selection_reason": "Uses PUBLIC Human Connectome Project data + authors made own stimulated-echo data publicly available. dMRI computational method. PMC available."
+}

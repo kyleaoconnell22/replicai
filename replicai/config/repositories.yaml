@@ -1,0 +1,112 @@
+# NIH Reproducibility Study — Repository Patterns
+# URL patterns, APIs, and download methods for common data repositories
+
+repositories:
+  geo:
+    name: "Gene Expression Omnibus"
+    accession_pattern: "GSE\\d+"
+    url_template: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={accession}"
+    download_method: "http"
+    download_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/{prefix}nnn/{accession}/suppl/"
+    auth_required: false
+    notes: "prefix = first 4 chars of accession + 'nnn' for directory"
+
+  sra:
+    name: "Sequence Read Archive"
+    accession_pattern: "(SRR|ERR|DRR)\\d+"
+    project_pattern: "(SRP|ERP|DRP|PRJNA|PRJEB)\\d+"
+    url_template: "https://www.ncbi.nlm.nih.gov/sra/{accession}"
+    download_method: "sra-toolkit"
+    download_command: "prefetch {accession} && fasterq-dump {accession}"
+    auth_required: false
+    notes: "Requires SRA Toolkit installed; large files"
+
+  zenodo:
+    name: "Zenodo"
+    accession_pattern: "10\\.5281/zenodo\\.\\d+"
+    url_pattern: "zenodo\\.org/record(s)?/\\d+"
+    api_url: "https://zenodo.org/api/records/{record_id}"
+    download_method: "http"
+    auth_required: false
+
+  figshare:
+    name: "Figshare"
+    url_pattern: "figshare\\.com/articles/"
+    api_url: "https://api.figshare.com/v2/articles/{article_id}"
+    download_method: "http"
+    auth_required: false
+
+  dryad:
+    name: "Dryad"
+    url_pattern: "datadryad\\.org/stash/dataset/"
+    doi_pattern: "10\\.5061/dryad\\..+"
+    api_url: "https://datadryad.org/api/v2/datasets/{doi}"
+    download_method: "http"
+    auth_required: false
+
+  github:
+    name: "GitHub"
+    url_pattern: "github\\.com/[\\w-]+/[\\w.-]+"
+    download_method: "git_clone"
+    download_command: "git clone {url}"
+    auth_required: false
+
+  tcia:
+    name: "The Cancer Imaging Archive"
+    url_pattern: "cancerimagingarchive\\.net"
+    download_method: "nbia_data_retriever"
+    auth_required: false
+    notes: "May require NBIA Data Retriever tool for large collections"
+
+  openneuro:
+    name: "OpenNeuro"
+    url_pattern: "openneuro\\.org/datasets/ds\\d+"
+    accession_pattern: "ds\\d{6}"
+    download_method: "openneuro_cli"
+    download_command: "openneuro download --snapshot {version} {accession}"
+    auth_required: false
+
+  physionet:
+    name: "PhysioNet"
+    url_pattern: "physionet\\.org/content/"
+    download_method: "wget"
+    auth_required: true
+    notes: "Credentialed access for some datasets; requires PhysioNet account"
+
+  protocols_io:
+    name: "protocols.io"
+    url_pattern: "protocols\\.io/view/"
+    download_method: "http"
+    auth_required: false
+    notes: "Protocol repository, not raw data. Score D3 based on protocol detail."
+
+# URL patterns for detecting repository references in paper text
+detection_patterns:
+  - pattern: "GSE\\d{4,}"
+    repo: "geo"
+  - pattern: "(SRR|ERR|DRR)\\d{6,}"
+    repo: "sra"
+  - pattern: "(SRP|ERP|DRP|PRJNA|PRJEB)\\d+"
+    repo: "sra"
+  - pattern: "zenodo\\.org/record"
+    repo: "zenodo"
+  - pattern: "10\\.5281/zenodo"
+    repo: "zenodo"
+  - pattern: "figshare\\.com"
+    repo: "figshare"
+  - pattern: "datadryad\\.org"
+    repo: "dryad"
+  - pattern: "10\\.5061/dryad"
+    repo: "dryad"
+  - pattern: "github\\.com/[\\w-]+/[\\w.-]+"
+    repo: "github"
+  - pattern: "cancerimagingarchive\\.net"
+    repo: "tcia"
+  - pattern: "openneuro\\.org"
+    repo: "openneuro"
+  - pattern: "ds\\d{6}"
+    repo: "openneuro"
+  - pattern: "physionet\\.org"
+    repo: "physionet"
+  - pattern: "protocols\\.io"
+    repo: "protocols_io"

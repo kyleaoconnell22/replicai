@@ -1,0 +1,49 @@
+# NIH Reproducibility Study — Master Configuration
+# All parameters needed to reproduce the paper selection and audit
+
+random_seed: 42
+
+# PubMed search parameters
+pubmed:
+  date_from: "2026/01/01"
+  date_to: "2026/04/09"
+  date_type: "pdat"  # publication date
+
+  # Intramural NIH papers
+  intramural_query: >-
+    ("research support, n.i.h., intramural"[pt] OR intramural nih[gr])
+
+  # Extramural NIH-funded papers
+  extramural_query: >-
+    "nih"[gr] NOT intramural nih[gr]
+    NOT "research support, n.i.h., intramural"[pt]
+
+  # Boost for papers likely to have accessible data
+  data_availability_boost: >-
+    ("publicly available" OR "GitHub" OR "code availability"
+    OR "data availability" OR "open access" OR "GEO" OR "SRA"
+    OR "Zenodo" OR "Figshare" OR "Dryad")
+
+# dbGaP exclusion patterns (case-insensitive)
+dbgap_exclusion_patterns:
+  - "dbGaP"
+  - "dbgap"
+  - "phs\\d{6}"  # dbGaP study accession format
+  - "controlled access"
+  - "controlled-access"
+  - "data use agreement"
+  - "data use committee"
+  - "restricted access"
+
+# Paper selection
+selection:
+  papers_per_cell: 1         # 1 paper per (modality x funding_type) = 10 total
+  alternates_per_cell: 1     # 1 alternate per cell = 5 extra
+  max_candidates_per_query: 50  # fetch up to 50 candidates per query
+  require_pmc_fulltext: true    # only papers with PMC full text
+
+# Audit parameters
+audit:
+  execution_timeout_seconds: 1800  # 30 minutes per execution attempt
+  max_retries: 2                   # retry failed downloads/builds
+  result_match_tolerance: 0.05     # 5% relative difference for D5=2

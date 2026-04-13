@@ -1,0 +1,24 @@
+{
+  "paper_id": "02",
+  "pmid": "41944570",
+  "analyses": [
+    {
+      "name": "import",
+      "status": "failed",
+      "error": "module 'cosmoDA' has no attribute '__version__'"
+    },
+    {
+      "name": "data_file_LupusCountTable.csv",
+      "status": "loaded",
+      "shape": [352, 12],
+      "columns": ["ind_cov_batch_cov","B","NK","PB","Progen","Prolif","T4","T8","cDC","cM"]
+    },
+    {
+      "name": "data_file_LupusCovariateTable.csv",
+      "status": "loaded",
+      "shape": [352, 8],
+      "columns": ["ind_cov_batch_cov","batch_cov","Processing_Cohort","Age","Sex","pop_cov","Status","SLE_status"]
+    }
+  ],
+  "timestamp": "2026-04-10T15:12:40.029255+00:00"
+}

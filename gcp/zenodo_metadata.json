@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "title": "AI-Assisted Reproducibility Audit of NIH-Funded Biomedical Research in 2026",
+    "upload_type": "dataset",
+    "description": "Complete data, code, and results for an AI-assisted reproducibility study of 10 randomly selected NIH-funded papers published in 2026. Includes: automated audit pipeline (D1-D5 scoring rubric), human-verified scores, AI agent reproduction attempts across 5 biomedical modalities (genomics, imaging, clinical, epidemiology, wet-lab), and 5 publication-ready figures. The study tests whether AI agents can reproduce published findings using only publicly available data and paper text.",
+    "creators": [
+      {
+        "name": "O'Connell, Kyle",
+        "affiliation": "Deloitte Consulting",
+        "orcid": ""
+      }
+    ],
+    "keywords": [
+      "reproducibility",
+      "NIH",
+      "artificial intelligence",
+      "biomedical research",
+      "data sharing",
+      "DMS policy",
+      "open science",
+      "replication"
+    ],
+    "subjects": [
+      {"term": "Reproducibility of Results", "scheme": "MeSH"},
+      {"term": "Artificial Intelligence", "scheme": "MeSH"},
+      {"term": "Biomedical Research", "scheme": "MeSH"}
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {"identifier": "10.1016/j.neo.2026.101275", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1002/sim.70534", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1016/j.neurobiolaging.2025.12.006", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1002/mrm.70258", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1016/j.jpeds.2025.114933", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1007/s11606-026-10356-z", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1007/s11606-025-09631-2", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1038/s41467-026-71193-6", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1016/j.jbc.2025.111009", "relation": "cites", "resource_type": "publication-article"},
+      {"identifier": "10.1101/2024.10.03.616268", "relation": "cites", "resource_type": "publication-article"}
+    ],
+    "notes": "This study was conducted using Claude Code (Anthropic) as the primary AI agent. All prompts, extraction results, and scores are included for full transparency and meta-reproducibility."
+  }
+}

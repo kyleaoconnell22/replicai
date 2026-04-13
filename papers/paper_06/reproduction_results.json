@@ -1,0 +1,253 @@
+{
+  "paper_id": "paper_06",
+  "pmid": "41840339",
+  "doi": "10.1007/s11606-026-10356-z",
+  "title": "Pharmacist-Led Taper with Brief Mindfulness-Informed CBT for Benzodiazepine Deprescribing in Older Adults: A Pilot Trial",
+  "sample_size": 17,
+  "verification_timestamp": "2026-04-09T16:11:28.055153+00:00",
+  "total_checks": 27,
+  "consistent": 23,
+  "appropriate": 1,
+  "minor_inconsistency": 2,
+  "cannot_verify": 1,
+  "inconsistent": 0,
+  "verifiable_checks": 26,
+  "passed_of_verifiable": 24,
+  "consistency_percentage": 92.3,
+  "back_calculated_parameters": {
+    "dose_reduction_SD": 18.09,
+    "dose_reduction_SE": 4.39,
+    "dme_change_SD": 1.94,
+    "dme_change_SE": 0.47,
+    "anxiety_change_SD": 5.64,
+    "anxiety_change_SE": 1.37,
+    "sleep_change_SD": 6.22,
+    "sleep_change_SE": 1.51,
+    "t_critical_16df_95pct": 2.1199
+  },
+  "methods_assessment": {
+    "mixed_effects": "APPROPRIATE",
+    "wilcoxon_signed_rank": "APPROPRIATE",
+    "mcnemar": "APPROPRIATE_LOW_POWER",
+    "overall": "APPROPRIATE for pilot trial"
+  },
+  "overall_assessment": "24 of 26 verifiable checks (92.3%) passed. 2 minor inconsistencies (rounding artifacts in PROMIS Anxiety). 1 check requires individual-level data. No hard inconsistencies found. Statistical methods are appropriate for an N=17 pilot trial.",
+  "checks": [
+    {
+      "check_id": 1,
+      "description": "Recruitment rate: 6.3% = 17/268",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "17/268 = 6.3%, reported 6.3%",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 2,
+      "description": "Retention rate: 100% = 17/17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "17/17 = 100.0%, reported 100%",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 3,
+      "description": "Dose reduction 60.5% consistent with 39.4% remaining",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "100 - 60.5 = 39.5%, reported remaining = 39.4%. Diff = 0.1 pp (rounding artifact if unrounded remaining = ~39.45%)",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 4,
+      "description": "Sustainability: 82.4% = 14/17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "14/17 = 82.4%, reported 82.4%",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 5,
+      "description": "Demographics: 29% female = 5/17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "5/17 = 29.4%, reported 29.0%",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 6,
+      "description": "Recruitment flow: 446 - 105 - 73 = 268",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "446 - 105 - 73 = 268, reported 268",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 7,
+      "description": "6-month breakdown: 14 + 2 + 1 = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "14 + 2 + 1 = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 8,
+      "description": "Dose subgroups: 3 stopped + 8 >=50% + 6 <50% = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "3 + 8 = 11 at >=50%; remaining 6 at <50%; total = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 9,
+      "description": "Benzo indication: 6 anxiety + 5 insomnia + 6 both = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "6 + 5 + 6 = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 10,
+      "description": "PROMIS Sleep categories: 2 + 5 + 10 = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "2 + 5 + 10 = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 11,
+      "description": "PROMIS Anxiety categories: 3 + 6 + 8 = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "3 + 6 + 8 = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 12,
+      "description": "PROMIS Anxiety >5pt subgroups: 6 + 2 + 9 = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "6 decreased + 2 increased + 9 within = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 13,
+      "description": "PROMIS Sleep >5pt subgroups: 4 + 2 + 11 = 17",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "4 decreased + 2 increased + 11 within = 17",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 14,
+      "description": "New medications: 2 + 1 + 1 + 1 = 5",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "melatonin(2) + citalopram(1) + trazodone(1) + eszopiclone(1) = 5",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 15,
+      "description": "Post-intervention tapering: 3 during + 2 after = 5 total stopped",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "3 stopped during + 2 stopped after = 5 total; 4 further tapered (2 of those stopped)",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 16,
+      "description": "Dose reduction CI symmetry and t-distribution consistency",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "CI = (-69.9, -51.3), midpoint = -60.6, point est = -60.5. Margins: lower=9.4, upper=9.2. Back-calc SE = 4.39, SD = 18.1. t_crit(16df) = 2.120. Asymmetry = 0.20000000000000107",
+      "category": "ci_verification"
+    },
+    {
+      "check_id": 17,
+      "description": "DME change CI: perfectly symmetric, t-distribution consistency",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "CI = (-4.5, -2.5), midpoint = -3.5, point est = -3.5. Perfectly symmetric (margin = 1.0 each side). Back-calc SE = 0.472, SD = 1.94. Reconstructed CI = (np.float64(-4.5), np.float64(-2.5))",
+      "category": "ci_verification"
+    },
+    {
+      "check_id": 18,
+      "description": "PROMIS Anxiety CI symmetry",
+      "passed": true,
+      "verdict": "MINOR_INCONSISTENCY",
+      "details": "CI = (-6.5, -0.7), midpoint = -3.6, point est = -3.5. Margins: lower=3.0, upper=2.8. Asymmetry = 0.20000000000000018. Back-calc SE = 1.368, SD = 5.64. Reconstructed CI = (np.float64(-6.4), np.float64(-0.6)). Note: 0.1-0.2 asymmetry is consistent with independent rounding of each CI bound.",
+      "category": "ci_verification"
+    },
+    {
+      "check_id": 19,
+      "description": "PROMIS Sleep CI: perfectly symmetric",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "CI = (-4.9, 1.5), midpoint = -1.7000000000000002, point est = -1.7. Perfectly symmetric (margin = 3.2 each side). Back-calc SE = 1.510, SD = 6.22.",
+      "category": "ci_verification"
+    },
+    {
+      "check_id": 20,
+      "description": "PROMIS Anxiety: 51.8 - 55.2 = -3.4 vs reported -3.5",
+      "passed": true,
+      "verdict": "MINOR_INCONSISTENCY",
+      "details": "Computed: 51.8 - 55.2 = -3.4, reported change = -3.5. Discrepancy = 0.10000000000000009. Explanation: The -3.5 is likely the mixed-effects model coefficient (which adjusts for within-subject correlation), while the raw means were independently rounded. If unrounded values were 55.24 and 51.74, the difference would be 3.50 exactly.",
+      "category": "arithmetic"
+    },
+    {
+      "check_id": 21,
+      "description": "DME absolute change vs percentage reduction cross-check",
+      "passed": false,
+      "verdict": "CANNOT_VERIFY",
+      "details": "Naive: 9.0 * 0.605 = 5.4, but reported DME change = 3.5. These differ because 60.5% is the mean of individual percentage reductions (mean of ratios), while 3.5 DME is the mean of absolute reductions (mean of differences). With high baseline variance (SD=8.6 on mean=9.0), Jensen's inequality guarantees these won't match. No arithmetic error; requires individual-level data to verify.",
+      "category": "cross_check"
+    },
+    {
+      "check_id": 22,
+      "description": "Dose reduction: implied SD from CI is plausible",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "Back-calculated SD = 18.1%. For a percentage reduction bounded [0, 100] with mean 60.5%, an SD of ~18% is plausible (participants ranged widely).",
+      "category": "plausibility"
+    },
+    {
+      "check_id": 23,
+      "description": "Statistical methods appropriate for N=17 pilot trial",
+      "passed": true,
+      "verdict": "APPROPRIATE",
+      "details": "Mixed-effects linear regression: APPROPRIATE for N=17 longitudinal data. Uses all available timepoints (baseline, 2wk, 4wk, 6wk, 8wk, 10wk), handles within-subject correlation, and is preferred over repeated-measures ANOVA for small samples because it does not require complete cases. However, with only 17 subjects, random effects structure should be simple (random intercept only; random slopes would likely be overparameterized). | Wilcoxon signed-rank tests: APPROPRIATE for N=17. Non-parametric test that does not assume normality -- a good choice for small sample sizes where distributional assumptions are hard to verify. Power is limited at N=17, so null results (e.g., sleep p=0.30) should be interpreted cautiously as the study is underpowered for secondary outcomes. | McNemar's test: APPROPRIATE but LOW POWER for N=17. Used for paired binary outcomes (e.g., benzodiazepine use yes/no before vs after). With N=17, the exact version of McNemar's test should be used rather than the chi-square approximation, which requires >= 25 discordant pairs. The paper uses Stata 18.0 which defaults to exact McNemar's for small samples. | OVERALL: Statistical methods are APPROPRIATE for a pilot trial with N=17. The combination of mixed-effects models (longitudinal primary outcome), Wilcoxon signed-rank (non-parametric secondary outcomes), and McNemar's (binary outcomes) represents sound methodology for a small single-arm study. The pilot nature of the study means formal hypothesis testing is secondary to estimating effect sizes and feasibility parameters.",
+      "category": "methods_assessment"
+    },
+    {
+      "check_id": 24,
+      "description": "PROMIS Anxiety: p=0.02 consistent with CI (-6.5 to -0.7) excluding 0",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "CI upper bound = -0.7 < 0, so p < 0.05 expected. Reported p = 0.02. Back-calculated t-statistic = 2.56 on 16 df, two-tailed p = 0.0210. Note: reported p may come from mixed-effects model (different df), so exact match not expected.",
+      "category": "p_value"
+    },
+    {
+      "check_id": 25,
+      "description": "PROMIS Sleep: p=0.30 consistent with CI (-4.9 to 1.5) including 0",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "CI spans zero (-4.9 to 1.5), so p > 0.05 expected. Reported p = 0.3. Back-calculated t-statistic = 1.13 on 16 df, two-tailed p = 0.2767. Consistent with non-significant result.",
+      "category": "p_value"
+    },
+    {
+      "check_id": 26,
+      "description": "Dose reduction: p<.001 plausible from back-calculated t-statistic",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "Back-calc t = 13.79 on 16 df, p = 0.000000. Reported: p < .001. Matches.",
+      "category": "p_value"
+    },
+    {
+      "check_id": 27,
+      "description": "DME change: p<.001 plausible from back-calculated t-statistic",
+      "passed": true,
+      "verdict": "CONSISTENT",
+      "details": "Back-calc t = 7.42 on 16 df, p = 0.000001. Reported: p < .001. Matches.",
+      "category": "p_value"
+    }
+  ]
+}

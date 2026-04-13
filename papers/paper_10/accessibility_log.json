@@ -1,0 +1,33 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "other",
+      "accession": "RRID:CVCL_C1W7",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "RRID:CVCL_Y803",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "FlowRepository",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

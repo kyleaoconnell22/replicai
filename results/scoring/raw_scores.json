@@ -1,0 +1,2792 @@
+[
+  {
+    "paper_id": "01",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:02:52.118246+00:00",
+    "latency_seconds": 17.2,
+    "raw_output_length": 1824,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "All three primary datasets have valid, specific accession numbers: GEO GSE308855 (RNA-seq), GEO GSE317298 (DNA methylation), and SRA PRJNA1402948 (WGS). The data availability statement explicitly names each repository and accession."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "GEO and SRA are publicly accessible repositories requiring only free registration; the download failures in the audit log reflect tool limitations (no SRA downloader implemented, GEO scraper found no files) rather than actual access restrictions. GEO data typically requires free account or direct FTP, and SRA requires sra-tools \u2014 both are standard public access tiers."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A dedicated GitHub repository (shamsalazzam/code_Multi-omics-profiling) is provided for the primary analysis code, and additional well-maintained tool repositories are cited for variant calling (DupCaller, EnsembleVariantCallingPipeline) and mutational signatures (SigProfilerMatrixGenerator). The code availability statement confirms all code is publicly available without restriction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No environment specification file (requirements.txt, environment.yml, Dockerfile) was found in the repository, but the paper explicitly names key packages (DESeq2, RnBeads, ggplot2, mMCP-counter, STAR) allowing partial reconstruction with manual effort; version pins are absent, requiring guesswork for exact reproducibility."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The pipeline failed with a no_entry_point error, producing no output to compare against published findings; results could not be evaluated."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:03:09.192964+00:00",
+    "latency_seconds": 17.1,
+    "raw_output_length": 1801,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with valid accession numbers for all datasets: GEO accessions GSE308855 (RNA-seq) and GSE317298 (DNA methylation), and SRA accession PRJNA1402948 (WGS). All identifiers are unambiguous."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "GEO accessions are publicly listed repositories requiring only free registration, and SRA data is publicly available via NCBI. The automated download checker failed (no downloader implemented for SRA; GEO check found no files), but these are known public repositories accessible via standard tools like prefetch/fasterq-dump and GEO download interfaces \u2014 not a true access barrier."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A dedicated GitHub repository (shamsalazzam/code_Multi-omics-profiling) is provided for all analysis code, and the paper explicitly states all code is publicly available without restriction. Three additional well-maintained tool repositories are also cited (mMCP-counter, DupCaller, SigProfilerMatrixGenerator)."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No environment specification file (requirements.txt, environment.yml, Dockerfile) was found in the repository, but the paper and code reference specific R packages (DESeq2, RnBeads, ggplot2, mMCP-counter, STAR) without pinned versions, requiring manual effort to reconstruct the environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The automated pipeline failed with a no_entry_point error, indicating the repository lacks a clear execution entry point or runner script, making automated result reproduction impossible without significant manual intervention."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:03:54.826300+00:00",
+    "latency_seconds": 45.6,
+    "raw_output_length": 1841,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with valid accession numbers for all primary datasets: GEO accessions GSE308855 (RNA-seq) and GSE317298 (DNA methylation), and SRA accession PRJNA1402948 (WGS). Repository identifiers are unambiguous and explicitly stated in the paper."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "GEO accessions returned 'No downloadable files found,' suggesting data may be embargoed or not yet fully released at time of audit despite the paper stating public availability; SRA download failure reflects a tool limitation rather than actual inaccessibility, as SRA data is generally public via free toolkit. Partial credit given for stated public intent with confirmed tooling-side barriers."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "Primary analysis repository at github.com/shamsalazzam/code_Multi-omics-profiling is provided along with four additional tool repositories (mMCP-counter, DupCaller, EnsembleVariantCallingPipeline, SigProfilerMatrixGenerator). The audit log confirms a README and dependency spec were found, meeting the fully available criteria."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No formal environment specification file (requirements.txt, environment.yml, renv.lock, or Dockerfile) was found in the repository. The paper mentions key R packages (DESeq2, RnBeads, ggplot2, mMCP-counter, STAR) but without version pins, requiring guesswork to reconstruct the exact environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution failed with a 'no_entry_point' error, preventing any output from being generated. Without a runnable pipeline, results could not be compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:05:16.456170+00:00",
+    "latency_seconds": 81.6,
+    "raw_output_length": 1572,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with unambiguous primary accessions for all reported datasets: GEO GSE308855 and GSE317298, and SRA PRJNA1402948. These identifiers are sufficient to locate the study data from the paper."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Accessibility was not demonstrated in the audit: both GEO accessions returned no downloadable files, and the SRA dataset was not successfully retrieved. Based on the available checks, the study data could not actually be downloaded."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links a dedicated GitHub repository for the analysis code and cites the main external tools used, so methods/code are at least partially available. However, the provided audit artifacts do not verify that all key scripts, parameters, and end-to-end instructions needed for full reproduction are present."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files were found, no build was attempted successfully, and the reconstruction log shows no pinned dependency manifest such as requirements.txt, environment.yml, or a Dockerfile. That is insufficient to rebuild the computational environment from provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The audit indicates the pipeline failed with no runnable entry point, so no reproduced outputs were generated. Without re-executed results, the published findings cannot be shown to match."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:06:21.514825+00:00",
+    "latency_seconds": 65.1,
+    "raw_output_length": 1566,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with explicit GEO accession numbers (GSE308855, GSE317298) and an SRA BioProject accession (PRJNA1402948) for the primary datasets. The repositories and identifiers are specific and unambiguous."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The supplied accessibility checks did not successfully download any of the listed datasets: both GEO accessions returned no downloadable files and the SRA dataset was not retrievable in the audit workflow. Based on the evidence provided here, public download was not successfully verified."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The paper includes an explicit code availability statement and links a primary GitHub repository for the study's analysis code, with additional external tool repositories also identified. The audit summary indicates the main repository contains the analysis materials and README needed to support reuse."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files were found, no dependency manifest was identified, and no successful build attempt was recorded. The computational environment is therefore not sufficiently specified for reconstruction."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No re-executed results were shown to match the paper, and the audit log reports that the pipeline failed with no runnable entry point. Under the rubric, failure to reproduce output scores as no match."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:07:21.972046+00:00",
+    "latency_seconds": 60.5,
+    "raw_output_length": 1490,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with specific GEO accessions (GSE308855, GSE317298) and an SRA BioProject accession (PRJNA1402948). The repositories and identifiers for the primary datasets are unambiguous."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The recorded download attempts did not retrieve any files from the cited GEO entries, and the SRA dataset was not successfully downloaded in the audit workflow. Based on the available evidence, the datasets were not actually accessible for download."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A study-specific GitHub repository is linked, and the paper states that all analysis code is publicly available. However, the provided audit materials do not verify that the repository contains a complete runnable pipeline with all key scripts, parameters, and instructions."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency or environment specification files were found, and no successful build or reconstruction attempt is documented. The available information does not support rebuilding the computational environment from provided specs."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No reproduced results are documented, and the audit log indicates the pipeline failed before producing comparable outputs. Without successful re-execution, the published findings cannot be shown to match."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:07:40.029892+00:00",
+    "latency_seconds": 18.1,
+    "raw_output_length": 1259,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper includes a clear data availability statement with valid GEO (GSE308855, GSE317298) and SRA (PRJNA1402948) accession numbers for all primary datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts failed for all datasets, with GEO reporting no downloadable files and SRA being inaccessible, preventing retrieval of raw or processed data."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A complete analysis code repository was provided on GitHub with a README and descriptions of the multi-omics profiling pipeline."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No machine-readable environment specification file (e.g., Conda environment.yml or Dockerfile) was found in the repository, although the paper lists the specific software packages and tools used."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The reproduction pipeline failed to produce any output due to the absence of a clear execution entry point, making it impossible to verify published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:09:18.137208+00:00",
+    "latency_seconds": 98.1,
+    "raw_output_length": 1278,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with valid accession numbers for GEO (GSE308855, GSE317298) and SRA (PRJNA1402948) datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts for the specified GEO and SRA datasets failed, with repository checks returning no downloadable files or lacking implementation."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub repository is linked, but it lacks the actual executable R scripts for the analysis, containing only a README and configuration files (.Rproj)."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No dedicated environment specification file (like environment.yml) exists, but the paper explicitly mentions key software versions (e.g., STAR v2.3.5a, R v4.5.1) required for reconstruction."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The analysis pipeline failed to produce matching results; custom re-implementation showed massive discrepancies (e.g., 23 vs 1390 DEGs) due to ambiguous sample metadata."
+      }
+    }
+  },
+  {
+    "paper_id": "01",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:09:38.230907+00:00",
+    "latency_seconds": 20.1,
+    "raw_output_length": 1137,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with specific, valid accession numbers for GEO (GSE308855, GSE317298) and SRA (PRJNA1402948)."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts for all four referenced datasets failed, preventing access to the raw or processed data."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A complete GitHub repository is provided containing all analysis scripts for the multi-omics profiling and immune deconvolution."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "No machine-readable dependency file (e.g., environment.yml) was found, but the manuscript identifies the specific R packages and software tools required for the analysis."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The reproduction attempt failed to produce any output due to the lack of a clear execution entry point in the provided code."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:10:17.070933+00:00",
+    "latency_seconds": 38.8,
+    "raw_output_length": 1602,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "GEO accession GSE174188 and MG-RAST ID mgp401 are explicitly stated in the data availability statement, but the MG-RAST URL has an SSL certificate failure and the Zenodo link (intended for intermediate reproducibility data) returns 404, making that resource no longer findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "GEO data is publicly accessible with free registration (standard practice), and MG-RAST data is publicly available in principle, but the automated downloader has no MG-RAST implementation; the Zenodo record returns 404, meaning the intermediate reproducibility dataset is inaccessible."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub repository for the cosmoDA Python package exists with stated reproduction code, but completeness could not be verified and the Zenodo record hosting intermediate data for reproducing analyses returned 404, leaving gaps in the reproduction pipeline."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The environment reconstruction log found no spec files (no requirements.txt, environment.yml, or Dockerfile), and no successful build attempts were made, meaning the computational environment cannot be reliably reconstructed from provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution failed due to missing code/environment infrastructure, so no outputs could be produced and results could not be compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:11:14.155195+00:00",
+    "latency_seconds": 50.0,
+    "raw_output_length": 1527,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "GEO accession GSE174188 and MG-RAST accession mgp401 are valid identifiers with a clear data availability statement, but the Zenodo record (https://zenodo.org/records/13911623) returns 404 and the MG-RAST URL has SSL certificate failures, making not all references resolvable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Primary datasets on GEO and MG-RAST are publicly available repositories requiring only free registration (matching the D2 score-1 criteria for GEO), but all automated download attempts failed and the Zenodo intermediate-data archive returns 404."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A dedicated cosmoDA Python package repository exists on GitHub with a code availability statement, but the Zenodo record holding intermediate data needed to reproduce analyses returns 404, and the completeness of the GitHub repo's analysis scripts could not be verified."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The environment reconstruction check found no spec files (no requirements.txt, environment.yml, or Dockerfile) and the build failed entirely; the GitHub repo was not successfully analyzed for dependency specifications."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution failed due to inability to reconstruct the environment and retrieve all required data; no re-execution of results was possible."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:11:54.419679+00:00",
+    "latency_seconds": 40.3,
+    "raw_output_length": 1753,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "A data availability statement exists naming all three datasets (GEO GSE174188, MG-RAST mgp401, Zenodo), and the GEO accession is valid and unambiguous; however, the Zenodo record returns 404 and the MG-RAST URL had SSL verification failures, leaving at least two of three sources unconfirmed."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "GEO data (GSE174188) is publicly available via standard free NCBI registration, meeting the partial-accessibility criterion; the Zenodo intermediate data returned a 404 making it inaccessible, and the MG-RAST download was untested due to no implemented downloader, leaving the full dataset set only partially accessible."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub Python package (cosmoDA) and a second repository (ANCOM-BC) are explicitly cited with URLs, and a code availability statement is present; however, no environment spec files were found by the automated checker, the Zenodo intermediate data required for reproducing analyses is at a broken URL, and completeness of the repository could not be confirmed."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The automated environment reconstruction found no dependency specification files (no requirements.txt, environment.yml, or Dockerfile), no build was attempted, and the checker was unable to reconstruct the computational environment from the provided resources."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The pipeline failed with a 'no_code' error status, meaning no re-execution was possible and results could not be compared against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:12:38.145450+00:00",
+    "latency_seconds": 43.7,
+    "raw_output_length": 1537,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper includes a data availability statement and names specific sources, including GEO accession GSE174188 and an MG-RAST identifier. However, not all referenced datasets are unambiguous or intact, because the Zenodo record appears broken and the MG-RAST reference is not fully validated from the paper metadata provided."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "None of the listed datasets were successfully downloaded in the accessibility check. GEO returned no downloadable files, the MG-RAST dataset was not retrievable, and the Zenodo link returned 404."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links to a GitHub repository for the cosmoDA package and mentions code for reproducing analyses, so code availability is more than absent. But the provided audit evidence does not confirm that the full analysis workflow, key scripts, and execution instructions are complete enough for full reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency or environment specification files were found, and there were no successful build attempts. Based on the reconstruction log, the computational environment cannot be rebuilt from the provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "There is no successful re-execution showing reproduced figures or statistics. Because the pipeline could not be run from the available materials, published results could not be matched."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:13:31.411118+00:00",
+    "latency_seconds": 53.3,
+    "raw_output_length": 1806,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data availability statement and names the main sources, including GEO accession GSE174188 and an MG-RAST identifier (mgp401). However, the Zenodo intermediate-data link is broken and the MG-RAST reference is not fully unambiguous from the provided checks, so the data are only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The provided accessibility checks did not successfully download any of the listed datasets: GEO returned no downloadable files, the MG-RAST dataset was not retrievable in the audit workflow, and the Zenodo record returned 404. Based on the evidence given, the data are not actually accessible."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links to a GitHub repository for the cosmoDA package and another related codebase, and the methods summary gives a reasonably detailed description of the analysis pipeline. But there is no verification here that the repository contains all scripts, execution instructions, and full parameterization needed for complete reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The environment reconstruction log found no dependency specification files and no successful build attempt. Without requirements, environment manifests, container specs, or pinned software versions, the computational environment cannot be cleanly reconstructed from the provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No re-execution evidence is provided, and the audit log indicates the pipeline could not be run because usable code/environment support was not established. Since the published results were not reproduced, there is no demonstrated match to the paper's findings."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:14:20.485653+00:00",
+    "latency_seconds": 49.1,
+    "raw_output_length": 1728,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data availability statement and names public sources for the main datasets, including GEO accession GSE174188 and MG-RAST accession mgp401. However, the Zenodo record appears broken and not all dataset identifiers/links are fully unambiguous, so findability is only partial."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "None of the listed datasets were successfully downloaded in the accessibility checks: GEO returned no downloadable files, MG-RAST was not retrievable in the audit workflow, and the Zenodo record returned 404. Under the rubric, failed downloads across all referenced datasets support a score of 0."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub repository for cosmoDA is explicitly linked, and the paper provides a substantive methods description of the analysis pipeline. But there is no evidence here that the repository contains a complete, fully executable reproduction package with all scripts, instructions, and parameters, so this is only partially available."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency or environment specification files were found, and there were no successful build attempts. Without pinned dependencies, version information, or a reconstructable environment spec, the environment cannot be rebuilt from the provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results were not re-executed because the code/environment could not be reconstructed, so no output was produced for comparison with the published figures or statistics. Per the rubric, failure to produce comparable output yields a score of 0."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:14:34.444433+00:00",
+    "latency_seconds": 14.0,
+    "raw_output_length": 1031,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Valid accession numbers are provided for primary datasets (GEO and MG-RAST), but the Zenodo link for intermediate data is broken (404)."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "None of the referenced datasets could be successfully downloaded via automated checks, with errors ranging from 404s to certificate failures."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "While GitHub repositories are linked, they were flagged as incomplete for full reproduction during the audit process."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files (e.g., environment.yml, requirements.txt) were found in the provided repositories to rebuild the environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The reproduction attempt failed to produce any output due to the inability to reconstruct the environment and missing code components."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:14:51.291737+00:00",
+    "latency_seconds": 16.8,
+    "raw_output_length": 1115,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Accession numbers are provided for GEO and MG-RAST, but the Zenodo repository link for intermediate data returns a 404 error."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts for all three data sources failed, including a 404 error for Zenodo and lack of accessible files for GEO."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub repository is provided, but it is incomplete as it lacks the necessary scripts and specifications to execute the analysis."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The repository contains no dependency specification files (requirements.txt, environment.yml), preventing reconstruction of the computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The reproduction attempt failed to produce any output because the provided code and environment could not be initialized."
+      }
+    }
+  },
+  {
+    "paper_id": "02",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:15:09.340292+00:00",
+    "latency_seconds": 18.0,
+    "raw_output_length": 1177,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Accession numbers for GEO and MG-RAST are provided, but the supplemental Zenodo link is broken (404) and the MG-RAST link failed SSL validation."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "All automated download attempts failed, including a 404 for the Zenodo records and no downloadable files identified for the GEO accession."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A GitHub repository is linked for the cosmoDA tool, but it lacks the complete set of scripts or documentation required for full reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The study provides no environment specification files (e.g., requirements.txt, environment.yml), preventing reconstruction of the computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Reproduction was not possible because the pipeline could not be initialized or executed due to missing software dependencies and inaccessible data."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:15:26.518905+00:00",
+    "latency_seconds": 17.2,
+    "raw_output_length": 1603,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "All three datasets (ADNI, AIBL, OASIS3) are named with URLs provided, but access requires institutional approval and credentialing rather than simple accession numbers \u2014 the data is identifiable but not straightforwardly locatable via standard repository identifiers."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "ADNI, AIBL, and OASIS3 are publicly known cohorts accessible via free registration and data use agreements, but none allow direct open download \u2014 all require application and approval processes, placing them in the partially accessible tier."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is linked, but the methods section details the full analysis pipeline including named tools (TrUE-Net, FSL FLIRT/FNIRT/FAST, CapAIBL), statistical approaches (linear mixed effects, MICE imputation), and processing steps with sufficient specificity to partially reconstruct the workflow, though key parameters and scripts are absent."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications, environment files, container definitions, or software version pins are provided; only tool names are mentioned without version information, making environment reconstruction impossible without substantial guesswork."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No analysis code was provided, so the pipeline cannot be executed and results cannot be verified against the published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:15:43.802732+00:00",
+    "latency_seconds": 17.3,
+    "raw_output_length": 1394,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "All three datasets (ADNI, AIBL, OASIS3) are named with URLs provided, but access requires institutional application/registration rather than simple accession numbers pointing to immediately locatable records."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "ADNI, AIBL, and OASIS3 are publicly accessible but require free registration and data use agreement approval, not direct download; no automated downloader succeeded but human access is feasible via standard application processes."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is linked or mentioned, but the methods section provides detailed pipeline steps including named software tools (TrUE-Net, FSL FLIRT/FNIRT/FAST, CapAIBL) with sufficient procedural detail to partially reconstruct the analysis, though key parameters and scripts are absent."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files, environment configs, containers, or software version information are provided; only tool names are mentioned without versions or installation instructions."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code was available to execute, so results could not be re-run or compared against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:15:58.913327+00:00",
+    "latency_seconds": 15.1,
+    "raw_output_length": 1351,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "All three datasets (ADNI, AIBL, OASIS3) are named with URLs provided, but access requires institutional registration and application approval rather than simple accession numbers pointing to specific data releases."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "ADNI, AIBL, and OASIS3 are publicly accessible but require free registration and data access applications; none are directly downloadable without going through a request/approval process."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is linked, but the methods section provides sufficient detail on the analysis pipeline (TrUE-Net, FSL tools, CapAIBL, linear mixed effects models, MICE imputation) to partially reconstruct the analysis, though key parameters and scripts are absent."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files, software version pins, containers, or environment specs are provided; only tool names are mentioned in the methods section without versions or configuration details."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code is available to re-execute the pipeline, making quantitative or qualitative result matching impossible."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:17:32.898329+00:00",
+    "latency_seconds": 94.0,
+    "raw_output_length": 1404,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper identifies all three source cohorts unambiguously as ADNI, AIBL, and OASIS3, with corresponding study websites. Those dataset names are sufficient to locate the underlying data sources from the paper."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The datasets are associated with established cohort portals, but they are not directly downloadable as open files from the paper and typically require application or registration-based access. That makes them only partially accessible under the rubric."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code repository or code availability statement is provided. However, the paper does describe the main analysis workflow, statistical models, and major software tools, so methods are partially available even though code is missing."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification, dependency file, container, or software version pinning is reported. The named tools alone are insufficient to rebuild the computational environment reliably."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The published results cannot be independently re-executed from the provided materials because no runnable code or reconstructable environment is available. As a result, result matching cannot be demonstrated."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:18:40.802347+00:00",
+    "latency_seconds": 67.9,
+    "raw_output_length": 1445,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper identifies the three source cohorts (ADNI, AIBL, and OASIS3) and their host portals, so the underlying data sources can be located. However, it does not provide dataset-level accession numbers, release versions, or exact identifiers for the analyzed subsets."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The datasets appear to come from managed-access cohort portals rather than direct public file downloads, and no successful public download was verified in the audit. That makes the data only partially accessible rather than openly downloadable without special access steps."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code repository or scripts were provided. The paper does describe the main pipeline components and statistical methods, but not at a level that yields a complete, directly executable reproduction workflow."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files, version-pinned dependencies, container definitions, or build instructions were found. The computational environment cannot be reconstructed from the provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Because no runnable code or full pipeline was available, the analysis could not be re-executed. Without a successful rerun, the published results cannot be evaluated for matching."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:19:45.264936+00:00",
+    "latency_seconds": 64.5,
+    "raw_output_length": 1419,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper identifies all three source datasets explicitly as ADNI, AIBL, and OASIS3, with associated repository URLs. Those dataset identifiers are unambiguous and sufficient to locate the underlying cohorts from the article."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The study relies on named public cohort resources, but the audit did not verify successful dataset downloads and no direct file-level download links or accession-level records were confirmed. Accessibility is therefore only partially demonstrated from the provided evidence."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code repository or scripts were cited. The paper does provide a high-level workflow and names the main software tools used, but key implementation details and executable code are missing."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency file, container, or version-pinned environment specification was found, and no successful build information was available. The computational environment cannot be reconstructed from the provided materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No executable code or rebuildable environment was available, so the analysis could not be rerun. Because the pipeline could not be executed, the published results could not be checked for agreement."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:20:30.798819+00:00",
+    "latency_seconds": 45.5,
+    "raw_output_length": 1111,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study clearly identifies the ADNI, AIBL, and OASIS3 repositories and provides their respective URLs, making the datasets unambiguously findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The datasets are accessible through their respective repositories but require registration and adherence to data use agreements for access."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis scripts or code repository links were provided, leaving the specific implementation of the analysis pipeline unavailable."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The computational environment cannot be reconstructed because no dependency specifications or software versioning information were provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Results could not be verified via re-execution as no analysis code was made available for the study."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:21:03.411637+00:00",
+    "latency_seconds": 32.6,
+    "raw_output_length": 1153,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study clearly identifies three specific public repositories (ADNI, AIBL, and OASIS3) and provides their respective URLs."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Access to ADNI, AIBL, and OASIS3 requires formal application, data use agreements, and institutional approval, which falls under restricted access requiring institutional credentials."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis scripts or code repository were provided for the study's specific implementation of the imaging pipeline or statistical models."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No computational environment specifications, dependency files (e.g., requirements.txt, environment.yml), or version pins were included."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results could not be verified or matched because the necessary analysis code was not available to produce any output."
+      }
+    }
+  },
+  {
+    "paper_id": "03",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:21:30.912792+00:00",
+    "latency_seconds": 27.5,
+    "raw_output_length": 1108,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with working URLs for three major public repositories (ADNI, AIBL, and OASIS3)."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "While the repositories are public, they require free registration and formal data use agreements to access the raw and processed imaging data."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or specific analysis scripts were provided for the longitudinal mixed effects modeling or the WMH segmentation pipeline."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "There are no dependency specifications, version pins, or environment files provided to reconstruct the computational workspace."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Quantitative matching was not possible because the analysis pipeline was not provided and could not be re-executed."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:21:53.055735+00:00",
+    "latency_seconds": 22.1,
+    "raw_output_length": 1500,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "All four datasets are referenced with URLs, but the NITRC URLs (STE dataset and code toolbox) are missing the protocol prefix and appear to have access issues; the HCP and ScienceDB references are valid and resolvable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "HCP data portal and ScienceDB DOI both successfully downloaded (though HCP requires free registration/data use agreement); NITRC-hosted STE dataset and code failed to download due to no implemented downloader, leaving primary dataset accessibility uncertain."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "Code is provided as part of a public MATLAB toolbox on NITRC with the estimateSpatialGradient function named explicitly, but the toolbox could not be downloaded/verified and no README, parameter documentation, or execution instructions are confirmed present."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files (requirements.txt, environment.yml, Dockerfile) were found and no software version information was extractable; the MATLAB toolbox was inaccessible so environment reconstruction cannot be assessed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution was not possible due to inability to access the code repository and data, so results could not be re-executed or compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:22:09.367275+00:00",
+    "latency_seconds": 16.3,
+    "raw_output_length": 1556,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Data availability statements exist with URLs for all four datasets, but the NITRC URLs (www.nitrc.org/projects/ste and www.nitrc.org/projects/csaodf-hough) are missing the protocol prefix and returned HTTP 0 errors, making them partially broken. HCP and ScienceDB URLs are valid."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "HCP dataset page and ScienceDB MTE dataset were successfully downloaded without authentication, but the NITRC STE dataset and code toolbox could not be accessed due to broken URLs or missing downloader support, leaving 2 of 4 resources inaccessible."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "MATLAB code is referenced as part of a public NITRC toolbox (csaodf-hough) and the specific function (estimateSpatialGradient) is named, but the NITRC URL was not accessible for verification, and no README or execution instructions were confirmed available."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files (requirements.txt, environment.yml, Dockerfile) were found, no software versions are specified beyond the MATLAB language, and the code repository could not be accessed to assess further."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution was not possible due to inaccessible code repository and absence of a reconstructable environment, so results could not be verified against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:22:47.914011+00:00",
+    "latency_seconds": 38.5,
+    "raw_output_length": 1584,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Two of four references are clearly findable (HCP with full URL, MTE dataset with DOI). The two NITRC URLs are missing the 'https://' protocol prefix, making them technically malformed, though a human reader could interpret them; no accession numbers are provided for any dataset."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The MTE dataset downloaded successfully via DOI; HCP data requires free registration to access actual files; the NITRC STE and code repositories could not be verified by the automated checker (no downloader implemented), but NITRC is a public archive that typically requires free registration."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A MATLAB code repository is referenced at NITRC and the specific function (estimateSpatialGradient) is named, but the repository could not be verified as complete, no README or execution instructions are provided, and no MATLAB version or required toolbox dependencies are specified."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification of any kind was found (no requirements.txt, environment.yml, Dockerfile, or MATLAB version/toolbox list); the build log returned no spec files and the build failed entirely."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Pipeline execution failed with 'no_code' status because the code repository could not be accessed or downloaded, so no re-execution of results was possible."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:23:30.109307+00:00",
+    "latency_seconds": 42.2,
+    "raw_output_length": 1751,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data/code availability statement with specific sources for the HCP dataset, the MTE dataset, the STE dataset, and the MATLAB toolbox. However, two NITRC references are only given as bare URLs without accession identifiers and were flagged as broken/incomplete in the audit, so not all resources are unambiguously findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Two referenced resources were successfully downloaded without authentication, showing that some study data are publicly accessible. But the STE dataset and toolbox were not successfully retrieved in the audit workflow, so accessibility is only partial across all referenced materials."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links to a public MATLAB toolbox and states that the core `estimateSpatialGradient` function is included there, so some analysis code is available. There is no evidence of a complete reproducible repository with full scripts, documentation, or all execution details needed to rerun the full analysis end to end."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files were found, and no dependency pins, install instructions, or container definitions were provided. Based on the reconstruction log, the computational environment cannot be rebuilt from the supplied materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No successful re-execution of the analysis is documented, and the audit log states the pipeline could not be run because usable code/environment materials were insufficient. Without a runnable pipeline, the published results cannot be checked for agreement."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:24:29.857323+00:00",
+    "latency_seconds": 59.7,
+    "raw_output_length": 1638,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper names all datasets with specific repository pages or a DOI, including HCP, ScienceDB, and the authors' NITRC project pages. Even though the NITRC links are presented as bare URLs, the repository and project identifiers are still unambiguous and sufficient to locate the data."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Two referenced datasets were successfully retrieved without authentication, but the NITRC-hosted resources were not actually downloaded in the audit. That supports partial public accessibility, but not a clean demonstration that all study data are directly downloadable."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links to a public MATLAB toolbox containing the key `estimateSpatialGradient` function, so some analysis code is available. However, there is no evidence of a complete reproducibility package with full scripts, versioning, or execution instructions for the full analysis pipeline."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No `requirements.txt`, `environment.yml`, Dockerfile, or comparable environment specification was found. Software dependencies and versions are not pinned well enough to rebuild the computational environment from the paper materials alone."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results were not independently reproduced because no runnable pipeline or reconstructable environment was available from the provided materials. Without a successful re-execution, the published quantitative results cannot be verified as matching."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:25:12.286805+00:00",
+    "latency_seconds": 42.4,
+    "raw_output_length": 1504,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data availability statement and names specific sources for the HCP, ScienceDB, and NITRC datasets. However, some dataset links are incomplete or unresolved in the extracted references, so not all datasets are unambiguously findable from the paper alone."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The HCP and ScienceDB resources were successfully reached/downloaded without authentication, but the NITRC-hosted dataset/toolbox were not successfully downloaded in the audit workflow. This supports partial rather than full accessibility."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper links to a public MATLAB toolbox containing the key `estimateSpatialGradient` function, so code availability is at least partially addressed. But there is no evidence here of a complete reproducible analysis repository, pinned versions, or full execution instructions."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency files, environment specifications, container files, or software version pins were found. The provided materials do not support rebuilding the computational environment from a formal spec."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No successful end-to-end re-execution of the analysis is documented, so the published results could not be compared against reproduced outputs. Under the rubric, inability to run the pipeline yields no match."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:25:29.131645+00:00",
+    "latency_seconds": 16.8,
+    "raw_output_length": 1104,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides valid links for HCP and ScienceDB datasets, but the authors' primary STE dataset link on NITRC failed accessibility checks."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Secondary datasets were successfully accessed, but the authors' primary experimental STE data on NITRC could not be downloaded."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "Analysis code is referenced as a MATLAB toolbox on NITRC, but the repository was not successfully verified as complete or documented."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications or environment configuration files were provided to reconstruct the MATLAB execution environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Computational results could not be verified as the pipeline failed to execute due to missing code and environment components."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:26:05.246091+00:00",
+    "latency_seconds": 36.1,
+    "raw_output_length": 1224,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a Data Availability Statement with links to multiple datasets; however, the NITRC links for the primary STE dataset were reported as malformed or broken (missing protocol)."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The HCP dataset requires registration and a Data Use Agreement, and automated attempts to access the authors' primary datasets on NITRC failed."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The authors link to a MATLAB toolbox on NITRC, but the repository could not be successfully verified as complete or functional by automated verification tools."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files (e.g., toolbox versions or dependency lists) were provided to reconstruct the MATLAB computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The pipeline failed to produce results because the code was not successfully retrieved and the environment could not be reconstructed."
+      }
+    }
+  },
+  {
+    "paper_id": "04",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:26:20.289125+00:00",
+    "latency_seconds": 15.0,
+    "raw_output_length": 1313,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data availability statement with links to multiple repositories, including HCP and ScienceDB which are valid; however, links to the authors' own STE dataset on NITRC were missing protocols or failed verification."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "While the HCP and Multi-TE datasets were successfully downloaded, the authors' primary STE dataset on NITRC was not accessible during the automated check."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A MATLAB toolbox on NITRC is referenced and contains the core algorithm, but the repository appears to be a general toolbox rather than a complete set of reproduction scripts."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications, version requirements, or environment configuration files (e.g., Dockerfile, Conda) were provided for the MATLAB code."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results could not be verified because the analysis pipeline failed to execute due to the absence of code accessibility and environment configuration."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:26:34.498162+00:00",
+    "latency_seconds": 14.2,
+    "raw_output_length": 1148,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Three ClinicalTrials.gov accession numbers are valid and findable, but the Figshare URL is broken (missing a '.' in 'figshare.com'), making one of four data references unreachable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "ClinicalTrials.gov registrations do not provide downloadable patient-level data, and the Figshare link is broken; no underlying study data can actually be downloaded."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or analysis scripts are linked; the data availability statement mentions only generated datasets in a supplementary repository, with no statistical analysis code provided."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository exists, so no dependency specifications or environment files are available to reconstruct a computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No analysis code was available to re-execute, so results cannot be verified against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:26:50.773964+00:00",
+    "latency_seconds": 16.3,
+    "raw_output_length": 1492,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Three ClinicalTrials.gov accession numbers are clearly provided (NCT00001595, NCT00001522, NCT00001723), but the Figshare URL is broken (missing a dot: 'figsharecom' instead of 'figshare.com'), making the generated datasets unfindable. Partial findability due to this broken link."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "ClinicalTrials.gov registrations do not provide downloadable patient-level data \u2014 they are trial registry entries, not data repositories. The Figshare link is broken and returned a DNS resolution error, so no study data can be downloaded."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code or repository is provided. However, the methods section describes the study design, DXA measurements, statistical approach (Spearman correlations, Mann-Whitney, t-tests), and matched cohort design in sufficient detail for partial reproduction, though key analysis scripts and exact statistical parameters are absent."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository, dependency specification, or software environment details were provided, making computational environment reconstruction impossible."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or executable pipeline was provided, so results cannot be re-executed or verified against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:27:08.137323+00:00",
+    "latency_seconds": 17.4,
+    "raw_output_length": 1375,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Three ClinicalTrials.gov accession numbers are provided (NCT00001595, NCT00001522, NCT00001723), but these point to trial registrations rather than the underlying patient data. The Figshare link for supplementary data contains a typo ('figsharecom' missing the dot), making it broken and unfindable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The Figshare URL is malformed and returns a DNS resolution error; ClinicalTrials.gov registrations do not provide downloadable patient-level datasets. No actual study data can be downloaded."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is provided, but the methods section describes the analytical approach in reasonable detail (DXA measurements, specific statistical tests, software implied by Spearman correlations and t-tests), though not at the level needed for full reproduction without guesswork on implementation."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository, dependency specification, or software environment files of any kind were provided or found."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code was available to execute, so results cannot be reproduced or compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:27:51.277998+00:00",
+    "latency_seconds": 43.1,
+    "raw_output_length": 1415,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper lists three ClinicalTrials.gov protocol IDs and a Figshare repository for generated datasets, so some sources are identifiable from the manuscript. However, the Figshare link is malformed/broken and the trial registrations do not unambiguously locate the underlying study datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No study dataset was shown to be publicly downloadable. The Figshare dataset could not be reached, and the ClinicalTrials.gov records are protocol registrations rather than accessible downloadable data files."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, scripts, or code availability statement were provided. The methods describe measurements and analyses at a high level but not in enough operational detail to reproduce the computational workflow."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency files, software environment specification, container, or version-pinned analysis setup were provided. Without code or environment metadata, the computational environment cannot be rebuilt."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or executable pipeline was available, so the reported results could not be rerun and compared against the publication. This prevents any reproducibility check of the published statistics."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:28:37.264102+00:00",
+    "latency_seconds": 46.0,
+    "raw_output_length": 1466,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides three ClinicalTrials.gov protocol IDs and mentions supplementary generated datasets in Figshare, but the Figshare link is malformed and the cited protocol registrations do not unambiguously identify downloadable study datasets. This makes the underlying data only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No cited dataset was successfully downloadable from the provided references. The ClinicalTrials.gov records are study registrations rather than accessible patient-level datasets, and the Figshare link does not resolve."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, scripts, or code availability statement are provided. The methods summary describes the study at a high level but does not supply a reproducible analysis workflow with executable details."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency files, software version specifications, container definitions, or environment setup instructions are reported. Without code or environment metadata, the computational environment cannot be reconstructed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Because no analysis code or runnable pipeline is available, the reported results could not be independently re-executed for comparison. As a result, published findings could not be validated against reproduced outputs."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:29:19.567387+00:00",
+    "latency_seconds": 42.3,
+    "raw_output_length": 1354,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper points to ClinicalTrials.gov protocol IDs and a Figshare supplementary-data link, so there is at least some attempt to identify underlying sources. However, the Figshare link is broken and the protocol registrations do not unambiguously locate all analyzable study datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No study dataset was successfully downloaded from the references provided. The Figshare supplementary-data link failed, and the ClinicalTrials.gov registrations do not provide direct access to the underlying analytic data."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, scripts, or code availability statement were identified. The methods summary is high level and does not provide enough procedural detail to fully reproduce the analysis."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No computational environment specification was provided. There were no dependency files, container definitions, or version-pinned software details from which to rebuild the environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The published results could not be re-executed because no code or runnable pipeline was available. Without a reproducible workflow, result matching could not be assessed."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:29:31.523318+00:00",
+    "latency_seconds": 12.0,
+    "raw_output_length": 1160,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper includes a data availability statement with ClinicalTrials.gov identifiers and a Figshare link, but the Figshare URL is malformed (missing a period) and could not be resolved."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No datasets could be downloaded; the supplementary data link failed to resolve and the clinical trial records did not provide direct access to the raw study data."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or code availability statement was provided for the statistical analysis performed in this study."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The computational environment cannot be reconstructed as no dependency files, software versions, or scripts were provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Results could not be verified because the analysis pipeline could not be executed due to the total absence of code and data."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:29:43.733119+00:00",
+    "latency_seconds": 12.2,
+    "raw_output_length": 895,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "ClinicalTrials.gov accession numbers are provided for protocols, but the supplementary Figshare data link is malformed and broken."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "None of the datasets were accessible; the Figshare link failed due to a malformed URL and protocol IDs do not provide raw data access."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, analysis scripts, or code availability statement were provided for the study."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No computational environment specifications or dependency files were provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Reproduction was not possible because no analysis code was provided to re-execute the pipeline."
+      }
+    }
+  },
+  {
+    "paper_id": "05",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:30:02.177157+00:00",
+    "latency_seconds": 18.4,
+    "raw_output_length": 1056,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "A data availability statement is present with repository links and trial identifiers, but the Figshare URL is malformed (missing a dot) and unreachable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "None of the data sources were accessible; the Figshare download failed due to the broken link and ClinicalTrials.gov does not host raw patient-level data."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis scripts or code repository were referenced or provided in the paper."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The computational environment cannot be rebuilt because no dependency specifications or software versioning information were provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Re-execution of the results was impossible due to the total absence of analysis code."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:30:18.045294+00:00",
+    "latency_seconds": 15.9,
+    "raw_output_length": 1546,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper references a ClinicalTrials.gov registration (NCT06119308), which provides trial metadata, but no data availability statement exists and no repository or accession numbers for the underlying patient-level data are provided. The trial registration is findable but does not constitute the study dataset itself."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No patient-level data or study datasets are publicly available for download; the only reference is a ClinicalTrials.gov trial registration which contains protocol metadata only, not the research data used in the analysis."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository or analysis scripts are provided, but the methods section describes statistical approaches in sufficient detail (mixed-effect linear regression, Wilcoxon Signed-Rank, McNemar's tests, Stata 18.0) that an analyst could attempt reproduction\u2014falling short of full availability due to absence of actual code or detailed parameter specifications."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification files, Dockerfile, or environment configuration are provided; only the software name (Stata 18.0) is mentioned without any further environment details."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or data are available to re-execute the pipeline, making result verification impossible."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:30:34.099336+00:00",
+    "latency_seconds": 16.0,
+    "raw_output_length": 1555,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "A ClinicalTrials.gov registration (NCT06119308) is provided, which is a valid and locatable reference, but no actual patient-level data repository or accession number for downloadable datasets is mentioned. The trial registration describes the study but does not link to deposited research data."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No patient-level data, EHR records, or analysis datasets are deposited in any accessible repository. The only reference is a ClinicalTrials.gov trial registration, which does not provide downloadable research data."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is provided, but the methods section describes the statistical analysis pipeline in reasonable detail (mixed effect linear regression, Wilcoxon Signed-Rank, McNemar's tests, Stata 18.0), sufficient for a statistician to attempt reproduction, though specific model syntax and parameters are not provided."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification, environment file, or containerization is provided. Only the software name and version (Stata 18.0) is mentioned, which is insufficient to reconstruct a full computational environment without the actual analysis scripts."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or data are available to re-execute the analysis, so results cannot be verified computationally."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:30:50.207965+00:00",
+    "latency_seconds": 16.1,
+    "raw_output_length": 1397,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The study is registered on ClinicalTrials.gov (NCT06119308), which provides a findable reference, but no patient-level data repository or accession numbers for the actual study data are provided; the trial registration is not a data deposit."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No data availability statement is present and no datasets were deposited in a public repository; the only reference is a ClinicalTrials.gov registration, which contains trial metadata but not the underlying study data."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section describes statistical analyses in sufficient detail (mixed-effects linear regression, Wilcoxon Signed-Rank, McNemar's tests, Stata 18.0) to partially reconstruct the analysis, but no code repository or analysis scripts were provided."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository, dependency specification, or environment files were provided; only the software name (Stata 18.0) is mentioned, which is insufficient to reconstruct a computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or data were made available, so re-execution of the pipeline is not possible and results cannot be verified."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:31:47.210671+00:00",
+    "latency_seconds": 57.0,
+    "raw_output_length": 1353,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The paper has no data availability statement and does not identify a repository or accession for the participant-level study data. The cited ClinicalTrials.gov registration (NCT06119308) is a trial record, not a clear locator for the datasets analyzed."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No publicly downloadable study dataset is identified from the paper materials provided. The trial registration may be viewable, but it does not make the underlying raw or processed data openly downloadable."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or code availability statement is reported. Although the paper names the statistical approaches and Stata 18.0, that is not enough detail to reproduce the full analysis workflow."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency file, script archive, container, or environment specification is provided beyond mentioning Stata 18.0. That is insufficient to rebuild the computational environment without substantial guesswork."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The published results cannot be re-executed because no analysis code or accessible underlying dataset is available. Without a runnable pipeline, result matching cannot be demonstrated."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:32:41.097639+00:00",
+    "latency_seconds": 53.9,
+    "raw_output_length": 1433,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The paper provides no data availability statement and no repository link or accession for the underlying study dataset. The ClinicalTrials.gov registration (NCT06119308) identifies the trial but does not locate the participant-level data used in the analyses."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No public study dataset is identified as downloadable from the paper. The only cited record is a ClinicalTrials.gov registration, and the accessibility check found no downloadable data files from that reference."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository or code availability statement is provided. However, the paper does describe the main analytic methods and software used (for example, mixed-effects linear regression and Stata 18.0), which gives a partial but incomplete basis for reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "There is no requirements file, environment specification, container, or runnable analysis package. Mentioning Stata 18.0 alone is not enough to rebuild the computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results cannot be re-executed because neither the underlying dataset nor analysis code is publicly available. Without a runnable pipeline, the published statistics cannot be independently checked for agreement."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:33:38.055450+00:00",
+    "latency_seconds": 57.0,
+    "raw_output_length": 1419,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The paper has no data availability statement and does not identify a repository or accession number for the participant-level study data. The only identifier provided is a ClinicalTrials.gov registration number, which points to the trial record rather than the analyzed dataset."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No underlying study dataset is publicly downloadable from the information provided in the paper. The ClinicalTrials.gov entry is not a downloadable raw or processed dataset for the reported analyses."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code repository or code availability statement is provided. However, the paper does describe the main statistical methods and names the software used (Stata 18.0), so the methods are only partially available."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The computational environment cannot be rebuilt from the paper because no dependency file, container, or executable analysis scripts are provided. Mentioning Stata 18.0 alone is insufficient to reconstruct the full environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results cannot be independently re-executed because neither the underlying data nor the analysis code are available. Without a runnable pipeline, the published findings cannot be matched."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:34:40.314285+00:00",
+    "latency_seconds": 62.3,
+    "raw_output_length": 1232,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a valid ClinicalTrials.gov registration number (NCT06119308), which serves as a clear and findable accession for the study metadata."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No raw datasets are available for download; ClinicalTrials.gov only hosts summary results and metadata, and no other data availability statement or link was provided."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis code repository or supplementary scripts were provided to accompany the publication."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "The computational environment cannot be reconstructed as there are no dependency files, Dockerfiles, or specific software version details provided beyond the mention of Stata 18.0."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Independent re-execution of the analysis was not possible due to the lack of raw data and code, although the reported statistics showed strong internal arithmetic consistency."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:35:02.105646+00:00",
+    "latency_seconds": 21.8,
+    "raw_output_length": 1023,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study is registered on ClinicalTrials.gov with a valid and unambiguous accession number (NCT06119308) provided in the paper."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Individual participant-level data is not publicly available or downloadable from the trial registry or any other linked repository."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis scripts or code repository were provided or referenced in the paper."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No computational environment specifications or dependency files were provided to reconstruct the analysis environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Numerical results could not be re-executed as the necessary analysis code and raw data were not shared."
+      }
+    }
+  },
+  {
+    "paper_id": "06",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:35:49.602976+00:00",
+    "latency_seconds": 47.5,
+    "raw_output_length": 1195,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a valid and unambiguous accession number (NCT06119308) for the clinical trial registration, which serves as the primary identifier for the study data."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The raw participant-level dataset is not available for download; the trial registration only provides summary results and metadata, which are insufficient for re-analysis."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No analysis code, scripts (e.g., Stata .do files), or repository links were provided to reproduce the statistical findings."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "There are no dependency specifications or environment configuration files provided to reconstruct the computational environment used for the analysis."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Reproducibility could not be verified because the analysis pipeline could not be executed in the absence of both code and raw data."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:36:03.592953+00:00",
+    "latency_seconds": 14.0,
+    "raw_output_length": 1183,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with explicit URL to MEPS public dataset at ahrq.gov; both the dataset download page and survey design page are referenced with working links."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "Both MEPS URLs resolved successfully without authentication; MEPS is a fully public dataset downloadable directly from AHRQ's website."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "Code availability is 'upon reasonable request' only \u2014 no repository or scripts provided; however, the methods section details the analysis pipeline (multivariable logistic regression, predicted marginal prevalences, exclusion criteria) with enough specificity for partial reproducibility."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository, dependency files, or software version specifications provided; environment cannot be reconstructed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code was available to execute; pipeline could not be run and results could not be verified."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:36:19.518748+00:00",
+    "latency_seconds": 15.9,
+    "raw_output_length": 1123,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with explicit URL to the MEPS public download page (https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp) and specific years (2018 and 2020) identified."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "Both MEPS URLs returned successful downloads without authentication; MEPS is a fully public dataset from AHRQ with no registration required."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository is provided; the code availability statement says 'available upon reasonable request to the corresponding author,' which does not constitute verifiable or immediate access."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification, environment file, or code repository exists, making environment reconstruction impossible."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code was available to execute, so results could not be reproduced or compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:36:35.291934+00:00",
+    "latency_seconds": 15.8,
+    "raw_output_length": 1493,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with a working URL pointing to the MEPS public download page at ahrq.gov; both data references are valid and unambiguous."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The MEPS download page is publicly accessible without a paywall, but downloading actual data files from MEPS requires navigating a multi-step process and agreeing to data use terms; the accessibility check retrieved the HTML portal pages (40-83 KB) rather than actual data files, indicating full raw data is not directly downloadable via a single HTTP/FTP link."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section describes the analysis pipeline in sufficient detail (exclusion criteria, variable construction, multivariable logistic regression, predicted marginal prevalences), but no code repository is provided and the code availability statement only offers code 'upon reasonable request,' which does not meet full availability criteria."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No code repository, dependency specification files, or software environment details were provided; reconstruction is not possible without the code itself."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code was available to execute, so results could not be re-run or compared against published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:37:22.060636+00:00",
+    "latency_seconds": 46.8,
+    "raw_output_length": 1397,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement pointing to the public MEPS download page and related survey documentation. The repository locations are unambiguous for the 2018 and 2020 datasets used in the study."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "The referenced MEPS pages were reachable and downloadable without authentication or institutional access. The study relies on public government survey data that are openly available."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No public code repository or analysis scripts are provided, and the code is only available upon reasonable request. However, the paper does describe the main analytic workflow and regression-based methods at a level that partially supports reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No requirements file, environment specification, Dockerfile, or software version details were provided. Without executable code or dependency information, the computational environment cannot be rebuilt from the paper."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The published results could not be independently re-executed because no analysis code or runnable pipeline was available. As a result, there is no basis to verify whether reproduced outputs match the reported estimates."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:38:05.543098+00:00",
+    "latency_seconds": 43.5,
+    "raw_output_length": 1413,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement pointing to the public MEPS download site and identifies the study years used (2018 and 2020). The dataset source is unambiguous and the referenced pages were reachable."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "The MEPS data pages were successfully accessed without authentication barriers. The underlying dataset is publicly available from AHRQ and does not require special institutional access."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository or downloadable analysis scripts were provided, and the paper states that computing code is available only upon reasonable request. However, the methods section describes the analytic workflow and modeling approach in enough detail to count as partial availability."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No requirements file, environment specification, container, or software version information was provided. Without code or dependency details, the computational environment cannot be rebuilt from the paper materials."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The published results could not be re-executed because no analysis code or runnable environment was available. As a result, there was no reproducible pipeline to compare against the reported estimates."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:38:44.211132+00:00",
+    "latency_seconds": 38.7,
+    "raw_output_length": 1457,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper identifies the MEPS dataset and provides specific AHRQ/MEPS URLs for the 2018 and 2020 public-use files. The repository and dataset source are unambiguous from the paper metadata."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "The accessibility check shows the referenced MEPS pages were successfully reached and downloaded without authentication. The underlying data source is publicly available through AHRQ."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No code repository or analysis scripts are publicly linked, but the paper includes a code availability statement indicating code is available upon reasonable request. The methods are described at a high level, but not enough to count as fully available code/methods."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency files, container specifications, or version-pinned environment details were provided. Without public code or software specifications, the computational environment cannot be reconstructed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results could not be re-executed because no code or runnable pipeline was available. That prevents any direct comparison between reproduced and published results."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:38:54.141015+00:00",
+    "latency_seconds": 9.9,
+    "raw_output_length": 1047,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with working links to the public MEPS repository."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All datasets are fully accessible and downloadable from the Agency for Healthcare Research and Quality (AHRQ) without restrictions."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A high-level methods summary is provided, but the analysis code is only available 'upon reasonable request' rather than in a public repository."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications or software environment details were provided due to the lack of a code repository."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Independent verification of results could not be performed because the analysis scripts were not provided."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:39:10.600426+00:00",
+    "latency_seconds": 16.5,
+    "raw_output_length": 1063,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides clear links to the Medical Expenditure Panel Survey (MEPS) datasets at the Agency for Healthcare Research and Quality."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All referenced datasets are publicly available for direct download without the need for registration or institutional credentials."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper describes the analysis pipeline and statistical methods in detail, but the computing code is not provided in a public repository."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications (e.g., requirements.txt, environment.yml) or software version details were provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The results could not be reproduced because the analysis scripts were not publicly available."
+      }
+    }
+  },
+  {
+    "paper_id": "07",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:39:27.300081+00:00",
+    "latency_seconds": 16.7,
+    "raw_output_length": 1140,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides clear, working links to the public Medical Expenditure Panel Survey (MEPS) datasets used in the analysis."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All referenced datasets are fully downloadable from the Agency for Healthcare Research and Quality (AHRQ) website without restrictions."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "A detailed high-level description of the analysis pipeline is provided, but the actual computing code is only available upon reasonable request to the authors."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No software dependency specifications or containerization files were provided to allow for the reconstruction of the computational environment."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Numerical results could not be independently verified because the analysis scripts were not provided to re-execute the pipeline."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:39:41.207815+00:00",
+    "latency_seconds": 13.9,
+    "raw_output_length": 1205,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper references a publicly available dataset of ~200,000 Mtb whole genome sequences, indicating data exists in a public repository, but no specific repository name, accession number, or URL is provided in the extracted metadata."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The dataset is described as 'publicly available,' suggesting it is accessible without special credentials, but without a confirmed repository or accession number it cannot be verified as fully accessible."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or code availability statement was found, and no analysis scripts or software tools are listed in the extracted metadata."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications, software versions, or containerization information were provided, making environment reconstruction impossible."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or pipeline was available to execute, so results could not be reproduced or compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:39:56.675121+00:00",
+    "latency_seconds": 15.5,
+    "raw_output_length": 1363,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper references a publicly available dataset of ~200,000 Mtb whole genome sequences, indicating data exists in a public repository, but no specific accession numbers, repository names, or URLs are provided in the extracted metadata \u2014 only a vague description."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Whole genome sequence datasets of this scale are typically hosted on public repositories like NCBI/ENA with free registration required, but without confirmed accession numbers or working links, full accessibility cannot be verified; partial credit given based on the 'publicly available' characterization."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, analysis scripts, or code availability statement is present; the extraction is abstract-only and no software tools or workflow details are documented."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications, software versions, or containerization information are provided, making environment reconstruction impossible."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or executable pipeline is available, so results cannot be re-executed or compared to published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:40:12.540861+00:00",
+    "latency_seconds": 15.9,
+    "raw_output_length": 1440,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper references a publicly available dataset of ~200,000 Mtb whole genome sequences, indicating data exists in a public repository, but no specific repository name, accession number, or URL is provided in the extracted metadata\u2014only a vague description."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Public whole genome sequence databases (e.g., NCBI, ENA) are generally accessible without paywalls, and large Mtb WGS datasets are known to be publicly available; however, without a specific accession or link, actual accessibility cannot be confirmed from the paper alone."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, analysis scripts, or code availability statement are present; the metadata was extracted from abstract only and lists no software tools, parameters, or detailed methods beyond a high-level description of the phylogeographic analysis pipeline."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specifications, software versions, containerization, or workflow manager details are provided; no code is available from which an environment could be reconstructed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or executable pipeline is available, making re-execution and results matching impossible."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:40:52.206432+00:00",
+    "latency_seconds": 39.7,
+    "raw_output_length": 1461,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The paper metadata contains no data availability statement, repository link, accession number, or dataset identifier. The only reference is a vague mention of a publicly available ~200,000-sequence dataset, which is not sufficient to locate the data from the paper."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No dataset URLs, accession numbers, or repository records were provided, and the accessibility check shows no successful download attempts. Because the underlying data cannot be located from the paper, they cannot be downloaded or accessed."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository or code availability statement is listed, and no software tools or executable analysis details are provided. The methods summary is too high-level to reproduce the computational phylogeographic analysis."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files, software versions, package lists, or container/workflow definitions were found. Without code or dependency information, the computational environment cannot be rebuilt."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "There was no code or runnable pipeline available, so the published analyses could not be re-executed. As a result, the reported clade identification and phylogeographic findings could not be checked against reproduced results."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:41:31.476385+00:00",
+    "latency_seconds": 39.3,
+    "raw_output_length": 1521,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The abstract references a large public dataset of Mtb genomes, but provides no data availability statement, repository name, URL, or accession identifiers. The datasets used in the analysis therefore cannot be located unambiguously from the paper information provided."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No dataset links, accession numbers, or download records are available, and the accessibility check shows no successful download attempts. Because the underlying data cannot be concretely located from the paper materials here, they are not accessible for reproducibility purposes."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "No code repository, code availability statement, or analysis scripts are referenced. The methods summary is only high level and does not provide enough implementation detail, software specification, or parameters to reproduce the analysis."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files, software versions, package list, container, or workflow definition are provided. Without any computational environment details, the analysis environment cannot be reconstructed."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The reported results cannot be re-executed because no code, runnable pipeline, or reconstructable environment is available. As a result, there is no way to test whether reproduced outputs match the published findings."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:42:11.103026+00:00",
+    "latency_seconds": 39.6,
+    "raw_output_length": 1392,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 0,
+        "justification": "The paper metadata only mentions a publicly available dataset of about 200,000 Mtb genomes, but provides no repository name, accession number, URL, or data availability statement. From the paper information provided, the datasets cannot be unambiguously located."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "No dataset links, accession IDs, or download records are available in the audit materials. Because the underlying data cannot be specifically identified from the paper information, accessibility could not be established."
+      },
+      "D3_code_methods_available": {
+        "score": 0,
+        "justification": "There is no code availability statement, no linked repository, and no listed analysis scripts or software tools. The methods summary is only high-level and does not provide enough procedural detail to reproduce the computational analysis."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No environment specification files, software versions, package lists, or container information were found. Without any computational environment details, reconstruction is not possible."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "No code or executable pipeline was available, and no rerun results were produced. As a result, the published findings could not be reproduced or compared against the reported results."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:43:01.795857+00:00",
+    "latency_seconds": 50.7,
+    "raw_output_length": 1173,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides a comprehensive list of 5,909 ENA/SRA run accessions in Supplementary Data 1, which are unambiguous and verified."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All referenced datasets are publicly available on the European Nucleotide Archive (ENA) and were successfully verified to be downloadable without registration."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "Detailed methods and parameters for the 11-step analytical pipeline are provided, though no code repository or analysis scripts were shared."
+      },
+      "D4_environment_reconstructable": {
+        "score": 0,
+        "justification": "No dependency specification (e.g., environment.yml, Dockerfile) was provided, and version numbers for most software tools were not specified."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "Due to the absence of shared code and the high computational cost of the pipeline, the results could not be re-executed for quantitative verification."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:43:42.176282+00:00",
+    "latency_seconds": 40.4,
+    "raw_output_length": 1260,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides a supplementary CSV file containing all 5,909 ENA/SRA run accessions used in the analysis, making the datasets unambiguous and fully findable."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All datasets are hosted in public repositories (ENA/SRA) and were verified to be fully accessible for download without registration or restrictions."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section provides a detailed description of the 11-step analysis pipeline and specific software tools, but no code repository or analysis scripts were shared."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "Key software tools and some version numbers are documented in the methods, though no official environment specification file (like a Dockerfile or Conda YAML) was provided."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The analysis pipeline could not be re-executed due to the absence of shared code and scripts, preventing a verification of the primary phylogeographic results."
+      }
+    }
+  },
+  {
+    "paper_id": "08",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:44:40.859948+00:00",
+    "latency_seconds": 58.7,
+    "raw_output_length": 1545,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The full text provides a clear data availability statement indicating all 5,909 Mtb whole genome sequence accessions are listed in Supplementary Data 1 and available in the European Nucleotide Archive (ENA)."
+      },
+      "D2_data_accessible": {
+        "score": 2,
+        "justification": "All datasets are stored in the public ENA repository and can be downloaded via direct HTTP/FTP links without registration; accessibility was verified for a representative sample of accessions."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "While no code repository or analysis scripts are provided, the methods section is highly detailed, specifying an 11-step pipeline, specific software tools with some versions, and key parameters for reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": 1,
+        "justification": "The computational environment can be reconstructed from the detailed methods description as all software tools (BWA-MEM, GATK, IQ-TREE 2, etc.) are open source, though manual effort is required due to the lack of a formal dependency specification."
+      },
+      "D5_results_match": {
+        "score": 0,
+        "justification": "The re-executed results do not match the published findings because the full analysis pipeline was not executed due to the absence of shared code and the significant computational resources required for processing 5,909 genome sequences."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:44:56.322671+00:00",
+    "latency_seconds": 15.5,
+    "raw_output_length": 1344,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "A clear data availability statement names the MassIVE repository with a specific accession number (MSV000097150), unambiguously identifying where the proteomics data for the key figures can be located."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "MassIVE is a public repository that provides free access after standard (free) registration, so data should be publicly accessible, but the automated downloader was not implemented for MassIVE and could not confirm download success; the repository is a well-established public archive without paywalls or institutional credential requirements."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section describes the experimental pipeline in reasonable detail (CRISPR-KO generation, Seahorse assays, LC-MS/MS proteomics, imaging) with named software tools and statistical tests, but no code repository is provided and key analysis scripts (Python/R code, parameter settings) are absent, leaving computational steps only partially reproducible."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:45:14.212366+00:00",
+    "latency_seconds": 17.9,
+    "raw_output_length": 1298,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "A clear data availability statement names the MassIVE repository with a specific, unambiguous accession number (MSV000097150) covering proteomics data for multiple key figures."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "MassIVE is a public repository that permits free access without institutional credentials, but requires navigating the MassIVE web interface (free registration may be needed); the automated downloader had no MassIVE implementation, not a true access failure. Partial score is appropriate given free-but-not-direct-HTTP access."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section details CRISPR-Cas9 protocols, Seahorse assay parameters, LC-MS/MS settings, and statistical approaches with named software (Proteome Discoverer 2.4, Prism 10.0, Python, R, g:Profiler), but no code repository is linked and key analysis scripts (Python/R) are not shared; a fallback 'available upon request' clause covers remaining data."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:45:29.329958+00:00",
+    "latency_seconds": 15.1,
+    "raw_output_length": 1254,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "Clear data availability statement with a specific MassIVE accession number (MSV000097150) for raw and processed proteomics data; repository and dataset identifier are unambiguous."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "MassIVE is a public repository requiring free registration; the automated downloader was not implemented for MassIVE but the dataset should be publicly accessible via the MassIVE web interface without special credentials or paywall."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The methods section provides detailed wet-lab protocols including CRISPR-Cas9 knockout generation, Seahorse assays, LC-MS/MS proteomics, and microscopy, with software tools listed (Proteome Discoverer, ImageJ, Prism, Python, R, g:Profiler); however, no analysis code repository is provided and additional data are listed only as 'available upon request,' leaving computational analysis scripts unshared."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:46:59.323813+00:00",
+    "latency_seconds": 90.0,
+    "raw_output_length": 1330,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a clear MassIVE accession (MSV000097150) for the proteomics data, so that portion of the study is findable. However, other datasets behind the Seahorse, microscopy, and related wet-lab figures are not separately deposited and are only covered by an 'upon request' statement."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The proteomics dataset appears to be publicly downloadable from MassIVE without special authentication, and the failed automated attempt reflects missing downloader support rather than access denial. But only that subset of the study data is openly accessible; the remaining underlying experimental data are not clearly downloadable from a public repository."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "No analysis code repository is provided. The paper describes the experimental workflow, software, and statistical tests, but the provided evidence does not establish a fully specified wet-lab protocol with all critical reagent identifiers and parameters needed for straightforward replication."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable for this wet-lab paper."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable for this wet-lab paper."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:48:00.169550+00:00",
+    "latency_seconds": 60.8,
+    "raw_output_length": 1564,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper gives a clear MassIVE accession (MSV000097150) for the proteomics data, so part of the study data is findable. However, that accession covers only selected figures, and the statement says additional information is available only upon request, so not all datasets are unambiguously locatable from the paper."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The deposited proteomics dataset appears intended for public access through MassIVE, but the rest of the study data are not clearly publicly downloadable and instead require contacting the authors. The automated check did not verify a download because no MassIVE downloader was implemented, so full public accessibility was not demonstrated."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "This is a wet-lab study, and the paper reports detailed experimental methods spanning CRISPR knockout generation, Seahorse assays, LC-MS/MS proteomics, microscopy, and statistical analysis. The audit log indicates reagents and protocols are described in sufficient detail for methodological reproduction even though no separate code repository is provided."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as a wet-lab study rather than a computational workflow."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as a wet-lab study and the rubric does not score rerun result matching for this modality."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:49:08.297197+00:00",
+    "latency_seconds": 68.1,
+    "raw_output_length": 1356,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper gives a clear MassIVE accession (MSV000097150) for the proteomics dataset, so at least part of the study data is locatable from the manuscript. However, the availability statement only covers selected figures and says additional information is available upon request, so not all underlying datasets are fully findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "The proteomics data are stated to be in MassIVE, which suggests at least some public access, but accessibility was not fully demonstrated here and the audit did not confirm a successful download. Additional underlying data are only offered upon request, so access is partial rather than complete."
+      },
+      "D3_code_methods_available": {
+        "score": 1,
+        "justification": "The paper reports the overall wet-lab workflow, sample sizes, statistical tests, and software used, which provides a substantial methods description. But no code repository is linked, and the provided record does not establish a fully detailed reproducible protocol with all critical reagent and execution details."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable to this wet-lab study under the rubric."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable to this wet-lab study under the rubric."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:49:31.943637+00:00",
+    "latency_seconds": 23.6,
+    "raw_output_length": 1077,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper includes a clear data availability statement providing the MassIVE accession number MSV000097150 for all primary proteomics datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The datasets could not be downloaded during the accessibility check because no downloader was implemented for the MassIVE repository."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The methods section provides detailed protocols for CRISPR-Cas9 knockout generation, Seahorse assays, and proteomics analysis, including specific software versions and statistical tests."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "This is a wet-lab study; computational environment reconstruction is not applicable."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "This is a wet-lab study; computational results matching is not applicable."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:49:57.607650+00:00",
+    "latency_seconds": 25.7,
+    "raw_output_length": 971,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with a valid MassIVE accession number (MSV000097150) for the primary proteomics datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts for the MassIVE dataset failed, and the repository access could not be verified during the audit."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The paper provides detailed experimental protocols for CRISPR knockout generation, metabolic assays, and proteomics, including specific software tools and statistical methods."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable for a wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable for a wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "09",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:50:22.732845+00:00",
+    "latency_seconds": 25.1,
+    "raw_output_length": 1026,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement with a valid MassIVE accession number (MSV000097150) for the proteomics data."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The automated accessibility check was unable to download the dataset from the MassIVE repository, failing the verification of accessibility."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The methods section provides detailed protocols for cell culture, CRISPR-Cas9 knockout generation, and metabolic assays, along with specified software tools and statistical tests."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "This dimension is not applicable for a wet-lab/assay study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "This dimension is not applicable for a wet-lab/assay study."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "claude",
+    "run": 1,
+    "timestamp": "2026-04-09T20:50:37.387397+00:00",
+    "latency_seconds": 14.6,
+    "raw_output_length": 1287,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Cell line RRIDs (CVCL_C1W7, CVCL_Y803) are provided and identifiable, and a GitHub repository is linked; however, the raw flow cytometry data is only promised to 'be made available' in FlowRepository without a specific accession number, making that dataset not yet fully findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Cell lines are accessible via repositories like Coriell/vendor with free registration (RRID-traceable), and the GitHub code/analysis data is publicly accessible; however, raw flow cytometry data has no current FlowRepository accession and cannot be downloaded, leaving primary data only partially accessible."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A public GitHub repository (SerranoLab/Golden_etal_2024) contains detailed protocols and R-based analysis workflows, and the methods section describes reagents, concentrations, catalog numbers, and statistical approaches in sufficient detail for reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "claude",
+    "run": 2,
+    "timestamp": "2026-04-09T20:50:56.029866+00:00",
+    "latency_seconds": 18.6,
+    "raw_output_length": 1254,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Cell line RRIDs are provided for both hiPSC lines, and a GitHub repository is linked, but the flow cytometry data is described as 'will be made available' in FlowRepository with no accession number provided, making that dataset only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Cell lines are accessible via public repositories (Coriell/HipSci) with free registration, and the GitHub code/analysis inputs are publicly accessible, but the raw flow cytometry data has not yet been deposited in FlowRepository and is therefore inaccessible."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A comprehensive GitHub repository (SerranoLab/Golden_etal_2024) provides detailed protocols, R analysis workflows, input data, and visualization code; the methods section also includes reagent details, catalog numbers, and statistical methods sufficient for reproduction."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 this is a wet-lab/assay paper."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 this is a wet-lab/assay paper."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "claude",
+    "run": 3,
+    "timestamp": "2026-04-09T20:51:10.703159+00:00",
+    "latency_seconds": 14.7,
+    "raw_output_length": 1211,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "Cell line RRIDs are provided (CVCL_C1W7, CVCL_Y803) and a GitHub repository is linked, but raw flow cytometry data is stated to 'will be made available' in FlowRepository with no accession number yet assigned, leaving primary data only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 1,
+        "justification": "Cell lines are accessible via RRID registries (Cellosaurus) with free registration, and the GitHub repository with analysis code/input data is publicly accessible, but raw flow cytometry data has not yet been deposited in FlowRepository at time of publication."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A comprehensive GitHub repository (SerranoLab/Golden_etal_2024) provides detailed protocols, analysis workflows, R code with input data and processing steps, and the methods section includes reagent catalog numbers, concentrations, and statistical methods."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable \u2014 wet-lab study."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "codex",
+    "run": 1,
+    "timestamp": "2026-04-09T20:51:50.043266+00:00",
+    "latency_seconds": 39.3,
+    "raw_output_length": 1152,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper provides a data availability statement and names FlowRepository, but no dataset accession, direct link, or unambiguous identifier for the raw flow cytometry files is provided. The listed RRIDs refer to cell lines/materials rather than deposited study datasets."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The underlying study data were not actually downloadable from the information provided. The statement that raw data 'will be made available' does not establish current public access."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A public GitHub repository is provided for protocols and analysis workflows, and the paper reports detailed wet-lab methods for the assay. This meets the rubric standard for making methods/protocol information available."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as wet-lab rather than computational."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as wet-lab rather than computational."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "codex",
+    "run": 2,
+    "timestamp": "2026-04-09T20:52:32.918528+00:00",
+    "latency_seconds": 42.9,
+    "raw_output_length": 1316,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper includes a data availability statement and names FlowRepository, but it does not provide a specific accession number or direct dataset link for the flow cytometry data. The listed RRIDs identify cell lines rather than deposited study datasets, so the primary data are only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The primary flow cytometry data were described as data that \"will be made available,\" and no working public dataset identifier or downloadable files were provided in the extracted record. The accessibility checks also did not yield any downloadable study data."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The paper links an open GitHub repository with detailed protocols and analysis workflows, and the extracted summary indicates the methods include reagents, protocols, and statistical analysis details. For a wet-lab study, this meets the standard for fully available methods."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as a wet-lab study under the rubric."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable because this paper is classified as a wet-lab study under the rubric."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "codex",
+    "run": 3,
+    "timestamp": "2026-04-09T20:53:14.698471+00:00",
+    "latency_seconds": 41.8,
+    "raw_output_length": 1406,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 1,
+        "justification": "The paper identifies the cell lines with RRIDs and states that raw flow cytometry data will be deposited in FlowRepository, so there is a data availability statement and some locating information. However, no specific FlowRepository accession or direct dataset link is provided for the primary data, so the full dataset is only partially findable."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The primary flow cytometry datasets were not downloadable from the information provided, and the statement says the data 'will be made available,' indicating they are not publicly accessible yet. No successful public download path is documented for the study data."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "The paper links an open GitHub repository with detailed protocols and analysis workflows, and the manuscript reports substantial experimental and statistical methods detail. For a wet-lab study, this meets the criterion for fully available methods/protocol information."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Not applicable because this is a wet-lab paper and the rubric marks D4 as N/A for non-computational studies."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Not applicable because this is a wet-lab paper and the rubric marks D5 as N/A for non-computational studies."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "gemini",
+    "run": 1,
+    "timestamp": "2026-04-09T20:53:56.805593+00:00",
+    "latency_seconds": 42.1,
+    "raw_output_length": 947,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides unambiguous identifiers including valid RRIDs for cell lines and specifies FlowRepository for the experimental data."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "The raw flow cytometry datasets are not currently downloadable, as the paper indicates they 'will be made available' and automated checks failed."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A comprehensive GitHub repository is provided containing detailed analysis code, protocols, and reagent information."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Dimension is not applicable to wet-lab studies."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Dimension is not applicable to wet-lab studies."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "gemini",
+    "run": 2,
+    "timestamp": "2026-04-09T20:54:09.312912+00:00",
+    "latency_seconds": 12.5,
+    "raw_output_length": 1018,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The paper provides a clear data availability statement and uses unambiguous identifiers (RRIDs) for cell lines and mentions FlowRepository for raw data."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Raw datasets could not be downloaded; the FlowRepository accession number was not provided, and the text indicates data 'will be made available' rather than providing an immediate link."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A comprehensive GitHub repository is provided containing both the analysis code and detailed wet-lab protocols for the EpiFlow method."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "Dimension not applicable to wet-lab modality."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "Dimension not applicable to wet-lab modality."
+      }
+    }
+  },
+  {
+    "paper_id": "10",
+    "agent": "gemini",
+    "run": 3,
+    "timestamp": "2026-04-09T20:54:31.060022+00:00",
+    "latency_seconds": 21.7,
+    "raw_output_length": 1096,
+    "parse_success": true,
+    "scores": {
+      "D1_data_findable": {
+        "score": 2,
+        "justification": "The study provides clear data availability statements with a working GitHub link and references to specific repositories (FlowRepository) and identifiers (RRIDs)."
+      },
+      "D2_data_accessible": {
+        "score": 0,
+        "justification": "Automated download attempts for the referenced datasets failed, and raw flow cytometry data is described as 'will be made available' rather than being currently accessible."
+      },
+      "D3_code_methods_available": {
+        "score": 2,
+        "justification": "A comprehensive GitHub repository is provided containing detailed protocols, analysis workflows, and R package documentation for the EpiFlow method."
+      },
+      "D4_environment_reconstructable": {
+        "score": null,
+        "justification": "This is a wet-lab study; computational environment reconstruction is not applicable."
+      },
+      "D5_results_match": {
+        "score": null,
+        "justification": "This is a wet-lab study; computational result matching is not applicable."
+      }
+    }
+  }
+]

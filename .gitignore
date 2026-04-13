@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.venv/
+env/
+*.conda/
+
+# Data (large files - track metadata only)
+papers/*/data/
+papers/*/execution/
+*.fastq*
+*.bam
+*.h5
+*.h5ad
+*.tar.gz
+*.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem

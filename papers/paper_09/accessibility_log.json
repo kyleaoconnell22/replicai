@@ -1,0 +1,15 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "MassIVE",
+      "accession": "MSV000097150",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for massive",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

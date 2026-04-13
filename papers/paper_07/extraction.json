@@ -1,0 +1,105 @@
+{
+  "data_references": [
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "https://meps.ahrq.gov/mepsweb/survey_comp/survey.jsp",
+      "description": "Medical Expenditure Panel Survey (MEPS) study design and survey instruments",
+      "is_primary": false
+    },
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp",
+      "description": "Medical Expenditure Panel Survey (MEPS) publicly available dataset for 2018 and 2020",
+      "is_primary": true
+    }
+  ],
+  "code_references": [],
+  "key_results": [
+    {
+      "result_id": "sex_concordance_prevalence",
+      "type": "statistic",
+      "description": "Overall prevalence of patient-clinician sex concordance",
+      "value": "60.2%",
+      "is_primary": false
+    },
+    {
+      "result_id": "race_ethnicity_concordance_prevalence",
+      "type": "statistic",
+      "description": "Overall prevalence of patient-clinician racial and/or ethnic concordance",
+      "value": "69.1%",
+      "is_primary": false
+    },
+    {
+      "result_id": "female_sex_concordance",
+      "type": "statistic",
+      "description": "Sex concordance prevalence among females vs males",
+      "value": "52.5% vs. 69.8%, p < 0.01",
+      "is_primary": true
+    },
+    {
+      "result_id": "female_influenza_vaccination",
+      "type": "statistic",
+      "description": "Sex concordance effect on influenza vaccination among females",
+      "value": "PR = 1.08, 95% CI = 1.04\u20131.12",
+      "is_primary": true
+    },
+    {
+      "result_id": "female_breast_screening",
+      "type": "statistic",
+      "description": "Sex concordance effect on breast cancer screening among females",
+      "value": "PR = 1.06, 95% CI = 1.01\u20131.10",
+      "is_primary": true
+    },
+    {
+      "result_id": "female_cervical_screening",
+      "type": "statistic",
+      "description": "Sex concordance effect on cervical cancer screening among females",
+      "value": "PR = 1.09, 95% CI = 1.05\u20131.13",
+      "is_primary": true
+    },
+    {
+      "result_id": "race_concordance_low",
+      "type": "statistic",
+      "description": "Low racial/ethnic concordance among non-White patients",
+      "value": "< 25% for AIAN, Black, Latino, and NHPI patients",
+      "is_primary": true
+    }
+  ],
+  "methods_summary": {
+    "study_design": "cross-sectional study",
+    "sample_size": "N = 20,423 adults (unweighted)",
+    "analysis_pipeline": "1) Data extraction from MEPS 2018 and 2020; 2) Exclusion of multiracial participants and those without usual clinician; 3) Creation of concordance variables; 4) Assessment of adherence to 8 preventive services guidelines; 5) Multivariable logistic regression modeling; 6) Calculation of predicted marginal prevalences and prevalence ratios; 7) Population-specific analyses stratified by sex and race/ethnicity",
+    "statistical_methods": [
+      "multivariable logistic regression",
+      "predicted marginal prevalences",
+      "prevalence ratios",
+      "restricted quadratic splines",
+      "interaction terms",
+      "population-specific models",
+      "sensitivity analyses"
+    ],
+    "software_tools": [
+      "SAS version 9.4",
+      "SUDAAN Release 11.0.4"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [
+      "SAS"
+    ],
+    "key_packages": [
+      "SAS version 9.4",
+      "SUDAAN Release 11.0.4"
+    ],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": "The Medical Expenditure Panel Survey (MEPS) is a publicly available dataset, which can be accessed through the Agency for Healthcare Research and Quality at https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp",
+  "code_availability_statement": "Computing code is available upon reasonable request to the corresponding author (P. Strassle).",
+  "text_source": "pmc_fulltext",
+  "text_length": 51377,
+  "raw_text_available": true
+}

@@ -1,0 +1,12 @@
+{
+  "pmid": "41349930",
+  "doi": "10.1016/j.jpeds.2025.114933",
+  "pmc_id": "PMC13056250",
+  "title": "Body Composition and Fat Deposition in Children with Cushing Disease and Associations with Cardiometabolic Risk Factors",
+  "journal": "Journal of Pediatrics",
+  "funding_type": "intramural",
+  "modality": "clinical_ehr",
+  "modality_label": "Clinical/EHR",
+  "is_computational": true,
+  "selection_reason": "NICHD intramural (Bethesda). Retrospective cohort with DXA. Has ClinicalTrials.gov IDs (NCT00001595, NCT00001723, NCT00001522). Tests data sharing from NIH clinical protocols."
+}

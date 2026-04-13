@@ -1,0 +1,12 @@
+{
+  "pmid": "41840339",
+  "doi": "10.1007/s11606-026-10356-z",
+  "pmc_id": "PMC13020675",
+  "title": "Pharmacist-Led Taper with Brief Mindfulness-Informed CBT for Benzodiazepine Deprescribing in Older Adults: A Pilot Trial",
+  "journal": "Journal of General Internal Medicine",
+  "funding_type": "extramural",
+  "modality": "clinical_ehr",
+  "modality_label": "Clinical/EHR",
+  "is_computational": true,
+  "selection_reason": "Registered trial NCT06119308. U Pittsburgh. PROMIS outcome measures (standardized). Logistic regression analysis. PMC available."
+}

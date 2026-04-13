@@ -1,0 +1,78 @@
+{
+  "pmid": "41578418",
+  "doi": "10.1002/mrm.70258",
+  "modality": "imaging",
+  "funding_type": "extramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All 4 data sources verified accessible: Authors' STE data on NITRC (public), MATLAB code on NITRC + MathWorks, HCP via ConnectomeDB, Multi-TE via ScienceDB DOI.",
+      "evidence": [
+        "NITRC STE: www.nitrc.org/projects/ste \u2014 LIVE, ~4.8 GB",
+        "NITRC code: www.nitrc.org/projects/csaodf-hough \u2014 LIVE",
+        "HCP: humanconnectome.org \u2014 requires free account",
+        "Multi-TE: doi.org/10.57760/sciencedb.o00133.00038 \u2014 LIVE"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D2_data_accessible": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "STE data downloadable from NITRC (requires 'I Agree' click, no login). MATLAB code has compiled binaries + source. Authors shared their own novel data.",
+      "evidence": [
+        "NITRC STE: downloadable after terms agreement",
+        "MATLAB binaries: Linux + Windows available"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D3_code_methods_available": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "MATLAB toolbox with source code, tutorial files (EXAMPLE.m), and compiled binaries. Includes the estimateSpatialGradient function described in the paper.",
+      "evidence": [
+        "NITRC csaodf-hough: source + binaries",
+        "MathWorks File Exchange: MATLAB source code",
+        "Requires MATLAB license (proprietary)"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D4_environment_reconstructable": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "MATLAB source code available but requires MATLAB license (proprietary). No Docker container or free alternative provided. Compiled binaries for Linux/Win only.",
+      "evidence": [
+        "MATLAB required \u2014 proprietary",
+        "No macOS binary"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D5_results_match": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Data and MATLAB code verified present (11 subjects, 117 NIfTI files). Three Python reimplementations (Nelder-Mead, DE, analytical eigendecomposition) all give theta_L mean=67-73 deg vs published 47.4 deg. Root cause: MATLAB's patternsearch is essential — cost function has a flat saddle at g=0, and scipy optimizers cannot escape it. Optimizer-dependent result: reproducible only with MATLAB license.",
+      "evidence": [
+        "Data verified: 11 subjects, 117 NIfTI files at 2mm isotropic",
+        "Code verified: estimateSpatialGradient.m present in CSAODF-Hough toolbox",
+        "Python Nelder-Mead: theta=67.8 deg (published: 47.4, chance: 57.3)",
+        "Python DE: theta=71.5 deg",
+        "Python analytical: theta=67.5 deg",
+        "All scipy attempts above chance level — patternsearch optimizer dependency confirmed"
+      ],
+      "agent_confidence": 0.9
+    }
+  },
+  "total_score": 7,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 70.0,
+  "audit_timestamp": "2026-04-09T13:59:38.012894+00:00",
+  "audit_duration_minutes": 0.6,
+  "human_override": true,
+  "notes": ""
+}

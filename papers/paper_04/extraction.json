@@ -1,0 +1,114 @@
+{
+  "data_references": [
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "https://www.humanconnectome.org/study/hcp-young-adult/data-releases",
+      "description": "WashU-UMN Human Connectome Project Young Adult database - 617 subjects with dMRI data acquired on customized Siemens 3T scanner",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "https://doi.org/10.57760/sciencedb.o00133.00038",
+      "description": "Multi-TE (MTE) dataset - preprocessed dMRI images of three subjects with eight different TE values",
+      "is_primary": false
+    },
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "www.nitrc.org/projects/ste",
+      "description": "Authors' anonymized STE dataset - in vivo brain images from 10 healthy volunteers and 1 ex vivo brain image with long diffusion time of 1s",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": null,
+      "url": "www.nitrc.org/projects/csaodf-hough",
+      "description": "Authors' MATLAB code for spatial gradient estimation and CSA-ODF and Hough-Tractography toolbox",
+      "is_primary": false
+    }
+  ],
+  "code_references": [
+    {
+      "repo_type": "other",
+      "url": "www.nitrc.org/projects/csaodf-hough",
+      "language": "MATLAB",
+      "version": null,
+      "description": "MATLAB toolbox containing estimateSpatialGradient function for proposed spatial-gradient estimation, CSA-ODF and Hough-Tractography"
+    }
+  ],
+  "key_results": [
+    {
+      "result_id": "HCP_angle_results",
+      "type": "statistic",
+      "description": "Mean/median acute angles between estimated and gold-standard spatial gradients in HCP dataset",
+      "value": "\u03b8L: 51.0\u00b0/51.6\u00b0, \u03b8F: 47.7\u00b0/47.2\u00b0 (both significantly smaller than chance 57.3\u00b0/60\u00b0, p=0)",
+      "is_primary": true
+    },
+    {
+      "result_id": "STE_angle_results",
+      "type": "statistic",
+      "description": "Mean/median acute angles in STE dataset with long diffusion time",
+      "value": "\u03b8L: 47.4\u00b0/46.7\u00b0, \u03b8F: 43.3\u00b0/40.8\u00b0 (p<10^-12 and p<10^-13 respectively)",
+      "is_primary": true
+    },
+    {
+      "result_id": "effect_size_prediction",
+      "type": "statistic",
+      "description": "Theoretical effect size for brain white matter dMRI",
+      "value": "~10^-4 for standard parameters, increased with longer diffusion times",
+      "is_primary": false
+    },
+    {
+      "result_id": "voxel_comparison",
+      "type": "statistic",
+      "description": "Percentage of voxels where proposed method outperformed fiber continuity",
+      "value": "44% (HCP), 42% (STE in vivo), 47% (STE ex vivo), 45% (TRSE), 45% (MTE)",
+      "is_primary": true
+    },
+    {
+      "result_id": "MTE_TE_relationship",
+      "type": "statistic",
+      "description": "Relationship between estimated gradient magnitude and echo time in MTE dataset",
+      "value": "Significant positive relationship (p=10^-7) between median |L_v|^2 and TE",
+      "is_primary": false
+    }
+  ],
+  "methods_summary": {
+    "study_design": "Validation study using three datasets: retrospective analysis of public HCP data, prospective acquisition of STE dMRI data, and analysis of public Multi-TE dataset",
+    "sample_size": "617 HCP subjects, 10 healthy volunteers + 1 ex vivo sample (STE), 3 subjects (MTE)",
+    "analysis_pipeline": "1) Derive mathematical relationship between dMRI signal and spatial image gradient, 2) Fit diffusion signal to extended DTI model (Equation 5) using pattern search optimization, 3) Estimate spatial gradient vector L_v from diffusion profile, 4) Compare orientations with gold-standard finite-difference gradient, 5) Assess statistical significance using t-tests",
+    "statistical_methods": [
+      "two-sided t-tests",
+      "linear mixed-effects analysis",
+      "pattern search optimization",
+      "Cohen's d effect size"
+    ],
+    "software_tools": [
+      "FreeSurfer",
+      "FSL (bet, eddy)",
+      "MRtrix3 (mrdegibbs)",
+      "MATLAB",
+      "custom MATLAB toolbox"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [
+      "MATLAB"
+    ],
+    "key_packages": [
+      "FreeSurfer",
+      "FSL",
+      "MRtrix3"
+    ],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": "Our anonymized STE dataset (Section 2.4.2) is publicly available at: www.nitrc.org/projects/ste. Our MATLAB code for the proposed spatial-gradient estimation is included as the estimateSpatialGradient function in our public CSA-ODF and Hough-Tractography toolbox [45] (www.nitrc.org/projects/csaodf-hough). Diffusion and STE fiber orientation reconstruction was performed using the same toolbox. The public WashU-UMN Human Connectome Project (HCP) Young Adult [27] database is available at: https://www.humanconnectome.org/study/hcp-young-adult/data-releases. The public Multi-TE (MTE) dataset [30] is available at: https://doi.org/10.57760/sciencedb.o00133.00038.",
+  "code_availability_statement": "Our MATLAB code for the proposed spatial-gradient estimation is included as the estimateSpatialGradient function in our public CSA-ODF and Hough-Tractography toolbox [45] (www.nitrc.org/projects/csaodf-hough).",
+  "text_source": "pmc_fulltext",
+  "text_length": 63310,
+  "raw_text_available": true
+}

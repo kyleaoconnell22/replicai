@@ -1,0 +1,348 @@
+You are an independent reviewer scoring the reproducibility of an NIH-funded research paper.
+
+## Task
+Score Paper 10 on the D1-D5 reproducibility rubric below. For each dimension, assign a score of 0, 1, or 2.
+
+## Scoring Rubric
+# NIH Reproducibility Study — Scoring Rubric
+# D1-D5 dimensions, 0-2 scale each
+
+dimensions:
+  D1_data_findable:
+    name: "Data Findable"
+    description: "Can the datasets used in the study be located from the paper?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not findable"
+        criteria:
+          - "No data availability statement"
+          - "No repository or accession numbers mentioned"
+          - "Only vague references ('data available upon request')"
+      1:
+        label: "Partially findable"
+        criteria:
+          - "Data availability statement exists but links are broken"
+          - "Repository mentioned but accession number missing or invalid"
+          - "Some datasets referenced, others missing"
+          - "Data described as 'available upon reasonable request'"
+      2:
+        label: "Fully findable"
+        criteria:
+          - "Clear data availability statement with working links"
+          - "Valid accession numbers for all datasets"
+          - "Repository and dataset identifiers unambiguous"
+
+  D2_data_accessible:
+    name: "Data Accessible"
+    description: "Can the datasets actually be downloaded without special access?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not accessible"
+        criteria:
+          - "Download fails or times out"
+          - "Repository returns 404 or access denied"
+          - "Data requires institutional credentials"
+          - "Data behind paywall with no public option"
+      1:
+        label: "Partially accessible"
+        criteria:
+          - "Requires free registration (e.g., GEO, TCGA open tier)"
+          - "Some files downloadable, others restricted"
+          - "Data available but format undocumented"
+          - "Supplementary tables accessible but raw data not"
+      2:
+        label: "Fully accessible"
+        criteria:
+          - "All datasets downloadable via direct HTTP/FTP"
+          - "No registration required beyond free public accounts"
+          - "File formats documented or self-describing"
+          - "Complete dataset including raw and processed data"
+
+  D3_code_methods_available:
+    name: "Code/Methods Available"
+    description: "Is the analysis code (or detailed protocol for wet-lab) available?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not available"
+        criteria:
+          - "No code repository linked"
+          - "No analysis scripts provided"
+          - "Methods section lacks detail for reproduction"
+          - "For wet-lab: no protocol, reagent sources, or catalog numbers"
+      1:
+        label: "Partially available"
+        criteria:
+          - "Code repository exists but incomplete (missing key scripts)"
+          - "Pseudocode or high-level description only"
+          - "Key parameters or thresholds not specified"
+          - "For wet-lab: protocol exists but missing critical reagent details"
+      2:
+        label: "Fully available"
+        criteria:
+          - "Complete code repository with all analysis scripts"
+          - "README with execution instructions"
+          - "Parameters and thresholds documented"
+          - "For wet-lab: detailed protocol with catalog numbers, concentrations, timing"
+
+  D4_environment_reconstructable:
+    name: "Environment Reconstructable"
+    description: "Can the computational environment be rebuilt from provided specs?"
+    max_score: 2
+    applies_to: ["computational"]  # N/A for wet-lab
+    levels:
+      0:
+        label: "Cannot reconstruct"
+        criteria:
+          - "No dependency specification (no requirements.txt, environment.yml, Dockerfile)"
+          - "Software versions not mentioned"
+          - "Build fails with unresolvable errors"
+      1:
+        label: "Reconstructable with fixes"
+        criteria:
+          - "Dependency file exists but build fails; fixable with manual edits"
+          - "Some version pins missing, requiring guesswork"
+          - "Docker image referenced but not available; Dockerfile works"
+          - "Minor conflicts resolvable in <30 minutes"
+      2:
+        label: "Clean reconstruction"
+        criteria:
+          - "Environment builds from spec without modification"
+          - "All dependencies pinned to specific versions"
+          - "Docker image available and pulls successfully"
+          - "Conda/pip install completes without conflicts"
+
+  D5_results_match:
+    name: "Results Match"
+    description: "Do re-executed results match the published findings?"
+    max_score: 2
+    applies_to: ["computational"]  # N/A for wet-lab
+    levels:
+      0:
+        label: "No match"
+        criteria:
+          - "Pipeline fails to produce output"
+          - "Results contradict published findings"
+          - "Different direction of effect or conclusion"
+          - "Output format incomparable to published results"
+      1:
+        label: "Qualitative match"
+        criteria:
+          - "Same direction of effect but magnitude differs >5%"
+          - "Figures show same general pattern but differ in detail"
+          - "Key statistics in same ballpark but outside tolerance"
+          - "Most results match but 1-2 key findings differ"
+      2:
+        label: "Quantitative match"
+        criteria:
+          - "Numerical results within 5% relative difference"
+          - "Figures visually identical or near-identical"
+          - "All key statistics (p-values, effect sizes, CIs) match"
+          - "Conclusions identical to published paper"
+
+# Scoring rules
+scoring:
+  computational_max: 10   # D1(2) + D2(2) + D3(2) + D4(2) + D5(2)
+  wet_lab_max: 6          # D1(2) + D2(2) + D3(2), D4/D5 = N/A
+  wet_lab_na_dimensions: ["D4_environment_reconstructable", "D5_results_match"]
+
+
+## Paper Information
+## Extracted Metadata
+```json
+{
+  "data_references": [
+    {
+      "repo_type": "other",
+      "accession_id": "RRID:CVCL_C1W7",
+      "url": null,
+      "description": "SCTi003-A hiPSC cell line",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": "RRID:CVCL_Y803",
+      "url": null,
+      "description": "WTC11 (UCSFi001-A) control hiPSC cell line",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": "FlowRepository",
+      "url": null,
+      "description": "Raw flow cytometry and unmixed spectral flow cytometry data will be made available",
+      "is_primary": true
+    }
+  ],
+  "code_references": [
+    {
+      "repo_type": "GitHub",
+      "url": "https://github.com/SerranoLab/Golden_etal_2024",
+      "language": "R",
+      "version": null,
+      "description": "Open-access GitHub repository containing detailed protocols and analysis workflows for EpiFlow spectral flow cytometry method"
+    }
+  ],
+  "key_results": [
+    {
+      "result_id": "Fig1",
+      "type": "figure",
+      "description": "Manual gating strategies to select high quality events and identify neuronal progenitor cells with histone H3-PTM fluorescence values",
+      "value": null,
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig2",
+      "type": "figure",
+      "description": "Visualization of manual gating and unsupervised clustering in opt-SNE two-dimensional space showing 11 FlowSOM elbow metaclusters consolidated into 10 clusters",
+      "value": "10 clusters",
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig3",
+      "type": "figure",
+      "description": "High-dimensional exploration of H3-PTM profiles across clusters showing distinct chromatin modification profiles in NPC Clusters 08, 09, and 10",
+      "value": null,
+      "is_primary": true
+    },
+    {
+      "result_id": "validation_TSA_SAHA",
+      "type": "statistic",
+      "description": "Dose-dependent changes in H3K27ac, H3K4ac, and H3K9ac marks with TSA and SAHA treatment",
+      "value": "significant dose-dependent increase",
+      "is_primary": false
+    },
+    {
+      "result_id": "validation_A485",
+      "type": "statistic",
+      "description": "Dose-dependent changes in histone acetylation with A-485 treatment",
+      "value": "significant dose-dependent decrease",
+      "is_primary": false
+    },
+    {
+      "result_id": "H3K4me1_changes",
+      "type": "statistic",
+      "description": "H3K4me1 fluorescence intensity changes across cell cycle phases with drug treatments",
+      "value": "G0/G1 \u03c7\u00b2(6) = 4380.63, p <0.0001; G2 \u03c7\u00b2(6) = 817.47, p <0.0001; Mitosis \u03c7\u00b2(6) = 236.45, p <0.0001",
+      "is_primary": false
+    }
+  ],
+  "methods_summary": {
+    "study_design": "in vitro experimental study using human induced pluripotent stem cells and neural progenitor cell derivatives",
+    "sample_size": "n=3 biological triplicates for all experiments",
+    "analysis_pipeline": "1) Cell culture and neural induction of 
+```
+
+## Paper Metadata
+```json
+{
+  "pmid": "41676480",
+  "doi": "10.1101/2024.10.03.616268",
+  "pmc_id": "PMC12889455",
+  "title": "Nuclear Histone 3 Post-Translational Modification Profiling in Whole Cells using Spectral Flow Cytometry (EpiFlow)",
+  "journal": "bioRxiv",
+  "funding_type": "extramural",
+  "modality": "wet_lab",
+  "modality_label": "Wet-Lab/Assay",
+  "is_computational": false,
+  "selection_reason": "Explicit open-access GitHub repository with protocols and analysis workflows. Flow cytometry method. Strong reproducibility commitment in abstract."
+}
+```
+
+## Accessibility Check Results
+```json
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "other",
+      "accession": "RRID:CVCL_C1W7",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "RRID:CVCL_Y803",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "FlowRepository",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}
+```
+
+## Audit Log
+# Audit Log: PMID 41676480
+
+**Title:** Nuclear Histone 3 Post-Translational Modification Profiling in Whole Cells using Spectral Flow Cytometry (EpiFlow)
+**DOI:** 10.1101/2024.10.03.616268
+**Journal:** bioRxiv
+**Modality:** Wet-Lab/Assay
+**Funding:** extramural
+
+## Scores
+
+| Dimension | Score | Justification |
+|-----------|-------|---------------|
+| D1 Data Findable | 2/2 | All 3 data references valid and accessible |
+| D2 Data Accessible | 0/2 | Could not download any of 3 datasets |
+| D3 Code Methods Available | 2/2 | Detailed methods with reagents, protocols, and statistical methods |
+| D4 Environment Reconstructable | N/A | Not applicable for this paper type |
+| D5 Results Match | N/A | Not applicable for this paper type |
+
+**Total: 4/6 (66.7%)**
+
+**Audit duration:** 0.5 minutes
+**Timestamp:** 2026-04-09T14:01:20.987946+00:00
+
+## Extraction Summary
+- Text source: pmc_fulltext
+- Data references: 3
+- Code references: 1
+- Key results: 6
+- Data availability statement: Data analysis code and details of R packages used are available at [https://github.com/SerranoLab/Golden_etal_2024]. Raw flow cytometry and unmixed spectral flow cytometry data will be made available 
+- Code availability statement: A comprehensive analysis and data visualization code, including input data, data processing steps, and visualization rationale, is available at [https://github.com/SerranoLab/Golden_etal_2024]. The da
+
+## Instructions
+1. Read the paper metadata, data references, code references, and accessibility results above.
+2. For each applicable dimension (D1-D5), assign a score of 0, 1, or 2 based on the rubric criteria.
+3. If D4 or D5 is not applicable (wet-lab paper), output null for those dimensions.
+4. Provide a brief justification (1-2 sentences) for each score.
+
+## Required Output Format
+You MUST output ONLY a JSON object with this exact structure (no other text before or after):
+
+```json
+{
+  "paper_id": "10",
+  "scores": {
+    "D1_data_findable": {"score": <0|1|2>, "justification": "..."},
+    "D2_data_accessible": {"score": <0|1|2>, "justification": "..."},
+    "D3_code_methods_available": {"score": <0|1|2>, "justification": "..."},
+    "D4_environment_reconstructable": {"score": <0|1|2|null>, "justification": "..."},
+    "D5_results_match": {"score": <0|1|2|null>, "justification": "..."}
+  }
+}
+```
+
+Output ONLY the JSON. No markdown fences, no explanation before or after.

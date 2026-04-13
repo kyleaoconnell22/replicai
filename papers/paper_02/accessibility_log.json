@@ -1,0 +1,33 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "GEO",
+      "accession": "GSE174188",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloadable files found",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "mgp401",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "Zenodo",
+      "accession": "https://zenodo.org/records/13911623",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "API returned 404",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

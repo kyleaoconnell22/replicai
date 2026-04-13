@@ -1,0 +1,70 @@
+{
+  "pmid": "41349930",
+  "doi": "10.1016/j.jpeds.2025.114933",
+  "modality": "clinical_ehr",
+  "funding_type": "intramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Supplementary dataset on Figshare is LIVE (URL had typo in published paper: 'figsharecom' instead of 'figshare.com'). ClinicalTrials.gov IDs are protocol registrations, not data repositories.",
+      "evidence": [
+        "Figshare: https://figshare.com/s/799b08517465b6a7df98 \u2014 LIVE (corrected URL)",
+        "NOTE: Published paper has URL typo (missing dot)",
+        "ClinicalTrials.gov: NCT00001595, NCT00001522, NCT00001723 (registration only)"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D2_data_accessible": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Figshare Excel file (44.8 KB) downloadable \u2014 contains 69 subjects, 42 columns of de-identified DXA and cardiometabolic data. But this is summary data only \u2014 raw DXA scans not available.",
+      "evidence": [
+        "Figshare: Supplemental Data DXA.xlsx \u2014 44.8 KB",
+        "Contains: BMI, body composition, fat distribution, cardiometabolic labs"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D3_code_methods_available": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository or code availability statement found",
+      "evidence": [],
+      "agent_confidence": 0.8
+    },
+    "D4_environment_reconstructable": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository available to build environment from",
+      "evidence": [
+        "No cloned repos found in data/"
+      ],
+      "agent_confidence": 0.9
+    },
+    "D5_results_match": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "97.4% of 38 comparisons match published values (25 exact, 12 close, 1 differs). Agent reconstructed all statistical tests from methods section using Python. All significance conclusions (p<0.05 vs p>=0.05) agree with published findings. Partial Spearman rs=0.67 vs published 0.66.",
+      "evidence": [
+        "38 total comparisons: 25 exact, 12 close, 1 differs",
+        "97.4% exact-or-close match rate",
+        "Supplemental has 75 subjects vs 69 analyzed (6 excluded post-hoc)",
+        "reproduction_results.json has full comparison table"
+      ],
+      "agent_confidence": 0.95
+    }
+  },
+  "total_score": 5,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 50.0,
+  "audit_timestamp": "2026-04-09T14:00:02.113439+00:00",
+  "audit_duration_minutes": 0.4,
+  "human_override": true,
+  "notes": ""
+}

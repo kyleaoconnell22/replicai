@@ -1,0 +1,67 @@
+{
+  "pmid": "41840339",
+  "doi": "10.1007/s11606-026-10356-z",
+  "modality": "clinical_ehr",
+  "funding_type": "extramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All 1 data references valid and accessible",
+      "evidence": [
+        "ACCESSION: NCT06119308 (ClinicalTrials.gov)"
+      ],
+      "agent_confidence": 0.85
+    },
+    "D2_data_accessible": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Could not download any of 1 datasets",
+      "evidence": [
+        "ClinicalTrials.gov:NCT06119308 \u2192 No downloader implemented for clinicaltrials.gov"
+      ],
+      "agent_confidence": 0.8
+    },
+    "D3_code_methods_available": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository or code availability statement found",
+      "evidence": [],
+      "agent_confidence": 0.8
+    },
+    "D4_environment_reconstructable": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository available to build environment from",
+      "evidence": [
+        "No cloned repos found in data/"
+      ],
+      "agent_confidence": 0.9
+    },
+    "D5_results_match": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "92.3% arithmetic consistency (24/26 verifiable checks passed). No individual-level data available — only summary statistics verified. 2 minor inconsistencies (PROMIS Anxiety rounding artifacts). All CIs, p-values, and subgroup tallies internally consistent. Statistical methods assessed as appropriate for N=17 pilot.",
+      "evidence": [
+        "27 total checks: 23 consistent, 1 appropriate, 2 minor inconsistency, 1 cannot verify",
+        "92.3% consistency rate on verifiable checks",
+        "Back-calculated SDs and t-statistics match reported CIs",
+        "No hard inconsistencies found"
+      ],
+      "agent_confidence": 0.85
+    }
+  },
+  "total_score": 3,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 30.0,
+  "audit_timestamp": "2026-04-09T14:00:23.648653+00:00",
+  "audit_duration_minutes": 0.3,
+  "human_override": false,
+  "notes": ""
+}

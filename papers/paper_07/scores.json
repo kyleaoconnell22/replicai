@@ -1,0 +1,71 @@
+{
+  "pmid": "40461740",
+  "doi": "10.1007/s11606-025-09631-2",
+  "modality": "epidemiology",
+  "funding_type": "intramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All 2 data references valid and accessible",
+      "evidence": [
+        "VALID: https://meps.ahrq.gov/mepsweb/survey_comp/survey.jsp",
+        "VALID: https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp"
+      ],
+      "agent_confidence": 0.85
+    },
+    "D2_data_accessible": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All 2 datasets fully downloadable",
+      "evidence": [
+        "other:https://meps.ahrq.gov/mepsweb/survey_comp/survey.jsp \u2192 OK",
+        "other:https://meps.ahrq.gov/mepsweb/data_stats/download_data_files.jsp \u2192 OK"
+      ],
+      "agent_confidence": 0.8
+    },
+    "D3_code_methods_available": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Code availability stated but no verifiable repo: 'Computing code is available upon reasonable request to the corresponding author (P. Strassle).'",
+      "evidence": [
+        "Tools mentioned: SAS version 9.4, SUDAAN Release 11.0.4"
+      ],
+      "agent_confidence": 0.8
+    },
+    "D4_environment_reconstructable": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository available to build environment from",
+      "evidence": [
+        "No cloned repos found in data/"
+      ],
+      "agent_confidence": 0.9
+    },
+    "D5_results_match": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "~70% of findings reproduced. Sex concordance rates within 2.4pp (female: 50.1% vs 52.5%). Direction of all effects correct. Agent wrote new Python code from methods, found undocumented variable names (GENDRP42) via codebook search, translated SAS/SUDAAN to Python. Sample size gap (11,585 vs 20,423) due to missing 2019 MEPS panel. Regression results not attempted (require survey-weighted GLM).",
+      "evidence": [
+        "Female sex concordance: 50.1% reproduced vs 52.5% published (2.4pp diff)",
+        "Male sex concordance: 71.3% vs 69.8% (1.5pp diff)",
+        "Overall concordance: 59.5% vs 60.2% (0.7pp diff)",
+        "All effect directions match, qualitative conclusions preserved"
+      ],
+      "agent_confidence": 0.8
+    }
+  },
+  "total_score": 6,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 60.0,
+  "audit_timestamp": "2026-04-09T13:54:10.668653+00:00",
+  "audit_duration_minutes": 0.4,
+  "human_override": false,
+  "notes": ""
+}

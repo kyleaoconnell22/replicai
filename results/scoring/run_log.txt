@@ -1,0 +1,117 @@
+Multi-agent scoring: 10 papers × 3 agents × 3 runs = 90 passes
+Agents: claude, codex, gemini
+
+  [1/90] Paper 01 / claude / run 1... OK (17s) — D1=2 D2=1 D3=2 D4=1 D5=0
+  [2/90] Paper 01 / claude / run 2... OK (17s) — D1=2 D2=1 D3=2 D4=1 D5=0
+  [3/90] Paper 01 / claude / run 3... OK (46s) — D1=2 D2=1 D3=2 D4=1 D5=0
+  [4/90] Paper 01 / codex / run 1... OK (82s) — D1=2 D2=0 D3=1 D4=0 D5=0
+  [5/90] Paper 01 / codex / run 2... OK (65s) — D1=2 D2=0 D3=2 D4=0 D5=0
+  [6/90] Paper 01 / codex / run 3... OK (60s) — D1=2 D2=0 D3=1 D4=0 D5=0
+  [7/90] Paper 01 / gemini / run 1... OK (18s) — D1=2 D2=0 D3=2 D4=1 D5=0
+  [8/90] Paper 01 / gemini / run 2... OK (98s) — D1=2 D2=0 D3=1 D4=1 D5=0
+  [9/90] Paper 01 / gemini / run 3... OK (20s) — D1=2 D2=0 D3=2 D4=1 D5=0
+  [10/90] Paper 02 / claude / run 1... OK (39s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [11/90] Paper 02 / claude / run 2... OK (45s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [12/90] Paper 02 / claude / run 3... OK (38s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [13/90] Paper 02 / codex / run 1... OK (45s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [14/90] Paper 02 / codex / run 2... OK (49s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [15/90] Paper 02 / codex / run 3... OK (50s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [16/90] Paper 02 / gemini / run 1... OK (17s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [17/90] Paper 02 / gemini / run 2... OK (16s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [18/90] Paper 02 / gemini / run 3... OK (18s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [19/90] Paper 03 / claude / run 1... OK (17s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [20/90] Paper 03 / claude / run 2... OK (18s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [21/90] Paper 03 / claude / run 3...  D4=0 D5=0
+  [13/90] Paper 02 / codex / run 1... OK (44s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [14/90] Paper 02 / codex / run 2... OK (53s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [15/90] Paper 02 / codex / run 3... OK (49s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [16/90] Paper 02 / gemini / run 1... OK (14s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [17/90] Paper 02 / gemini / run 2... OK (17s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [18/90] Paper 02 / gemini / run 3... OK (18s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [19/90] Paper 03 / claude / run 1... OK (17s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [20/90] Paper 03 / claude / run 2... OK (17s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [21/90] Paper 03 / claude / run 3... OK (15s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [22/90] Paper 03 / codex / run 1... OK (94s) — D1=2 D2=1 D3=1 D4=0 D5=0
+  [23/90] Paper 03 / codex / run 2... OK (68s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [24/90] Paper 03 / codex / run 3... OK (64s) — D1=2 D2=1 D3=1 D4=0 D5=0
+  [25/90] Paper 03 / gemini / run 1... OK (46s) — D1=2 D2=1 D3=0 D4=0 D5=0
+  [26/90] Paper 03 / gemini / run 2... OK (33s) — D1=2 D2=0 D3=0 D4=0 D5=0
+  [27/90] Paper 03 / gemini / run 3... OK (27s) — D1=2 D2=1 D3=0 D4=0 D5=0
+  [28/90] Paper 04 / claude / run 1... OK (22s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [29/90] Paper 04 / claude / run 2... OK (16s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [30/90] Paper 04 / claude / run 3... OK (39s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [31/90] Paper 04 / codex / run 1... OK (42s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [32/90] Paper 04 / codex / run 2... OK (60s) — D1=2 D2=1 D3=1 D4=0 D5=0
+  [33/90] Paper 04 / codex / run 3... OK (42s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [34/90] Paper 04 / gemini / run 1... OK (17s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [35/90] Paper 04 / gemini / run 2... OK (36s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [36/90] Paper 04 / gemini / run 3... OK (15s) — D1=1 D2=1 D3=1 D4=0 D5=0
+  [37/90] Paper 05 / claude / run 1... OK (14s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [38/90] Paper 05 / claude / run 2... OK (16s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [39/90] Paper 05 / claude / run 3... OK (17s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [40/90] Paper 05 / codex / run 1... OK (43s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [41/90] Paper 05 / codex / run 2... OK (46s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [42/90] Paper 05 / codex / run 3... OK (42s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [43/90] Paper 05 / gemini / run 1... OK (12s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [44/90] Paper 05 / gemini / run 2... OK (12s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [45/90] Paper 05 / gemini / run 3... OK (18s) — D1=1 D2=0 D3=0 D4=0 D5=0
+  [46/90] Paper 06 / claude / run 1... OK (16s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [47/90] Paper 06 / claude / run 2... OK (16s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [48/90] Paper 06 / claude / run 3... OK (16s) — D1=1 D2=0 D3=1 D4=0 D5=0
+  [49/90] Paper 06 / codex / run 1... OK (57s) — D1=0 D2=0 D3=0 D4=0 D5=0
+  [50/90] Paper 06 / codex / run 2... OK (54s) — D1=0 D2=0 D3=1 D4=0 D5=0
+  [51/90] Paper 06 / codex / run 3... OK (57s) — D1=0 D2=0 D3=1 D4=0 D5=0
+  [52/90] Paper 06 / gemini / run 1... OK (62s) — D1=2 D2=0 D3=0 D4=0 D5=0
+  [53/90] Paper 06 / gemini / run 2... OK (22s) — D1=2 D2=0 D3=0 D4=0 D5=0
+  [54/90] Paper 06 / gemini / run 3... OK (47s) — D1=2 D2=0 D3=0 D4=0 D5=0
+  [55/90] Paper 07 / claude / run 1... OK (14s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [56/90] Paper 07 / claude / run 2... OK (16s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [57/90] Paper 07 / claude / run 3... OK (16s) — D1=2 D2=1 D3=1 D4=0 D5=0
+  [58/90] Paper 07 / codex / run 1... OK (47s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [59/90] Paper 07 / codex / run 2... OK (43s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [60/90] Paper 07 / codex / run 3... OK (39s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [61/90] Paper 07 / gemini / run 1... OK (10s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [62/90] Paper 07 / gemini / run 2... OK (16s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [63/90] Paper 07 / gemini / run 3... OK (17s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [64/90] Paper 08 / claude / run 1... OK (14s) — D1=1 D2=1 D3=0 D4=0 D5=0
+  [65/90] Paper 08 / claude / run 2... OK (15s) — D1=1 D2=1 D3=0 D4=0 D5=0
+  [66/90] Paper 08 / claude / run 3... OK (16s) — D1=1 D2=1 D3=0 D4=0 D5=0
+  [67/90] Paper 08 / codex / run 1... OK (40s) — D1=0 D2=0 D3=0 D4=0 D5=0
+  [68/90] Paper 08 / codex / run 2... OK (39s) — D1=0 D2=0 D3=0 D4=0 D5=0
+  [69/90] Paper 08 / codex / run 3... OK (40s) — D1=0 D2=0 D3=0 D4=0 D5=0
+  [70/90] Paper 08 / gemini / run 1... OK (51s) — D1=2 D2=2 D3=1 D4=0 D5=0
+  [71/90] Paper 08 / gemini / run 2... OK (40s) — D1=2 D2=2 D3=1 D4=1 D5=0
+  [72/90] Paper 08 / gemini / run 3... OK (59s) — D1=2 D2=2 D3=1 D4=1 D5=0
+  [73/90] Paper 09 / claude / run 1... OK (15s) — D1=2 D2=1 D3=1
+  [74/90] Paper 09 / claude / run 2... OK (18s) — D1=2 D2=1 D3=1
+  [75/90] Paper 09 / claude / run 3... OK (15s) — D1=2 D2=1 D3=1
+  [76/90] Paper 09 / codex / run 1... OK (90s) — D1=1 D2=1 D3=1
+  [77/90] Paper 09 / codex / run 2... OK (61s) — D1=1 D2=1 D3=2
+  [78/90] Paper 09 / codex / run 3... OK (68s) — D1=1 D2=1 D3=1
+  [79/90] Paper 09 / gemini / run 1... OK (24s) — D1=2 D2=0 D3=2
+  [80/90] Paper 09 / gemini / run 2... OK (26s) — D1=2 D2=0 D3=2
+  [81/90] Paper 09 / gemini / run 3... OK (25s) — D1=2 D2=0 D3=2
+  [82/90] Paper 10 / claude / run 1... OK (15s) — D1=1 D2=1 D3=2
+  [83/90] Paper 10 / claude / run 2... OK (19s) — D1=1 D2=1 D3=2
+  [84/90] Paper 10 / claude / run 3... OK (15s) — D1=1 D2=1 D3=2
+  [85/90] Paper 10 / codex / run 1... OK (39s) — D1=1 D2=0 D3=2
+  [86/90] Paper 10 / codex / run 2... OK (43s) — D1=1 D2=0 D3=2
+  [87/90] Paper 10 / codex / run 3... OK (42s) — D1=1 D2=0 D3=2
+  [88/90] Paper 10 / gemini / run 1... OK (42s) — D1=2 D2=0 D3=2
+  [89/90] Paper 10 / gemini / run 2... OK (13s) — D1=2 D2=0 D3=2
+  [90/90] Paper 10 / gemini / run 3... OK (22s) — D1=2 D2=0 D3=2
+
+Aggregating scores...
+  Aggregate scores: /Users/kyoconnell/Desktop/NIH-Reproducibility/results/scoring/aggregate_scores.csv
+  Agreement metrics: /Users/kyoconnell/Desktop/NIH-Reproducibility/results/scoring/agreement.json
+
+=== Summary ===
+Total scoring passes: 90
+Successful parses: 90
+Parse failures: 0
+
+  D1_data_findable: Fleiss' κ = 0.412
+  D2_data_accessible: Fleiss' κ = 0.465
+  D3_code_methods_available: Fleiss' κ = 0.487
+  D4_environment_reconstructable: Fleiss' κ = 0.437
+  D5_results_match: Fleiss' κ = 1.000

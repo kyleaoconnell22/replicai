@@ -1,0 +1,70 @@
+{
+  "paper_id": "09",
+  "pmid": "41354339",
+  "data_source": "PMC12810550 mmc2.xlsx \u2014 supplementary LFQ table (NOT MassIVE)",
+  "massive_note": "MassIVE FTP inaccessible from GCP; HTTPS returns 0 bytes; deposit has no processed tables despite stated availability",
+  "fig1a_vdac_proportions": {
+    "reproduced": {
+      "VDAC1": 57.6,
+      "VDAC2": 30.9,
+      "VDAC3": 11.5
+    },
+    "published_approx": {
+      "VDAC1": "~50%",
+      "VDAC2": "~30%",
+      "VDAC3": "~18%"
+    },
+    "diffs_pp": {
+      "VDAC1": 7.6,
+      "VDAC2": 0.9,
+      "VDAC3": 6.5
+    },
+    "ordering_correct": 1,
+    "vdac2_exact_match": 1
+  },
+  "ko_depletion_confirmed": {
+    "VDAC1": {
+      "log2FC": -4.74,
+      "adj_p": 0.000170792390612923,
+      "confirmed": 1
+    },
+    "VDAC2": {
+      "log2FC": -8.29,
+      "adj_p": 0.000323158406904852,
+      "confirmed": 1
+    },
+    "VDAC3": {
+      "log2FC": -5.8,
+      "adj_p": 0.000963310688771144,
+      "confirmed": 1
+    }
+  },
+  "all_ko_confirmed": 1,
+  "dep_counts": {
+    "a": {
+      "up": 193,
+      "down": 116,
+      "total": 309
+    },
+    "b": {
+      "up": 232,
+      "down": 178,
+      "total": 410
+    },
+    "c": {
+      "up": 259,
+      "down": 228,
+      "total": 487
+    }
+  },
+  "limma_spot_check": {
+    "protein": "P16671 (CD36)",
+    "simple_t": 19.71,
+    "published_limma_t": 21.92,
+    "consistent": 1
+  },
+  "n_comparisons": 9,
+  "pct_reproduced": 75,
+  "workaround": "Processed LFQ table found in PMC supplement (mmc2.xlsx) not referenced in data availability statement which only cites MassIVE",
+  "timestamp": "2026-04-10T17:05:35.807770+00:00"
+}

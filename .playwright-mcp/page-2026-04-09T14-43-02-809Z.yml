@@ -1,0 +1,779 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#content"
+    - complementary [ref=e4]:
+      - paragraph [ref=e6]: Advertisement
+    - banner [ref=e7]:
+      - generic [ref=e10]:
+        - link "Nature Communications" [ref=e12] [cursor=pointer]:
+          - /url: /ncomms
+          - img "Nature Communications" [ref=e14]
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "View all journals" [ref=e17] [cursor=pointer]:
+              - /url: https://www.nature.com/siteindex
+              - generic [ref=e18]: View all journals
+          - listitem [ref=e19]:
+            - button "Search" [ref=e20] [cursor=pointer]:
+              - img [ref=e21]
+              - generic [ref=e23]: Search
+          - listitem [ref=e24]:
+            - link "Log in" [ref=e25] [cursor=pointer]:
+              - /url: https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/s41467-026-71193-6
+              - generic [ref=e26]: Log in
+      - generic [ref=e29]:
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - button "Explore content" [ref=e32] [cursor=pointer]:
+              - generic [ref=e33]: Explore content
+              - img [ref=e34]
+          - listitem [ref=e36]:
+            - button "About the journal" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38]: About the journal
+              - img [ref=e39]
+          - listitem [ref=e41]:
+            - button "Publish with us" [ref=e42] [cursor=pointer]:
+              - generic [ref=e43]: Publish with us
+              - img [ref=e44]
+        - list [ref=e46]:
+          - listitem [ref=e47]:
+            - link "Sign up for alerts" [ref=e48] [cursor=pointer]:
+              - /url: https://journal-alerts.springernature.com/subscribe?journal_id=41467
+              - generic [ref=e49]: Sign up for alerts
+              - img [ref=e50]
+          - listitem [ref=e52]:
+            - link "RSS feed" [ref=e53] [cursor=pointer]:
+              - /url: https://www.nature.com/ncomms.rss
+              - generic [ref=e54]: RSS feed
+    - navigation "breadcrumbs" [ref=e55]:
+      - list [ref=e57]:
+        - listitem [ref=e58]:
+          - link "nature" [ref=e59] [cursor=pointer]:
+            - /url: /
+          - img [ref=e60]
+        - listitem [ref=e62]:
+          - link "nature communications" [ref=e63] [cursor=pointer]:
+            - /url: /ncomms
+          - img [ref=e64]
+        - listitem [ref=e66]:
+          - link "articles" [ref=e67] [cursor=pointer]:
+            - /url: /ncomms/articles?type=article
+          - img [ref=e68]
+        - listitem [ref=e70]: article
+  - generic [ref=e71]:
+    - main [ref=e72]:
+      - article [ref=e73]:
+        - generic [ref=e75]:
+          - list [ref=e76]:
+            - listitem [ref=e77]: Article
+            - listitem [ref=e78]:
+              - link "Open access" [ref=e79] [cursor=pointer]:
+                - /url: https://www.springernature.com/gp/open-science/about/the-fundamentals-of-open-access-and-open-research
+            - listitem [ref=e80]:
+              - text: "Published:"
+              - time [ref=e81]: 31 March 2026
+          - heading "The global phylogeography of rapidly expanding multidrug resistant Ural lineage 4.2 Mycobacterium tuberculosis" [level=1] [ref=e82]
+          - list [ref=e83]:
+            - listitem [ref=e84]:
+              - link "Melanie H. Chitwood" [ref=e85] [cursor=pointer]:
+                - /url: "#auth-Melanie_H_-Chitwood-Aff1"
+                - text: Melanie H. Chitwood
+                - img [ref=e86]
+              - text: ","
+            - listitem [ref=e88]:
+              - link "Isabel Rancu" [ref=e89] [cursor=pointer]:
+                - /url: "#auth-Isabel-Rancu-Aff1"
+              - text: ","
+            - listitem [ref=e90]:
+              - link "Yexuan Song" [ref=e91] [cursor=pointer]:
+                - /url: "#auth-Yexuan-Song-Aff2"
+              - text: ","
+            - listitem [ref=e92]:
+              - link "Barney I. Potter" [ref=e93] [cursor=pointer]:
+                - /url: "#auth-Barney_I_-Potter-Aff1"
+              - text: ","
+            - listitem [ref=e94]:
+              - link "Yi Ting Chew" [ref=e95] [cursor=pointer]:
+                - /url: "#auth-Yi_Ting-Chew-Aff1"
+              - text: ","
+            - listitem [ref=e96]:
+              - link "Nelly Ciobanu" [ref=e97] [cursor=pointer]:
+                - /url: "#auth-Nelly-Ciobanu-Aff3"
+              - text: ","
+            - listitem [ref=e98]:
+              - link "Valeriu Crudu" [ref=e99] [cursor=pointer]:
+                - /url: "#auth-Valeriu-Crudu-Aff3"
+              - text: ","
+            - listitem [ref=e100]:
+              - link "Caroline Colijn" [ref=e101] [cursor=pointer]:
+                - /url: "#auth-Caroline-Colijn-Aff2"
+              - text: ","
+            - listitem [ref=e102]:
+              - link "Ted Cohen" [ref=e103] [cursor=pointer]:
+                - /url: "#auth-Ted-Cohen-Aff1"
+                - text: Ted Cohen
+                - img [ref=e104]
+              - text: "&"
+            - listitem [ref=e106]:
+              - link "Benjamin Sobkowiak" [ref=e107] [cursor=pointer]:
+                - /url: "#auth-Benjamin-Sobkowiak-Aff1-Aff4"
+          - paragraph [ref=e108]:
+            - link "Nature Communications" [ref=e109] [cursor=pointer]:
+              - /url: /ncomms
+            - text: ", Article number:"
+            - text: (2026)
+            - link "Cite this article" [ref=e110] [cursor=pointer]:
+              - /url: "#citeas"
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - paragraph [ref=e114]: 1019 Accesses
+            - listitem [ref=e115]:
+              - paragraph [ref=e116]: 1 Altmetric
+            - listitem [ref=e117]:
+              - paragraph [ref=e118]:
+                - link "Metrics details" [ref=e119] [cursor=pointer]:
+                  - /url: /articles/s41467-026-71193-6/metrics
+                  - text: Metrics
+                  - generic [ref=e120]: details
+          - paragraph [ref=e121]:
+            - img [ref=e122]
+            - text: We are providing an unedited version of this manuscript to give early access to its findings. Before final publication, the manuscript will undergo further editing. Please note there may be errors present which affect the content, and all legal disclaimers apply.
+        - generic [ref=e124]:
+          - region "Abstract" [ref=e125]:
+            - generic [ref=e126]:
+              - heading "Abstract" [level=2] [ref=e127]
+              - paragraph [ref=e129]: Multidrug resistant tuberculosis (MDR-TB) epidemics are sustained by transmission of reproductively fit MDR M. tuberculosis (Mtb) strains. We search a large publicly available dataset of ~200,000 Mtb whole genome sequences to identify strains related to a highly successful MDR clade circulating in Moldova belonging to lineage 4.2.1/Ural. We characterize a clade of 1604 drug-resistant Mtb sequences harboring conserved resistance-conferring mutations. We identify the Russian Federation as the most likely country of origin for this clade and infer several independent migration events from Russia and Moldova to other European and Asian countries. We estimate that this clade is expanding more rapidly than comparable clades of lineage 4.2.1/Ural. The broad dispersal of this highly successful clade is an urgent global health threat. Genomic surveillance is essential to track the evolution and spread of this and other strains of concern.
+          - region "Similar content being viewed by others" [ref=e130]:
+            - heading "Similar content being viewed by others" [level=3] [ref=e131]
+            - generic [ref=e132]:
+              - article [ref=e134]:
+                - generic [ref=e136]:
+                  - heading "The recent rapid expansion of multidrug resistant Ural lineage Mycobacterium tuberculosis in Moldova" [level=3] [ref=e137]:
+                    - link "The recent rapid expansion of multidrug resistant Ural lineage Mycobacterium tuberculosis in Moldova" [ref=e138] [cursor=pointer]:
+                      - /url: https://www.nature.com/articles/s41467-024-47282-9?fromPaywallRec=false
+                  - generic [ref=e139]:
+                    - text: Article Open access
+                    - generic [ref=e140]: 05 April 2024
+              - article [ref=e142]:
+                - generic [ref=e144]:
+                  - heading "Transcontinental spread and evolution of Mycobacterium tuberculosis W148 European/Russian clade toward extensively drug resistant tuberculosis" [level=3] [ref=e145]:
+                    - link "Transcontinental spread and evolution of Mycobacterium tuberculosis W148 European/Russian clade toward extensively drug resistant tuberculosis" [ref=e146] [cursor=pointer]:
+                      - /url: https://www.nature.com/articles/s41467-022-32455-1?fromPaywallRec=false
+                  - generic [ref=e147]:
+                    - text: Article Open access
+                    - generic [ref=e148]: 30 August 2022
+              - article [ref=e150]:
+                - generic [ref=e152]:
+                  - heading "Whole genome sequencing analysis of Mycobacterium tuberculosis reveals circulating strain types and drug-resistance mutations in the Philippines" [level=3] [ref=e153]:
+                    - link "Whole genome sequencing analysis of Mycobacterium tuberculosis reveals circulating strain types and drug-resistance mutations in the Philippines" [ref=e154] [cursor=pointer]:
+                      - /url: https://www.nature.com/articles/s41598-024-70471-x?fromPaywallRec=false
+                  - generic [ref=e155]:
+                    - text: Article Open access
+                    - generic [ref=e156]: 23 August 2024
+          - generic [ref=e157]:
+            - generic [ref=e159]:
+              - heading "Data availability" [level=2] [ref=e160]
+              - paragraph [ref=e162]:
+                - text: All data were accessed from the European Nucleotide Archive. Run accession numbers, country of origin, and inferred sample dates are available in Supplementary Data
+                - link "1" [ref=e163] [cursor=pointer]:
+                  - /url: /articles/s41467-026-71193-6#MOESM4
+                - text: .
+            - region "References" [ref=e165]:
+              - generic [ref=e166]:
+                - heading "References" [level=2] [ref=e167]
+                - generic [ref=e169]:
+                  - list [ref=e170]:
+                    - listitem [ref=e171]:
+                      - text: "1."
+                      - paragraph [ref=e172]: "Kendall, E. A., Fofana, M. O. & Dowdy, D. W. Burden of transmitted multidrug resistance in epidemics of tuberculosis: a transmission modelling analysis. Lancet Respir. Med. 3, 963–972 (2015)."
+                      - paragraph [ref=e173]:
+                        - link "Google Scholar reference 1" [ref=e174] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Burden%20of%20transmitted%20multidrug%20resistance%20in%20epidemics%20of%20tuberculosis%3A%20a%20transmission%20modelling%20analysis&journal=Lancet%20Respir.%20Med.&volume=3&pages=963-972&publication_year=2015&author=Kendall%2CEA&author=Fofana%2CMO&author=Dowdy%2CDW
+                          - text: Google Scholar
+                    - listitem [ref=e175]:
+                      - text: "2."
+                      - paragraph [ref=e176]: "Yang, C. et al. Phylogeography and transmission of M. tuberculosis in Moldova: a prospective genomic analysis. PLoS Med. 19, e1003933 (2022)."
+                      - paragraph [ref=e177]:
+                        - link "Google Scholar reference 2" [ref=e178] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Phylogeography%20and%20transmission%20of%20M.%20tuberculosis%20in%20Moldova%3A%20a%20prospective%20genomic%20analysis&journal=PLoS%20Med.&volume=19&publication_year=2022&author=Yang%2CC
+                          - text: Google Scholar
+                    - listitem [ref=e179]:
+                      - text: "3."
+                      - paragraph [ref=e180]: Merker, M. et al. Transcontinental spread and evolution of Mycobacterium tuberculosis W148 European/Russian clade toward extensively drug resistant tuberculosis. Nat. Commun. 13, 5105 (2022).
+                      - paragraph [ref=e181]:
+                        - link "Google Scholar reference 3" [ref=e182] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Transcontinental%20spread%20and%20evolution%20of%20Mycobacterium%20tuberculosis%20W148%20European%2FRussian%20clade%20toward%20extensively%20drug%20resistant%20tuberculosis&journal=Nat.%20Commun.&volume=13&publication_year=2022&author=Merker%2CM
+                          - text: Google Scholar
+                    - listitem [ref=e183]:
+                      - text: "4."
+                      - paragraph [ref=e184]: Loiseau, C. et al. The relative transmission fitness of multidrug-resistant Mycobacterium tuberculosis in a drug resistance hotspot. Nat. Commun. 14, 1988 (2023).
+                      - paragraph [ref=e185]:
+                        - link "Google Scholar reference 4" [ref=e186] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=The%20relative%20transmission%20fitness%20of%20multidrug-resistant%20Mycobacterium%20tuberculosis%20in%20a%20drug%20resistance%20hotspot&journal=Nat.%20Commun.&volume=14&publication_year=2023&author=Loiseau%2CC
+                          - text: Google Scholar
+                    - listitem [ref=e187]:
+                      - text: "5."
+                      - paragraph [ref=e188]: Eldholm, V. et al. Armed conflict and population displacement as drivers of the evolution and dispersal of Mycobacterium tuberculosis. Proc. Natl. Acad. Sci. 113, 13881–13886 (2016).
+                      - paragraph [ref=e189]:
+                        - link "Google Scholar reference 5" [ref=e190] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Armed%20conflict%20and%20population%20displacement%20as%20drivers%20of%20the%20evolution%20and%20dispersal%20of%20Mycobacterium%20tuberculosis&journal=Proc.%20Natl.%20Acad.%20Sci.&volume=113&pages=13881-13886&publication_year=2016&author=Eldholm%2CV
+                          - text: Google Scholar
+                    - listitem [ref=e191]:
+                      - text: "6."
+                      - paragraph [ref=e192]:
+                        - text: World Health Organization. Global Tuberculosis Report 2024.
+                        - link "https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2024" [ref=e193] [cursor=pointer]:
+                          - /url: https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2024
+                        - text: (WHO, 2024).
+                    - listitem [ref=e194]:
+                      - text: "7."
+                      - paragraph [ref=e195]: Goig G. A. et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. Nat. Rev. Microbiol. 23, 602–614 (2025).
+                    - listitem [ref=e196]:
+                      - text: "8."
+                      - paragraph [ref=e197]: Stucki, D. et al. Mycobacterium tuberculosis lineage 4 comprises globally distributed and geographically restricted sublineages. Nat. Genet. 48, 1535–1543 (2016).
+                      - paragraph [ref=e198]:
+                        - link "Google Scholar reference 8" [ref=e199] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Mycobacterium%20tuberculosis%20lineage%204%20comprises%20globally%20distributed%20and%20geographically%20restricted%20sublineages&journal=Nat.%20Genet.&volume=48&pages=1535-1543&publication_year=2016&author=Stucki%2CD
+                          - text: Google Scholar
+                    - listitem [ref=e200]:
+                      - text: "9."
+                      - paragraph [ref=e201]: "Mokrousov, I. The quiet and controversial: Ural family of Mycobacterium tuberculosis. Infect. Genet. Evol. 12, 619–629 (2012)."
+                      - paragraph [ref=e202]:
+                        - link "Google Scholar reference 9" [ref=e203] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=The%20quiet%20and%20controversial%3A%20Ural%20family%20of%20Mycobacterium%20tuberculosis&journal=Infect.%20Genet.%20Evol.&volume=12&pages=619-629&publication_year=2012&author=Mokrousov%2CI
+                          - text: Google Scholar
+                    - listitem [ref=e204]:
+                      - text: "10."
+                      - paragraph [ref=e205]: Sinkov, V. et al. New epidemic cluster of pre-extensively drug resistant isolates of Mycobacterium tuberculosis Ural family emerging in Eastern Europe. BMC Genom. 19, 762 (2018).
+                      - paragraph [ref=e206]:
+                        - link "Google Scholar reference 10" [ref=e207] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=New%20epidemic%20cluster%20of%20pre-extensively%20drug%20resistant%20isolates%20of%20Mycobacterium%20tuberculosis%20Ural%20family%20emerging%20in%20Eastern%20Europe&journal=BMC%20Genom.&volume=19&publication_year=2018&author=Sinkov%2CV
+                          - text: Google Scholar
+                    - listitem [ref=e208]:
+                      - text: "11."
+                      - paragraph [ref=e209]: Brown T. S. et al. Evolution and emergence of multidrug-resistant Mycobacterium tuberculosis in Chisinau, Moldova. Microb Genom. 7, 000620 (2021).
+                    - listitem [ref=e210]:
+                      - text: "12."
+                      - paragraph [ref=e211]: Lan Y. et al. Identifying local foci of tuberculosis transmission in Moldova using a spatial multinomial logistic regression model. eBioMedicine. 102, 105085 (2024).
+                    - listitem [ref=e212]:
+                      - text: "13."
+                      - paragraph [ref=e213]: Chitwood, M. H. et al. The recent rapid expansion of multidrug resistant Ural lineage Mycobacterium tuberculosis in Moldova. Nat. Commun. 15, 2962 (2024).
+                      - paragraph [ref=e214]:
+                        - link "Google Scholar reference 13" [ref=e215] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=The%20recent%20rapid%20expansion%20of%20multidrug%20resistant%20Ural%20lineage%20Mycobacterium%20tuberculosis%20in%20Moldova&journal=Nat.%20Commun.&volume=15&publication_year=2024&author=Chitwood%2CMH
+                          - text: Google Scholar
+                    - listitem [ref=e216]:
+                      - text: "14."
+                      - paragraph [ref=e217]: Brynildsrud, O. B. et al. Global expansion of Mycobacterium tuberculosis lineage 4 shaped by colonial migration and local adaptation. Sci. Adv. 4, eaat5869 (2018).
+                      - paragraph [ref=e218]:
+                        - link "Google Scholar reference 14" [ref=e219] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Global%20expansion%20of%20Mycobacterium%20tuberculosis%20lineage%204%20shaped%20by%20colonial%20migration%20and%20local%20adaptation&journal=Sci.%20Adv.&volume=4&publication_year=2018&author=Brynildsrud%2COB
+                          - text: Google Scholar
+                    - listitem [ref=e220]:
+                      - text: "15."
+                      - paragraph [ref=e221]: Napier, G., Campino, S., Phelan, J. E. & Clark, T. G. Large-scale genomic analysis of Mycobacterium tuberculosis reveals extent of target and compensatory mutations linked to multi-drug resistant tuberculosis. Sci. Rep. 13, 623 (2023).
+                      - paragraph [ref=e222]:
+                        - link "Google Scholar reference 15" [ref=e223] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Large-scale%20genomic%20analysis%20of%20Mycobacterium%20tuberculosis%20reveals%20extent%20of%20target%20and%20compensatory%20mutations%20linked%20to%20multi-drug%20resistant%20tuberculosis&journal=Sci.%20Rep.&volume=13&publication_year=2023&author=Napier%2CG&author=Campino%2CS&author=Phelan%2CJE&author=Clark%2CTG
+                          - text: Google Scholar
+                    - listitem [ref=e224]:
+                      - text: "16."
+                      - paragraph [ref=e225]: Song, Y., Gill, I., MacPherson, A. & Colijn, C. Sampling aware ancestral state inference. bioRxiv. 2025:2025.05.20.655151.
+                    - listitem [ref=e226]:
+                      - text: "17."
+                      - paragraph [ref=e227]: "Paradis, E. & Schliep, K. ape 5.0: an environment for modern phylogenetics and evolutionary analyses in R. Bioinformatics 35, 526–528 (2018)."
+                      - paragraph [ref=e228]:
+                        - link "Google Scholar reference 17" [ref=e229] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=ape%205.0%3A%20an%20environment%20for%20modern%20phylogenetics%20and%20evolutionary%20analyses%20in%20R&journal=Bioinformatics&volume=35&pages=526-528&publication_year=2018&author=Paradis%2CE&author=Schliep%2CK
+                          - text: Google Scholar
+                    - listitem [ref=e230]:
+                      - text: "18."
+                      - paragraph [ref=e231]: Kidenya, B. R., Mshana, S. E., Fitzgerald, D. W. & Ocheretina, O. Genotypic drug resistance using whole-genome sequencing of Mycobacterium tuberculosis clinical isolates from North-western Tanzania. Tuberculosis 109, 97–101 (2018).
+                      - paragraph [ref=e232]:
+                        - link "Google Scholar reference 18" [ref=e233] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Genotypic%20drug%20resistance%20using%20whole-genome%20sequencing%20of%20Mycobacterium%20tuberculosis%20clinical%20isolates%20from%20North-western%20Tanzania&journal=Tuberculosis&volume=109&pages=97-101&publication_year=2018&author=Kidenya%2CBR&author=Mshana%2CSE&author=Fitzgerald%2CDW&author=Ocheretina%2CO
+                          - text: Google Scholar
+                    - listitem [ref=e234]:
+                      - text: "19."
+                      - paragraph [ref=e235]: Napier, G. et al. Characterisation of drug-resistant Mycobacterium tuberculosis mutations and transmission in Pakistan. Sci. Rep. 12, 7703 (2022).
+                      - paragraph [ref=e236]:
+                        - link "Google Scholar reference 19" [ref=e237] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Characterisation%20of%20drug-resistant%20Mycobacterium%20tuberculosis%20mutations%20and%20transmission%20in%20Pakistan&journal=Sci.%20Rep.&volume=12&publication_year=2022&author=Napier%2CG
+                          - text: Google Scholar
+                    - listitem [ref=e238]:
+                      - text: "20."
+                      - paragraph [ref=e239]: "Roberts, L. W. et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. Lancet Microbe 5, 100847 (2024)."
+                    - listitem [ref=e240]:
+                      - text: "21."
+                      - paragraph [ref=e241]: Neher, R. A., Russell, C. A. & Shraiman, B. I. Predicting evolution from the shape of genealogical trees. eLife 3, e03568 (2014).
+                      - paragraph [ref=e242]:
+                        - link "Google Scholar reference 21" [ref=e243] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Predicting%20evolution%20from%20the%20shape%20of%20genealogical%20trees&journal=eLife&volume=3&publication_year=2014&author=Neher%2CRA&author=Russell%2CCA&author=Shraiman%2CBI
+                          - text: Google Scholar
+                    - listitem [ref=e244]:
+                      - text: "22."
+                      - paragraph [ref=e245]: Zwyer, M. et al. Back-to-Africa introductions of Mycobacterium tuberculosis as the main cause of tuberculosis in Dar es Salaam, Tanzania. PLoS Pathog. 19, e1010893 (2023).
+                      - paragraph [ref=e246]:
+                        - link "Google Scholar reference 22" [ref=e247] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Back-to-Africa%20introductions%20of%20Mycobacterium%20tuberculosis%20as%20the%20main%20cause%20of%20tuberculosis%20in%20Dar%20es%20Salaam%2C%20Tanzania&journal=PLoS%20Pathog.&volume=19&publication_year=2023&author=Zwyer%2CM
+                          - text: Google Scholar
+                    - listitem [ref=e248]:
+                      - text: "23."
+                      - paragraph [ref=e249]: Gygli, S. M. et al. Prisons as ecological drivers of fitness-compensated multidrug-resistant Mycobacterium tuberculosis. Nat. Med. 27, 1171–1177 (2021).
+                      - paragraph [ref=e250]:
+                        - link "Google Scholar reference 23" [ref=e251] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Prisons%20as%20ecological%20drivers%20of%20fitness-compensated%20multidrug-resistant%20Mycobacterium%20tuberculosis&journal=Nat.%20Med.&volume=27&pages=1171-1177&publication_year=2021&author=Gygli%2CSM
+                          - text: Google Scholar
+                    - listitem [ref=e252]:
+                      - text: "24."
+                      - paragraph [ref=e253]: Arandjelović, I. et al. Longitudinal Outbreak of Multidrug-Resistant Tuberculosis in a Hospital Setting, Serbia. Emerg. Infect. Dis. 25, 555–558 (2019).
+                      - paragraph [ref=e254]:
+                        - link "Google Scholar reference 24" [ref=e255] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Longitudinal%20Outbreak%20of%20Multidrug-Resistant%20Tuberculosis%20in%20a%20Hospital%20Setting%2C%20Serbia&journal=Emerg.%20Infect.%20Dis.&volume=25&pages=555-558&publication_year=2019&author=Arandjelovi%C4%87%2CI
+                          - text: Google Scholar
+                    - listitem [ref=e256]:
+                      - text: "25."
+                      - paragraph [ref=e257]: Phelan, J. E. et al. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. Genome Med. 11, 41 (2019).
+                      - paragraph [ref=e258]:
+                        - link "Google Scholar reference 25" [ref=e259] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Integrating%20informatics%20tools%20and%20portable%20sequencing%20technology%20for%20rapid%20detection%20of%20resistance%20to%20anti-tuberculous%20drugs&journal=Genome%20Med.&volume=11&publication_year=2019&author=Phelan%2CJE
+                          - text: Google Scholar
+                    - listitem [ref=e260]:
+                      - text: "26."
+                      - paragraph [ref=e261]: Li, H. & Durbin, R. Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics 25, 1754–1760 (2009).
+                      - paragraph [ref=e262]:
+                        - link "Google Scholar reference 26" [ref=e263] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Fast%20and%20accurate%20short%20read%20alignment%20with%20Burrows-Wheeler%20transform&journal=Bioinformatics&volume=25&pages=1754-1760&publication_year=2009&author=Li%2CH&author=Durbin%2CR
+                          - text: Google Scholar
+                    - listitem [ref=e264]:
+                      - text: "27."
+                      - paragraph [ref=e265]: Li, H. et al. The sequence alignment/map format and SAMtools. Bioinformatics 25, 2078–2079 (2009).
+                      - paragraph [ref=e266]:
+                        - link "Google Scholar reference 27" [ref=e267] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=The%20sequence%20alignment%2Fmap%20format%20and%20SAMtools&journal=Bioinformatics&volume=25&pages=2078-2079&publication_year=2009&author=Li%2CH
+                          - text: Google Scholar
+                    - listitem [ref=e268]:
+                      - text: "28."
+                      - paragraph [ref=e269]: Sobkowiak, B. et al. A new method for detecting mixed Mycobacterium tuberculosis infection and reconstructing constituent strains provides insights into transmission. Genome Med. 17, 8 (2025).
+                      - paragraph [ref=e270]:
+                        - link "Google Scholar reference 28" [ref=e271] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=A%20new%20method%20for%20detecting%20mixed%20Mycobacterium%20tuberculosis%20infection%20and%20reconstructing%20constituent%20strains%20provides%20insights%20into%20transmission&journal=Genome%20Med.&volume=17&publication_year=2025&author=Sobkowiak%2CB
+                          - text: Google Scholar
+                    - listitem [ref=e272]:
+                      - text: "29."
+                      - paragraph [ref=e273]: "McKenna, A. et al. The Genome Analysis Toolkit: a MapReduce framework for analyzing next-generation DNA sequencing data. Genome Res. 20, 1297–1303 (2010)."
+                      - paragraph [ref=e274]:
+                        - link "Google Scholar reference 29" [ref=e275] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=The%20Genome%20Analysis%20Toolkit%3A%20a%20MapReduce%20framework%20for%20analyzing%20next-generation%20DNA%20sequencing%20data&journal=Genome%20Res.&volume=20&pages=1297-1303&publication_year=2010&author=McKenna%2CA
+                          - text: Google Scholar
+                    - listitem [ref=e276]:
+                      - text: "30."
+                      - paragraph [ref=e277]: "Minh, B. Q. et al. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Mol. Biol. Evol. 37, 1530–1534 (2020)."
+                      - paragraph [ref=e278]:
+                        - link "Google Scholar reference 30" [ref=e279] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=IQ-TREE%202%3A%20new%20models%20and%20efficient%20methods%20for%20phylogenetic%20inference%20in%20the%20genomic%20era&journal=Mol.%20Biol.%20Evol.&volume=37&pages=1530-1534&publication_year=2020&author=Minh%2CBQ
+                          - text: Google Scholar
+                    - listitem [ref=e280]:
+                      - text: "31."
+                      - paragraph [ref=e281]: Didelot, X., Croucher, N. J., Bentley, S. D., Harris, S. R. & Wilson, D. J. Bayesian inference of ancestral dates on bacterial phylogenetic trees. Nucleic Acids Res. 46, e134-e (2018).
+                      - paragraph [ref=e282]:
+                        - link "Google Scholar reference 31" [ref=e283] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Bayesian%20inference%20of%20ancestral%20dates%20on%20bacterial%20phylogenetic%20trees&journal=Nucleic%20Acids%20Res.&volume=46&publication_year=2018&author=Didelot%2CX&author=Croucher%2CNJ&author=Bentley%2CSD&author=Harris%2CSR&author=Wilson%2CDJ
+                          - text: Google Scholar
+                    - listitem [ref=e284]:
+                      - text: "32."
+                      - paragraph [ref=e285]: "Walker, T. M. et al. Whole-genome sequencing to delineate Mycobacterium tuberculosis outbreaks: a retrospective observational study. Lancet Infect. Dis. 13, 137–146 (2013)."
+                      - paragraph [ref=e286]:
+                        - link "Google Scholar reference 32" [ref=e287] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Whole-genome%20sequencing%20to%20delineate%20Mycobacterium%20tuberculosis%20outbreaks%3A%20a%20retrospective%20observational%20study&journal=Lancet%20Infect.%20Dis.&volume=13&pages=137-146&publication_year=2013&author=Walker%2CTM
+                          - text: Google Scholar
+                    - listitem [ref=e288]:
+                      - text: "33."
+                      - paragraph [ref=e289]: Volz, E. M. et al. Identification of hidden population structure in time-scaled phylogenies. Syst. Biol. 69, 884–896 (2020).
+                      - paragraph [ref=e290]:
+                        - link "Google Scholar reference 33" [ref=e291] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Identification%20of%20hidden%20population%20structure%20in%20time-scaled%20phylogenies&journal=Syst.%20Biol.&volume=69&pages=884-896&publication_year=2020&author=Volz%2CEM
+                          - text: Google Scholar
+                    - listitem [ref=e292]:
+                      - text: "34."
+                      - paragraph [ref=e293]: Maddison, W. P., Midford, P. E. & Otto, S. P. Estimating a binary character’s effect on speciation and extinction. Syst. Biol. 56, 701–710 (2007).
+                      - paragraph [ref=e294]:
+                        - link "Google Scholar reference 34" [ref=e295] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Estimating%20a%20binary%20character%E2%80%99s%20effect%20on%20speciation%20and%20extinction&journal=Syst.%20Biol.&volume=56&pages=701-710&publication_year=2007&author=Maddison%2CWP&author=Midford%2CPE&author=Otto%2CSP
+                          - text: Google Scholar
+                    - listitem [ref=e296]:
+                      - text: "35."
+                      - paragraph [ref=e297]: Stadler, T. et al. Estimating the basic reproductive number from viral sequence data. Mol. Biol. Evol. 29, 347–357 (2011).
+                      - paragraph [ref=e298]:
+                        - link "Google Scholar reference 35" [ref=e299] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Estimating%20the%20basic%20reproductive%20number%20from%20viral%20sequence%20data&journal=Mol.%20Biol.%20Evol.&volume=29&pages=347-357&publication_year=2011&author=Stadler%2CT
+                          - text: Google Scholar
+                    - listitem [ref=e300]:
+                      - text: "36."
+                      - paragraph [ref=e301]: "Schliep, K. P. phangorn: phylogenetic analysis in R. Bioinformatics 27, 592–593 (2010)."
+                      - paragraph [ref=e302]:
+                        - link "Google Scholar reference 36" [ref=e303] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=phangorn%3A%20phylogenetic%20analysis%20in%20R&journal=Bioinformatics&volume=27&pages=592-593&publication_year=2010&author=Schliep%2CKP
+                          - text: Google Scholar
+                    - listitem [ref=e304]:
+                      - text: "37."
+                      - paragraph [ref=e305]: World Health Organization. Catalogue of Mutations in Mycobacterium tuberculosis Complex and their Association with Drug Resistance (World Health Organization, 2023).
+                    - listitem [ref=e306]:
+                      - text: "38."
+                      - paragraph [ref=e307]: "Field, N. et al. Strengthening the reporting of molecular epidemiology for infectious diseases (STROME-ID): an extension of the STROBE statement. Lancet Infect. Dis. 14, 341–352 (2014)."
+                      - paragraph [ref=e308]:
+                        - link "Google Scholar reference 38" [ref=e309] [cursor=pointer]:
+                          - /url: http://scholar.google.com/scholar_lookup?&title=Strengthening%20the%20reporting%20of%20molecular%20epidemiology%20for%20infectious%20diseases%20%28STROME-ID%29%3A%20an%20extension%20of%20the%20STROBE%20statement&journal=Lancet%20Infect.%20Dis.&volume=14&pages=341-352&publication_year=2014&author=Field%2CN
+                          - text: Google Scholar
+                  - paragraph [ref=e310]:
+                    - link "Download references" [ref=e311] [cursor=pointer]:
+                      - /url: https://citation-needed.springer.com/v2/references/10.1038/s41467-026-71193-6?format=refman&flavour=references
+                      - text: Download references
+                      - img [ref=e312]
+            - generic [ref=e315]:
+              - heading "Acknowledgements" [level=2] [ref=e316]
+              - paragraph [ref=e318]: "The authors report funding from the National Institutes of Health (R01AI180209: M.H.C., B.P., T.C., B.S., and P01AI159402: M.H.C., T.C., and B.S.), and the Medical Research Council (UKRI1414: B.S.)."
+            - region "Author information" [ref=e319]:
+              - generic [ref=e320]:
+                - heading "Author information" [level=2] [ref=e321]
+                - generic [ref=e322]:
+                  - generic [ref=e323]: Author notes
+                  - list [ref=e324]:
+                    - listitem [ref=e325]:
+                      - paragraph [ref=e326]: "These authors contributed equally: Ted Cohen, Benjamin Sobkowiak."
+                  - heading "Authors and Affiliations" [level=3] [ref=e327]
+                  - list [ref=e328]:
+                    - listitem [ref=e329]:
+                      - paragraph [ref=e330]: Department of Epidemiology of Microbial Diseases, Yale School of Public Health, New Haven, CT, USA
+                      - paragraph [ref=e331]: Melanie H. Chitwood, Isabel Rancu, Barney I. Potter, Yi Ting Chew, Ted Cohen & Benjamin Sobkowiak
+                    - listitem [ref=e332]:
+                      - paragraph [ref=e333]: Department of Mathematics, Simon Fraser University, Burnaby, BC, Canada
+                      - paragraph [ref=e334]: Yexuan Song & Caroline Colijn
+                    - listitem [ref=e335]:
+                      - paragraph [ref=e336]: Phthisiopneumology Institute, Chisinau, Republic of Moldova
+                      - paragraph [ref=e337]: Nelly Ciobanu & Valeriu Crudu
+                    - listitem [ref=e338]:
+                      - paragraph [ref=e339]: Department of Infection, Immunity and Inflammation, University College London, London, UK
+                      - paragraph [ref=e340]: Benjamin Sobkowiak
+                  - heading "Contributions" [level=3] [ref=e341]
+                  - paragraph [ref=e342]: C.C. and B.S. conceived the study. IR and YTC assembled the data. M.H.C., Y.S., and B.S. analyzed the data. M.H.C., Y.S., B.I.P., and B.S. visualized results. T.C. secured funding. M.H.C., I.R., Y.S., B.I.P., Y.T.C., N.C., V.C., C.C., T.C., and B.S. reviewed results, contributed to manuscript drafting, and revised the manuscript.
+                  - heading "Corresponding authors" [level=3] [ref=e343]
+                  - paragraph [ref=e344]:
+                    - text: Correspondence to
+                    - link "email Melanie H. Chitwood" [ref=e345] [cursor=pointer]:
+                      - /url: mailto:melanie.chitwood@yale.edu
+                      - text: Melanie H. Chitwood
+                    - text: or
+                    - link "email Ted Cohen" [ref=e346] [cursor=pointer]:
+                      - /url: mailto:theodore.cohen@yale.edu
+                      - text: Ted Cohen
+                    - text: .
+            - generic [ref=e348]:
+              - heading "Ethics declarations" [level=2] [ref=e349]
+              - generic [ref=e350]:
+                - heading "Competing interests" [level=3] [ref=e351]
+                - paragraph [ref=e352]: The authors declare no competing interests
+            - generic [ref=e354]:
+              - heading "Peer review" [level=2] [ref=e355]
+              - generic [ref=e356]:
+                - heading "Peer review information" [level=3] [ref=e357]
+                - paragraph [ref=e358]: Nature Communications thanks David Couvin and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. A peer review file is available.
+            - generic [ref=e360]:
+              - heading "Additional information" [level=2] [ref=e361]
+              - paragraph [ref=e363]: Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+            - generic [ref=e365]:
+              - heading "Supplementary information" [level=2] [ref=e366]
+              - generic [ref=e368]:
+                - heading "Peer Review file (download PDF )" [level=3] [ref=e370]:
+                  - link "Peer Review file (download PDF )" [ref=e371] [cursor=pointer]:
+                    - /url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71193-6/MediaObjects/41467_2026_71193_MOESM1_ESM.pdf
+                    - text: Peer Review file (download PDF
+                    - img [ref=e372]
+                    - text: )
+                - heading "Supplementary Information (download PDF )" [level=3] [ref=e375]:
+                  - link "Supplementary Information (download PDF )" [ref=e376] [cursor=pointer]:
+                    - /url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71193-6/MediaObjects/41467_2026_71193_MOESM2_ESM.pdf
+                    - text: Supplementary Information (download PDF
+                    - img [ref=e377]
+                    - text: )
+                - heading "Description of Additional Supplementary Files (download PDF )" [level=3] [ref=e380]:
+                  - link "Description of Additional Supplementary Files (download PDF )" [ref=e381] [cursor=pointer]:
+                    - /url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71193-6/MediaObjects/41467_2026_71193_MOESM3_ESM.pdf
+                    - text: Description of Additional Supplementary Files (download PDF
+                    - img [ref=e382]
+                    - text: )
+                - heading "Supplementary Data 1 (download CSV )" [level=3] [ref=e385]:
+                  - link "Supplementary Data 1 (download CSV )" [ref=e386] [cursor=pointer]:
+                    - /url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71193-6/MediaObjects/41467_2026_71193_MOESM4_ESM.csv
+                    - text: Supplementary Data 1 (download CSV
+                    - img [ref=e387]
+                    - text: )
+                - heading "Reporting Summary (download PDF )" [level=3] [ref=e390]:
+                  - link "Reporting Summary (download PDF )" [ref=e391] [cursor=pointer]:
+                    - /url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71193-6/MediaObjects/41467_2026_71193_MOESM5_ESM.pdf
+                    - text: Reporting Summary (download PDF
+                    - img [ref=e392]
+                    - text: )
+            - generic [ref=e395]:
+              - heading "Rights and permissions" [level=2] [ref=e396]
+              - generic [ref=e397]:
+                - paragraph [ref=e398]:
+                  - text: Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit
+                  - link "http://creativecommons.org/licenses/by/4.0/" [ref=e399] [cursor=pointer]:
+                    - /url: http://creativecommons.org/licenses/by/4.0/
+                  - text: .
+                - paragraph [ref=e400]:
+                  - link "Reprints and permissions" [ref=e401] [cursor=pointer]:
+                    - /url: https://s100.copyright.com/AppDispatchServlet?title=The%20global%20phylogeography%20of%20rapidly%20expanding%20multidrug%20resistant%20Ural%20lineage%204.2%20Mycobacterium%20tuberculosis&author=Melanie%20H.%20Chitwood%20et%20al&contentID=10.1038%2Fs41467-026-71193-6&copyright=The%20Author%28s%29&publication=2041-1723&publicationDate=2026-03-31&publisherName=SpringerNature&orderBeanReset=true&oa=CC%20BY
+            - region "About this article" [ref=e402]:
+              - generic [ref=e403]:
+                - heading "About this article" [level=2] [ref=e404]
+                - generic [ref=e406]:
+                  - link "Check for updates. Verify currency and authenticity via CrossMark" [ref=e408] [cursor=pointer]:
+                    - /url: https://crossmark.crossref.org/dialog/?doi=10.1038/s41467-026-71193-6
+                    - img "Check for updates. Verify currency and authenticity via CrossMark" [ref=e409]
+                  - generic [ref=e410]:
+                    - heading "Cite this article" [level=3] [ref=e411]
+                    - paragraph [ref=e412]: Chitwood, M.H., Rancu, I., Song, Y. et al. The global phylogeography of rapidly expanding multidrug resistant Ural lineage 4.2 Mycobacterium tuberculosis. Nat Commun (2026). https://doi.org/10.1038/s41467-026-71193-6
+                    - paragraph [ref=e413]:
+                      - link "Download citation" [ref=e414] [cursor=pointer]:
+                        - /url: https://citation-needed.springer.com/v2/references/10.1038/s41467-026-71193-6?format=refman&flavour=citation
+                        - text: Download citation
+                        - img [ref=e415]
+                    - list [ref=e417]:
+                      - listitem [ref=e418]:
+                        - paragraph [ref=e419]:
+                          - text: Received
+                          - time [ref=e421]: 21 August 2025
+                      - listitem [ref=e422]:
+                        - paragraph [ref=e423]:
+                          - text: Accepted
+                          - time [ref=e425]: 16 March 2026
+                      - listitem [ref=e426]:
+                        - paragraph [ref=e427]:
+                          - text: Published
+                          - time [ref=e429]: 31 March 2026
+                      - listitem [ref=e430]:
+                        - paragraph [ref=e431]:
+                          - text: DOI
+                          - generic [ref=e432]: https://doi.org/10.1038/s41467-026-71193-6
+                    - generic [ref=e434]:
+                      - heading "Share this article" [level=3] [ref=e435]
+                      - paragraph [ref=e436]: "Anyone you share the following link with will be able to read this content:"
+                      - button "Get shareable link" [ref=e437] [cursor=pointer]
+                      - paragraph [ref=e438]: Provided by the Springer Nature SharedIt content-sharing initiative
+                    - generic [ref=e439]:
+                      - heading "Subjects" [level=3] [ref=e440]
+                      - list [ref=e441]:
+                        - listitem [ref=e442]:
+                          - link "Epidemiology" [ref=e443] [cursor=pointer]:
+                            - /url: /subjects/epidemiology
+                        - listitem [ref=e444]:
+                          - link "Phylogenetics" [ref=e445] [cursor=pointer]:
+                            - /url: /subjects/phylogenetics
+                        - listitem [ref=e446]:
+                          - link "Tuberculosis" [ref=e447] [cursor=pointer]:
+                            - /url: /subjects/tuberculosis
+    - complementary "Article navigation" [ref=e448]:
+      - link "Download PDF" [ref=e451] [cursor=pointer]:
+        - /url: /articles/s41467-026-71193-6_reference.pdf
+        - generic [ref=e452]: Download PDF
+        - img [ref=e453]
+      - generic [ref=e456]:
+        - tablist [ref=e457]:
+          - tab "Sections" [selected] [ref=e458] [cursor=pointer]
+          - tab "References" [ref=e459] [cursor=pointer]
+        - tabpanel "Sections" [ref=e460]:
+          - list [ref=e462]:
+            - listitem [ref=e463]:
+              - link "Abstract" [ref=e464] [cursor=pointer]:
+                - /url: "#Abs1"
+            - listitem [ref=e465]:
+              - link "Data availability" [ref=e466] [cursor=pointer]:
+                - /url: "#data-availability"
+            - listitem [ref=e467]:
+              - link "References" [ref=e468] [cursor=pointer]:
+                - /url: "#Bib1"
+            - listitem [ref=e469]:
+              - link "Acknowledgements" [ref=e470] [cursor=pointer]:
+                - /url: "#Ack1"
+            - listitem [ref=e471]:
+              - link "Author information" [ref=e472] [cursor=pointer]:
+                - /url: "#author-information"
+            - listitem [ref=e473]:
+              - link "Ethics declarations" [ref=e474] [cursor=pointer]:
+                - /url: "#ethics"
+            - listitem [ref=e475]:
+              - link "Peer review" [ref=e476] [cursor=pointer]:
+                - /url: "#peer-review"
+            - listitem [ref=e477]:
+              - link "Additional information" [ref=e478] [cursor=pointer]:
+                - /url: "#additional-information"
+            - listitem [ref=e479]:
+              - link "Supplementary information" [ref=e480] [cursor=pointer]:
+                - /url: "#Sec13"
+            - listitem [ref=e481]:
+              - link "Rights and permissions" [ref=e482] [cursor=pointer]:
+                - /url: "#rightslink"
+            - listitem [ref=e483]:
+              - link "About this article" [ref=e484] [cursor=pointer]:
+                - /url: "#article-info"
+          - paragraph [ref=e488]: Advertisement
+  - contentinfo [ref=e489]:
+    - generic [ref=e493]:
+      - paragraph [ref=e494]: Nature Communications (Nat Commun)
+      - paragraph [ref=e495]: ISSN 2041-1723 (online)
+    - generic [ref=e496]:
+      - generic [ref=e497]:
+        - heading "nature.com footer links" [level=2] [ref=e498]
+        - generic [ref=e500]:
+          - generic [ref=e501]:
+            - heading "About Nature Portfolio" [level=3] [ref=e502]
+            - list [ref=e503]:
+              - listitem [ref=e504]:
+                - link "About us" [ref=e505] [cursor=pointer]:
+                  - /url: https://www.nature.com/npg_/company_info/index.html
+              - listitem [ref=e506]:
+                - link "Press releases" [ref=e507] [cursor=pointer]:
+                  - /url: https://www.nature.com/npg_/press_room/press_releases.html
+              - listitem [ref=e508]:
+                - link "Press office" [ref=e509] [cursor=pointer]:
+                  - /url: https://press.nature.com/
+              - listitem [ref=e510]:
+                - link "Contact us" [ref=e511] [cursor=pointer]:
+                  - /url: https://support.nature.com/support/home
+          - generic [ref=e512]:
+            - heading "Discover content" [level=3] [ref=e513]
+            - list [ref=e514]:
+              - listitem [ref=e515]:
+                - link "Journals A-Z" [ref=e516] [cursor=pointer]:
+                  - /url: https://www.nature.com/siteindex
+              - listitem [ref=e517]:
+                - link "Articles by subject" [ref=e518] [cursor=pointer]:
+                  - /url: https://www.nature.com/subjects
+              - listitem [ref=e519]:
+                - link "protocols.io" [ref=e520] [cursor=pointer]:
+                  - /url: https://www.protocols.io/
+              - listitem [ref=e521]:
+                - link "Nature Index" [ref=e522] [cursor=pointer]:
+                  - /url: https://www.natureindex.com/
+          - generic [ref=e523]:
+            - heading "Publishing policies" [level=3] [ref=e524]
+            - list [ref=e525]:
+              - listitem [ref=e526]:
+                - link "Nature portfolio policies" [ref=e527] [cursor=pointer]:
+                  - /url: https://www.nature.com/authors/editorial_policies
+              - listitem [ref=e528]:
+                - link "Open access" [ref=e529] [cursor=pointer]:
+                  - /url: https://www.nature.com/nature-research/open-access
+          - generic [ref=e530]:
+            - heading "Author & Researcher services" [level=3] [ref=e531]
+            - list [ref=e532]:
+              - listitem [ref=e533]:
+                - link "Reprints & permissions" [ref=e534] [cursor=pointer]:
+                  - /url: https://www.nature.com/reprints
+              - listitem [ref=e535]:
+                - link "Research data" [ref=e536] [cursor=pointer]:
+                  - /url: https://www.springernature.com/gp/authors/research-data
+              - listitem [ref=e537]:
+                - link "Language editing" [ref=e538] [cursor=pointer]:
+                  - /url: https://authorservices.springernature.com/language-editing/
+              - listitem [ref=e539]:
+                - link "Scientific editing" [ref=e540] [cursor=pointer]:
+                  - /url: https://authorservices.springernature.com/scientific-editing/
+              - listitem [ref=e541]:
+                - link "Nature Masterclasses" [ref=e542] [cursor=pointer]:
+                  - /url: https://masterclasses.nature.com/
+              - listitem [ref=e543]:
+                - link "Research Solutions" [ref=e544] [cursor=pointer]:
+                  - /url: https://solutions.springernature.com/
+          - generic [ref=e545]:
+            - heading "Libraries & institutions" [level=3] [ref=e546]
+            - list [ref=e547]:
+              - listitem [ref=e548]:
+                - link "Librarian service & tools" [ref=e549] [cursor=pointer]:
+                  - /url: https://www.springernature.com/gp/librarians/tools-services
+              - listitem [ref=e550]:
+                - link "Librarian portal" [ref=e551] [cursor=pointer]:
+                  - /url: https://www.springernature.com/gp/librarians/manage-your-account/librarianportal
+              - listitem [ref=e552]:
+                - link "Open research" [ref=e553] [cursor=pointer]:
+                  - /url: https://www.nature.com/openresearch/about-open-access/information-for-institutions
+              - listitem [ref=e554]:
+                - link "Recommend to library" [ref=e555] [cursor=pointer]:
+                  - /url: https://www.springernature.com/gp/librarians/recommend-to-your-library
+          - generic [ref=e556]:
+            - heading "Advertising & partnerships" [level=3] [ref=e557]
+            - list [ref=e558]:
+              - listitem [ref=e559]:
+                - link "Advertising" [ref=e560] [cursor=pointer]:
+                  - /url: https://partnerships.nature.com/product/digital-advertising/
+              - listitem [ref=e561]:
+                - link "Partnerships & Services" [ref=e562] [cursor=pointer]:
+                  - /url: https://partnerships.nature.com/
+              - listitem [ref=e563]:
+                - link "Media kits" [ref=e564] [cursor=pointer]:
+                  - /url: https://partnerships.nature.com/media-kits/
+              - listitem [ref=e565]:
+                - link "Branded content" [ref=e566] [cursor=pointer]:
+                  - /url: https://partnerships.nature.com/product/branded-content-native-advertising/
+          - generic [ref=e567]:
+            - heading "Professional development" [level=3] [ref=e568]
+            - list [ref=e569]:
+              - listitem [ref=e570]:
+                - link "Nature Awards" [ref=e571] [cursor=pointer]:
+                  - /url: https://www.nature.com/immersive/natureawards/index.html
+              - listitem [ref=e572]:
+                - link "Nature Careers" [ref=e573] [cursor=pointer]:
+                  - /url: https://www.nature.com/naturecareers/
+              - listitem [ref=e574]:
+                - link "Nature Conferences" [ref=e575] [cursor=pointer]:
+                  - /url: https://conferences.nature.com
+                  - text: Nature
+                  - text: Conferences
+          - generic [ref=e577]:
+            - heading "Regional websites" [level=3] [ref=e578]
+            - list [ref=e579]:
+              - listitem [ref=e580]:
+                - link "Nature Africa" [ref=e581] [cursor=pointer]:
+                  - /url: https://www.nature.com/natafrica
+              - listitem [ref=e582]:
+                - link "Nature China" [ref=e583] [cursor=pointer]:
+                  - /url: http://www.naturechina.com
+              - listitem [ref=e584]:
+                - link "Nature India" [ref=e585] [cursor=pointer]:
+                  - /url: https://www.nature.com/nindia
+              - listitem [ref=e586]:
+                - link "Nature Japan" [ref=e587] [cursor=pointer]:
+                  - /url: https://www.natureasia.com/ja-jp
+              - listitem [ref=e588]:
+                - link "Nature Middle East" [ref=e589] [cursor=pointer]:
+                  - /url: https://www.nature.com/nmiddleeast
+        - list [ref=e591]:
+          - listitem [ref=e592]:
+            - link "Privacy Policy" [ref=e593] [cursor=pointer]:
+              - /url: https://www.nature.com/info/privacy
+          - listitem [ref=e594]:
+            - link "Use of cookies" [ref=e595] [cursor=pointer]:
+              - /url: https://www.nature.com/info/cookies
+          - listitem [ref=e596]:
+            - button "Your privacy choices/Manage cookies" [ref=e597] [cursor=pointer]
+          - listitem [ref=e598]:
+            - link "Legal notice" [ref=e599] [cursor=pointer]:
+              - /url: https://www.nature.com/info/legal-notice
+          - listitem [ref=e600]:
+            - link "Accessibility statement" [ref=e601] [cursor=pointer]:
+              - /url: https://www.nature.com/info/accessibility-statement
+          - listitem [ref=e602]:
+            - link "Terms & Conditions" [ref=e603] [cursor=pointer]:
+              - /url: https://www.nature.com/info/terms-and-conditions
+          - listitem [ref=e604]:
+            - link "Your US state privacy rights" [ref=e605] [cursor=pointer]:
+              - /url: https://www.springernature.com/ccpa
+      - generic [ref=e606]:
+        - link "Springer Nature" [ref=e607] [cursor=pointer]:
+          - /url: https://www.springernature.com/
+          - img "Springer Nature" [ref=e608]
+        - paragraph [ref=e609]: © 2026 Springer Nature Limited
+    - img [ref=e611]

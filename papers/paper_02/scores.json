@@ -1,0 +1,72 @@
+{
+  "pmid": "41944570",
+  "doi": "10.1002/sim.70534",
+  "modality": "genomics_omics",
+  "funding_type": "extramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All data references verified: GEO GSE174188 (SLE scRNA-seq, metadata public), Zenodo 13911623 (5.04 GB intermediate data, open access), MG-RAST mgp401 (microbiome)",
+      "evidence": [
+        "GEO GSE174188: metadata accessible (raw data in dbGaP)",
+        "Zenodo: https://zenodo.org/records/13911623 \u2014 5.04 GB, CC-BY-4.0",
+        "MG-RAST: mgp401"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D2_data_accessible": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Zenodo data (5.04 GB) fully downloadable. GEO scRNA-seq raw data requires dbGaP controlled access. MG-RAST accessible.",
+      "evidence": [
+        "Zenodo: open download",
+        "GEO GSE174188: dbGaP controlled access for raw data"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D3_code_methods_available": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Code available via PyPI (pip install cosmoDA). Full source: 7 Python files, 12 Jupyter notebooks. HOWEVER: canonical GitHub repo is 404 (deleted/private). README has TODO placeholders. Requires R via rpy2.",
+      "evidence": [
+        "PyPI: cosmoDA v0.1.0 installed successfully",
+        "GitHub: https://github.com/bio-datascience/cosmoDA \u2014 404 NOT FOUND",
+        "Source recovered from PyPI tarball"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D4_environment_reconstructable": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "No code repository available to build environment from",
+      "evidence": [
+        "No cloned repos found in data/"
+      ],
+      "agent_confidence": 0.9
+    },
+    "D5_results_match": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Pipeline failed: no_code",
+      "evidence": [
+        "exit_code=-1",
+        "outputs=0"
+      ],
+      "agent_confidence": 0.9
+    }
+  },
+  "total_score": 5,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 50.0,
+  "audit_timestamp": "2026-04-09T13:55:56.789309+00:00",
+  "audit_duration_minutes": 0.6,
+  "human_override": true,
+  "notes": ""
+}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{AI agent reproduction results. Match \% = proportion of testable numerical comparisons within tolerance of published values.}
+\label{tab:reproduction}
+\small
+\begin{tabular}{llclrlp{4cm}}
+\toprule
+\# & Paper & Fund. & Outcome & Match & $n$ & Method \\
+\midrule
+  01 & HDM Multi-omics & I & Partial & 50\%$^\dagger$ & -- & pydeseq2 on GEO counts \\
+  02 & cosmoDA & E & Failed & -- & -- & PyPI package + Zenodo data \\
+  03 & WMH Amyloid PET & I & Blocked & -- & -- & N/A (DUA) \\
+  04 & Diffusion MRI & E & Failed & 0\% & 3 & MATLAB→Python; 3 optimizer strategies \\
+  05 & Cushing DXA & I & \textbf{Reproduced} & 97\% & 38 & Python stats on Figshare data \\
+  06 & Benzo Pilot & E & Partial & 92\% & 27 & Arithmetic consistency on summary stats \\
+  07 & MEPS Preventive & I & Partial & 70\% & 12 & Python from methods + MEPS data \\
+  08 & TB Phylogeo & E & Partial & -- & -- & BWA+GATK succeeded; IQ-TREE failed \\
+  09 & VDAC Proteomics & I & Partial & 75\% & 6 & LFQ table from PMC supplement \\
+  10 & EpiFlow & E & \textbf{Reproduced} & 100\% & 189 & Python reimplementation of R analysis \\
+\bottomrule
+\end{tabular}
+\smallskip
+\begin{minipage}{0.95\linewidth}
+\footnotesize $^\dagger$Paper 01: tumor tissue 90\% match (661 vs.\ 599 DEGs); normal tissue 2\% match (23 vs.\ 1,390 DEGs) due to ambiguous GEO metadata.
+\end{minipage}
+\end{table}

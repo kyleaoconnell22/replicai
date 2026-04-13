@@ -1,0 +1,1 @@
+{"paper_id":"09","pmid":"41354339","analyses":[{"name":"data_download","status":"no_processed_tables","barrier":"MassIVE contains raw .raw files only; no processed quantification tables","workaround":"Would need FragPipe/MaxQuant to reprocess from raw — different search engine may yield different protein IDs"}],"timestamp":"2026-04-10T14:32:30.408145+00:00"}

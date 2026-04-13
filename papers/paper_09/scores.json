@@ -1,0 +1,70 @@
+{
+  "pmid": "41354339",
+  "doi": "10.1016/j.jbc.2025.111009",
+  "modality": "wet_lab",
+  "funding_type": "intramural",
+  "is_computational": false,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All 1 data references valid and accessible",
+      "evidence": [
+        "ACCESSION: MSV000097150 (MassIVE)"
+      ],
+      "agent_confidence": 0.85
+    },
+    "D2_data_accessible": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "MassIVE deposit (MSV000097150) inaccessible programmatically — FTP blocked from GCP, HTTPS API returns 0 bytes, no processed tables in deposit. However, processed LFQ quantification table found in PMC supplementary (mmc2.xlsx, PMC12810550) and successfully downloaded; enables reproduction of key results.",
+      "evidence": [
+        "MassIVE:MSV000097150 \u2192 FTP blocked from cloud; HTTPS returns 0 bytes; PRIDE/EBI 404",
+        "PMC12810550 mmc2.xlsx \u2192 downloaded (browser); 3 sheets x 9526 proteins x 33 cols; includes per-sample WT+KO LFQ abundances",
+        "Data availability statement cites only MassIVE, not PMC supplement \u2014 reproducers must know to check PMC separately"
+      ],
+      "agent_confidence": 0.9,
+      "human_override": true,
+      "override_note": "Updated 2026-04-10 after manual download of PMC supplement and successful reproduction"
+    },
+    "D3_code_methods_available": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Detailed methods with reagents, protocols, and statistical methods",
+      "evidence": [
+        "Methods pipeline described (379 chars)",
+        "Reagents/tools listed: Proteome Discoverer 2.4, Xcalibur, ImageJ, Prism 10.0, Python",
+        "Study design: in vitro cell culture study with CRISPR-Cas9 knockout cell lines",
+        "Statistical methods: one-way ANOVA, Dunnett's post hoc test, one-tailed Student's t test"
+      ],
+      "agent_confidence": 0.8
+    },
+    "D4_environment_reconstructable": {
+      "score": null,
+      "max_score": 2,
+      "applicable": false,
+      "justification": "N/A for wet-lab papers",
+      "evidence": [],
+      "agent_confidence": null
+    },
+    "D5_results_match": {
+      "score": null,
+      "max_score": 2,
+      "applicable": false,
+      "justification": "N/A for wet-lab papers",
+      "evidence": [],
+      "agent_confidence": null
+    }
+  },
+  "total_score": 5,
+  "max_possible_score": 6,
+  "reproducibility_percentage": 83.3,
+  "audit_timestamp": "2026-04-09T14:00:52.101778+00:00",
+  "updated_timestamp": "2026-04-10T00:00:00.000000+00:00",
+  "audit_duration_minutes": 0.3,
+  "human_override": true,
+  "notes": "D2 updated 2026-04-10: PMC supplement (mmc2.xlsx) found and downloaded manually. VDAC isoform proportions reproduced: VDAC2=30.9% (published ~30%, exact match), VDAC1=57.6% (~50%, 7.6pp diff), VDAC3=11.5% (~18%, 6.5pp diff). Ordering correct (VDAC1>VDAC2>VDAC3). All 3 KO depletions confirmed (log2FC -4.74 to -8.29, adj_p<0.001). 75% reproduced overall."
+}

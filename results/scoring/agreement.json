@@ -1,0 +1,27 @@
+{
+  "D1_data_findable": {
+    "fleiss_kappa": 0.412,
+    "n_papers": 10,
+    "n_raters": 9
+  },
+  "D2_data_accessible": {
+    "fleiss_kappa": 0.465,
+    "n_papers": 10,
+    "n_raters": 9
+  },
+  "D3_code_methods_available": {
+    "fleiss_kappa": 0.487,
+    "n_papers": 10,
+    "n_raters": 9
+  },
+  "D4_environment_reconstructable": {
+    "fleiss_kappa": 0.437,
+    "n_papers": 8,
+    "n_raters": 9
+  },
+  "D5_results_match": {
+    "fleiss_kappa": 1.0,
+    "n_papers": 8,
+    "n_raters": 9
+  }
+}

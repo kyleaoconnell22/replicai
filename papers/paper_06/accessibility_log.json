@@ -1,0 +1,15 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "ClinicalTrials.gov",
+      "accession": "NCT06119308",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for clinicaltrials.gov",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

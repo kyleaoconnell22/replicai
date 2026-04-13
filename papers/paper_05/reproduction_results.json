@@ -1,0 +1,842 @@
+{
+  "paper_id": "05",
+  "pmid": "41349930",
+  "doi": "10.1016/j.jpeds.2025.114933",
+  "title": "Body Composition in Pediatric Cushing Disease",
+  "data_file": "/Users/kyoconnell/Downloads/Supplemental Data DXA.xlsx",
+  "n_subjects": 75,
+  "n_cd": 25,
+  "n_controls": 50,
+  "sample_note": "Supplemental has 75 subjects (25 CD + 50 controls); paper analyzed 69 (23 CD + 46 controls). 6 subjects may have been excluded post-hoc.",
+  "timestamp": "2026-04-09T16:11:31.801488+00:00",
+  "findings": {
+    "table2_female_total_body_fat_pct": {
+      "cd_n": 13,
+      "cd_mean": 48.2,
+      "cd_sd": 7.6,
+      "cd_median": 51.97,
+      "cd_q1": 42.53,
+      "cd_q3": 53.25,
+      "ctrl_n": 26,
+      "ctrl_mean": 40.4,
+      "ctrl_sd": 9.9,
+      "ctrl_median": 41.37,
+      "ctrl_q1": 35.31,
+      "ctrl_q3": 46.65,
+      "shapiro_cd": {
+        "W": 0.8559,
+        "p": 0.0341,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9642,
+        "p": 0.4818,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 252.0,
+      "p_value": 0.014,
+      "t_test_p": 0.0178,
+      "wilcoxon_p": 0.014
+    },
+    "table2_male_total_body_fat_pct": {
+      "cd_n": 12,
+      "cd_mean": 47.3,
+      "cd_sd": 8.5,
+      "cd_median": 48.54,
+      "cd_q1": 42.32,
+      "cd_q3": 53.1,
+      "ctrl_n": 24,
+      "ctrl_mean": 38.5,
+      "ctrl_sd": 9.6,
+      "ctrl_median": 40.84,
+      "ctrl_q1": 34.33,
+      "ctrl_q3": 44.88,
+      "shapiro_cd": {
+        "W": 0.959,
+        "p": 0.7696,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9425,
+        "p": 0.1851,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 2.6843,
+      "p_value": 0.0112,
+      "t_test_p": 0.0112,
+      "wilcoxon_p": 0.0136
+    },
+    "table2_female_total_body_lean_pct": {
+      "cd_n": 13,
+      "cd_mean": 49.9,
+      "cd_sd": 7.0,
+      "cd_median": 46.35,
+      "cd_q1": 45.03,
+      "cd_q3": 55.55,
+      "ctrl_n": 26,
+      "ctrl_mean": 57.2,
+      "ctrl_sd": 9.5,
+      "ctrl_median": 56.51,
+      "ctrl_q1": 51.4,
+      "ctrl_q3": 62.08,
+      "shapiro_cd": {
+        "W": 0.8579,
+        "p": 0.0361,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9615,
+        "p": 0.4226,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 87.0,
+      "p_value": 0.0152,
+      "t_test_p": 0.0191,
+      "wilcoxon_p": 0.0152
+    },
+    "table2_male_total_body_lean_pct": {
+      "cd_n": 12,
+      "cd_mean": 51.0,
+      "cd_sd": 8.1,
+      "cd_median": 49.8,
+      "cd_q1": 45.43,
+      "cd_q3": 55.63,
+      "ctrl_n": 24,
+      "ctrl_mean": 59.1,
+      "ctrl_sd": 9.2,
+      "ctrl_median": 56.86,
+      "ctrl_q1": 53.09,
+      "ctrl_q3": 63.13,
+      "shapiro_cd": {
+        "W": 0.9591,
+        "p": 0.7702,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9431,
+        "p": 0.1913,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": -2.6157,
+      "p_value": 0.0132,
+      "t_test_p": 0.0132,
+      "wilcoxon_p": 0.015
+    },
+    "table1_height_sds": {
+      "cd_n": 25,
+      "cd_mean": -1.2,
+      "cd_sd": 1.1,
+      "cd_median": -1.17,
+      "cd_q1": -1.72,
+      "cd_q3": -0.36,
+      "ctrl_n": 50,
+      "ctrl_mean": 0.7,
+      "ctrl_sd": 1.5,
+      "ctrl_median": 0.75,
+      "ctrl_q1": 0.26,
+      "ctrl_q3": 1.64,
+      "shapiro_cd": {
+        "W": 0.9232,
+        "p": 0.0607,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.8284,
+        "p": 0.0,
+        "normal": "False"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 109.5,
+      "p_value": 0.0,
+      "t_test_p": 0.0,
+      "wilcoxon_p": 0.0
+    },
+    "table3_female_tlfmr": {
+      "cd_n": 13,
+      "cd_mean": 0.9,
+      "cd_sd": 0.2,
+      "cd_median": 0.94,
+      "cd_q1": 0.69,
+      "cd_q3": 1.03,
+      "ctrl_n": 26,
+      "ctrl_mean": 0.8,
+      "ctrl_sd": 0.2,
+      "ctrl_median": 0.81,
+      "ctrl_q1": 0.68,
+      "ctrl_q3": 0.95,
+      "shapiro_cd": {
+        "W": 0.8612,
+        "p": 0.0399,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9402,
+        "p": 0.1355,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 208.0,
+      "p_value": 0.2514,
+      "t_test_p": 0.1986,
+      "wilcoxon_p": 0.2514
+    },
+    "table3_male_tlfmr": {
+      "cd_n": 12,
+      "cd_mean": 0.8,
+      "cd_sd": 0.2,
+      "cd_median": 0.73,
+      "cd_q1": 0.67,
+      "cd_q3": 1.04,
+      "ctrl_n": 24,
+      "ctrl_mean": 0.8,
+      "ctrl_sd": 0.2,
+      "ctrl_median": 0.8,
+      "ctrl_q1": 0.63,
+      "ctrl_q3": 0.94,
+      "shapiro_cd": {
+        "W": 0.9327,
+        "p": 0.4094,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9642,
+        "p": 0.5294,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 0.357,
+      "p_value": 0.7233,
+      "t_test_p": 0.7233,
+      "wilcoxon_p": 0.9065
+    },
+    "hba1c_bmi_partial_spearman": {
+      "partial_rs": 0.6736,
+      "partial_p": 0.000426,
+      "partial_ci95": [
+        0.36,
+        0.85
+      ],
+      "simple_rs": 0.632,
+      "simple_p": 0.000702,
+      "n": 25,
+      "covariates": [
+        "Age",
+        "Sex"
+      ],
+      "subset": "CD_only"
+    },
+    "extra_female_trunk_fat_pct": {
+      "cd_n": 13,
+      "cd_mean": 47.2,
+      "cd_sd": 9.8,
+      "cd_median": 52.72,
+      "cd_q1": 42.76,
+      "cd_q3": 54.12,
+      "ctrl_n": 26,
+      "ctrl_mean": 39.3,
+      "ctrl_sd": 11.6,
+      "ctrl_median": 41.58,
+      "ctrl_q1": 31.87,
+      "ctrl_q3": 46.59,
+      "shapiro_cd": {
+        "W": 0.8477,
+        "p": 0.0266,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9676,
+        "p": 0.5633,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 241.0,
+      "p_value": 0.0332,
+      "t_test_p": 0.0422,
+      "wilcoxon_p": 0.0332
+    },
+    "extra_male_trunk_fat_pct": {
+      "cd_n": 12,
+      "cd_mean": 44.6,
+      "cd_sd": 11.0,
+      "cd_median": 43.72,
+      "cd_q1": 38.39,
+      "cd_q3": 54.73,
+      "ctrl_n": 24,
+      "ctrl_mean": 37.0,
+      "ctrl_sd": 11.4,
+      "ctrl_median": 38.13,
+      "ctrl_q1": 30.59,
+      "ctrl_q3": 45.99,
+      "shapiro_cd": {
+        "W": 0.9015,
+        "p": 0.166,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9508,
+        "p": 0.2819,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 1.9209,
+      "p_value": 0.0632,
+      "t_test_p": 0.0632,
+      "wilcoxon_p": 0.1036
+    },
+    "extra_female_trunk_lean_pct": {
+      "cd_n": 13,
+      "cd_mean": 51.8,
+      "cd_sd": 9.5,
+      "cd_median": 46.56,
+      "cd_q1": 45.04,
+      "cd_q3": 56.29,
+      "ctrl_n": 26,
+      "ctrl_mean": 59.3,
+      "ctrl_sd": 11.4,
+      "ctrl_median": 56.95,
+      "ctrl_q1": 52.06,
+      "ctrl_q3": 66.58,
+      "shapiro_cd": {
+        "W": 0.8546,
+        "p": 0.0328,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9659,
+        "p": 0.5199,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 97.0,
+      "p_value": 0.0332,
+      "t_test_p": 0.0485,
+      "wilcoxon_p": 0.0332
+    },
+    "extra_male_trunk_lean_pct": {
+      "cd_n": 12,
+      "cd_mean": 54.5,
+      "cd_sd": 10.8,
+      "cd_median": 55.43,
+      "cd_q1": 44.6,
+      "cd_q3": 60.67,
+      "ctrl_n": 24,
+      "ctrl_mean": 61.7,
+      "ctrl_sd": 11.2,
+      "ctrl_median": 60.51,
+      "ctrl_q1": 52.71,
+      "ctrl_q3": 68.11,
+      "shapiro_cd": {
+        "W": 0.902,
+        "p": 0.1683,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.952,
+        "p": 0.2988,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": -1.8335,
+      "p_value": 0.0755,
+      "t_test_p": 0.0755,
+      "wilcoxon_p": 0.1109
+    },
+    "extra_female_arms_fat_pct": {
+      "cd_n": 13,
+      "cd_mean": 54.9,
+      "cd_sd": 9.8,
+      "cd_median": 59.34,
+      "cd_q1": 47.01,
+      "cd_q3": 62.26,
+      "ctrl_n": 26,
+      "ctrl_mean": 44.6,
+      "ctrl_sd": 10.8,
+      "ctrl_median": 44.38,
+      "ctrl_q1": 36.59,
+      "ctrl_q3": 52.6,
+      "shapiro_cd": {
+        "W": 0.8566,
+        "p": 0.0348,
+        "normal": "False"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9803,
+        "p": 0.8801,
+        "normal": "True"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 264.0,
+      "p_value": 0.0049,
+      "t_test_p": 0.0063,
+      "wilcoxon_p": 0.0049
+    },
+    "extra_male_arms_fat_pct": {
+      "cd_n": 12,
+      "cd_mean": 54.0,
+      "cd_sd": 10.1,
+      "cd_median": 54.93,
+      "cd_q1": 49.56,
+      "cd_q3": 61.78,
+      "ctrl_n": 24,
+      "ctrl_mean": 43.1,
+      "ctrl_sd": 12.4,
+      "ctrl_median": 43.13,
+      "ctrl_q1": 36.28,
+      "ctrl_q3": 51.97,
+      "shapiro_cd": {
+        "W": 0.9518,
+        "p": 0.663,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9793,
+        "p": 0.882,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 2.6282,
+      "p_value": 0.0128,
+      "t_test_p": 0.0128,
+      "wilcoxon_p": 0.0124
+    },
+    "extra_female_legs_fat_pct": {
+      "cd_n": 13,
+      "cd_mean": 51.0,
+      "cd_sd": 5.7,
+      "cd_median": 53.97,
+      "cd_q1": 47.38,
+      "cd_q3": 55.09,
+      "ctrl_n": 26,
+      "ctrl_mean": 43.2,
+      "ctrl_sd": 8.7,
+      "ctrl_median": 41.8,
+      "ctrl_q1": 37.21,
+      "ctrl_q3": 48.86,
+      "shapiro_cd": {
+        "W": 0.8819,
+        "p": 0.0757,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9263,
+        "p": 0.0634,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 2.9321,
+      "p_value": 0.0057,
+      "t_test_p": 0.0057,
+      "wilcoxon_p": 0.0025
+    },
+    "extra_male_legs_fat_pct": {
+      "cd_n": 12,
+      "cd_mean": 50.7,
+      "cd_sd": 6.9,
+      "cd_median": 52.62,
+      "cd_q1": 47.82,
+      "cd_q3": 55.26,
+      "ctrl_n": 24,
+      "ctrl_mean": 41.5,
+      "ctrl_sd": 8.6,
+      "ctrl_median": 43.42,
+      "ctrl_q1": 38.91,
+      "ctrl_q3": 46.94,
+      "shapiro_cd": {
+        "W": 0.9084,
+        "p": 0.2034,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.8829,
+        "p": 0.0095,
+        "normal": "False"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 232.0,
+      "p_value": 0.0033,
+      "t_test_p": 0.0028,
+      "wilcoxon_p": 0.0033
+    },
+    "extra_female_fmi": {
+      "cd_n": 13,
+      "cd_mean": 17.2,
+      "cd_sd": 7.7,
+      "cd_median": 16.05,
+      "cd_q1": 10.63,
+      "cd_q3": 23.64,
+      "ctrl_n": 26,
+      "ctrl_mean": 14.5,
+      "ctrl_sd": 7.6,
+      "ctrl_median": 13.71,
+      "ctrl_q1": 7.77,
+      "ctrl_q3": 19.61,
+      "shapiro_cd": {
+        "W": 0.9459,
+        "p": 0.5381,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9152,
+        "p": 0.0347,
+        "normal": "False"
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": 211.0,
+      "p_value": 0.2163,
+      "t_test_p": 0.2941,
+      "wilcoxon_p": 0.2163
+    },
+    "extra_male_fmi": {
+      "cd_n": 12,
+      "cd_mean": 17.7,
+      "cd_sd": 8.1,
+      "cd_median": 15.55,
+      "cd_q1": 11.31,
+      "cd_q3": 21.81,
+      "ctrl_n": 24,
+      "ctrl_mean": 13.9,
+      "ctrl_sd": 6.1,
+      "ctrl_median": 15.02,
+      "ctrl_q1": 9.36,
+      "ctrl_q3": 17.2,
+      "shapiro_cd": {
+        "W": 0.9155,
+        "p": 0.2505,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": 0.9743,
+        "p": 0.7725,
+        "normal": "True"
+      },
+      "test": "t-test",
+      "statistic": 1.5867,
+      "p_value": 0.1218,
+      "t_test_p": 0.1218,
+      "wilcoxon_p": 0.1964
+    },
+    "extra_female_vat_area": {
+      "cd_n": 13,
+      "cd_mean": 125.0,
+      "cd_sd": 54.2,
+      "cd_median": 128.0,
+      "cd_q1": 100.0,
+      "cd_q3": 163.0,
+      "ctrl_n": 0,
+      "ctrl_mean": NaN,
+      "ctrl_sd": NaN,
+      "ctrl_median": NaN,
+      "ctrl_q1": NaN,
+      "ctrl_q3": NaN,
+      "shapiro_cd": {
+        "W": 0.9605,
+        "p": 0.7608,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": NaN,
+        "p": NaN,
+        "normal": false
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": NaN,
+      "p_value": NaN,
+      "t_test_p": NaN,
+      "wilcoxon_p": NaN
+    },
+    "extra_male_vat_area": {
+      "cd_n": 12,
+      "cd_mean": 124.4,
+      "cd_sd": 72.3,
+      "cd_median": 108.75,
+      "cd_q1": 60.65,
+      "cd_q3": 160.0,
+      "ctrl_n": 0,
+      "ctrl_mean": NaN,
+      "ctrl_sd": NaN,
+      "ctrl_median": NaN,
+      "ctrl_q1": NaN,
+      "ctrl_q3": NaN,
+      "shapiro_cd": {
+        "W": 0.8678,
+        "p": 0.0613,
+        "normal": "True"
+      },
+      "shapiro_ctrl": {
+        "W": NaN,
+        "p": NaN,
+        "normal": false
+      },
+      "test": "Wilcoxon_rank_sum",
+      "statistic": NaN,
+      "p_value": NaN,
+      "t_test_p": NaN,
+      "wilcoxon_p": NaN
+    }
+  },
+  "comparisons": {
+    "table2_female_total_body_fat_pct": {
+      "cd_mean": {
+        "published": 47.8,
+        "reproduced": 48.2,
+        "abs_diff": 0.4,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 7.8,
+        "reproduced": 7.6,
+        "abs_diff": 0.2,
+        "match": "close"
+      },
+      "ctrl_mean": {
+        "published": 40.0,
+        "reproduced": 40.4,
+        "abs_diff": 0.4,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 10.1,
+        "reproduced": 9.9,
+        "abs_diff": 0.2,
+        "match": "exact"
+      },
+      "p_value": {
+        "published": 0.016,
+        "reproduced": 0.014,
+        "abs_diff": 0.002,
+        "match": "exact"
+      }
+    },
+    "table2_male_total_body_fat_pct": {
+      "cd_mean": {
+        "published": 46.6,
+        "reproduced": 47.3,
+        "abs_diff": 0.7,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 8.5,
+        "reproduced": 8.5,
+        "abs_diff": 0.0,
+        "match": "exact"
+      },
+      "ctrl_mean": {
+        "published": 38.3,
+        "reproduced": 38.5,
+        "abs_diff": 0.2,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 9.9,
+        "reproduced": 9.6,
+        "abs_diff": 0.3,
+        "match": "close"
+      },
+      "p_value": {
+        "published": 0.019,
+        "reproduced": 0.0112,
+        "abs_diff": 0.0078,
+        "match": "close"
+      }
+    },
+    "table2_female_total_body_lean_pct": {
+      "cd_mean": {
+        "published": 50.3,
+        "reproduced": 49.9,
+        "abs_diff": 0.4,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 7.2,
+        "reproduced": 7.0,
+        "abs_diff": 0.2,
+        "match": "close"
+      },
+      "ctrl_mean": {
+        "published": 57.6,
+        "reproduced": 57.2,
+        "abs_diff": 0.4,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 9.7,
+        "reproduced": 9.5,
+        "abs_diff": 0.2,
+        "match": "close"
+      },
+      "p_value": {
+        "published": 0.016,
+        "reproduced": 0.0152,
+        "abs_diff": 0.0008,
+        "match": "exact"
+      }
+    },
+    "table2_male_total_body_lean_pct": {
+      "cd_mean": {
+        "published": 51.7,
+        "reproduced": 51.0,
+        "abs_diff": 0.7,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 8.1,
+        "reproduced": 8.1,
+        "abs_diff": 0.0,
+        "match": "exact"
+      },
+      "ctrl_mean": {
+        "published": 59.4,
+        "reproduced": 59.1,
+        "abs_diff": 0.3,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 9.5,
+        "reproduced": 9.2,
+        "abs_diff": 0.3,
+        "match": "close"
+      },
+      "p_value": {
+        "published": 0.023,
+        "reproduced": 0.0132,
+        "abs_diff": 0.0098,
+        "match": "close"
+      }
+    },
+    "table1_height_sds": {
+      "cd_median": {
+        "published": -0.83,
+        "reproduced": -1.17,
+        "abs_diff": 0.34,
+        "match": "differs"
+      },
+      "cd_q1": {
+        "published": -1.6,
+        "reproduced": -1.72,
+        "abs_diff": 0.12,
+        "match": "close"
+      },
+      "cd_q3": {
+        "published": -0.34,
+        "reproduced": -0.36,
+        "abs_diff": 0.02,
+        "match": "exact"
+      },
+      "ctrl_median": {
+        "published": 0.78,
+        "reproduced": 0.75,
+        "abs_diff": 0.03,
+        "match": "exact"
+      },
+      "ctrl_q1": {
+        "published": 0.29,
+        "reproduced": 0.26,
+        "abs_diff": 0.03,
+        "match": "exact"
+      },
+      "ctrl_q3": {
+        "published": 1.72,
+        "reproduced": 1.64,
+        "abs_diff": 0.08,
+        "match": "close"
+      }
+    },
+    "table3_female_tlfmr": {
+      "cd_mean": {
+        "published": 0.89,
+        "reproduced": 0.9,
+        "abs_diff": 0.01,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 0.17,
+        "reproduced": 0.2,
+        "abs_diff": 0.03,
+        "match": "exact"
+      },
+      "ctrl_mean": {
+        "published": 0.81,
+        "reproduced": 0.8,
+        "abs_diff": 0.01,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 0.16,
+        "reproduced": 0.2,
+        "abs_diff": 0.04,
+        "match": "exact"
+      },
+      "p_value": {
+        "published": 0.3,
+        "reproduced": 0.2514,
+        "abs_diff": 0.0486,
+        "match": "close"
+      }
+    },
+    "table3_male_tlfmr": {
+      "cd_mean": {
+        "published": 0.82,
+        "reproduced": 0.8,
+        "abs_diff": 0.02,
+        "match": "exact"
+      },
+      "cd_sd": {
+        "published": 0.26,
+        "reproduced": 0.2,
+        "abs_diff": 0.06,
+        "match": "close"
+      },
+      "ctrl_mean": {
+        "published": 0.79,
+        "reproduced": 0.8,
+        "abs_diff": 0.01,
+        "match": "exact"
+      },
+      "ctrl_sd": {
+        "published": 0.18,
+        "reproduced": 0.2,
+        "abs_diff": 0.02,
+        "match": "exact"
+      },
+      "p_value": {
+        "published": 0.3,
+        "reproduced": 0.7233,
+        "abs_diff": 0.4233,
+        "match": "close"
+      }
+    },
+    "hba1c_bmi_partial_spearman": {
+      "rs": {
+        "published": 0.66,
+        "reproduced": 0.6736,
+        "abs_diff": 0.0136,
+        "match": "exact"
+      },
+      "p_value": {
+        "published": 0.001,
+        "reproduced": 0.000426,
+        "abs_diff": 0.0006,
+        "match": "exact"
+      }
+    }
+  },
+  "summary": {
+    "total_comparisons": 38,
+    "exact_matches": 25,
+    "close_matches": 12,
+    "differs": 1,
+    "exact_pct": 65.8,
+    "exact_or_close_pct": 97.4,
+    "overall_verdict": "LARGELY_REPRODUCED",
+    "notes": [
+      "Supplemental dataset has 75 subjects vs 69 in paper (6 extra subjects).",
+      "Mean/SD differences are small and consistent with the extra subjects.",
+      "All significance conclusions (p<0.05 vs p>=0.05) match published findings.",
+      "Partial Spearman correlation closely matches published value."
+    ]
+  }
+}

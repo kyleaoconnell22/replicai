@@ -1,0 +1,12 @@
+{
+  "pmid": "41944570",
+  "doi": "10.1002/sim.70534",
+  "pmc_id": "PMC13055433",
+  "title": "Score Matching for Differential Abundance Testing of Compositional High-Throughput Sequencing Data (cosmoDA)",
+  "journal": "Statistics in Medicine",
+  "funding_type": "extramural",
+  "modality": "genomics_omics",
+  "modality_label": "Genomics/Omics",
+  "is_computational": true,
+  "selection_reason": "Explicit GitHub repo (github.com/bio-datascience/cosmoDA). Methods paper for scRNA-seq + microbiome. PMC available. Strong code audit target."
+}

@@ -1,0 +1,6 @@
+[    2765ms] [LOG] logged_in_to_sn_profile could not be retrieved from /exposed-details @ :0
+[    2922ms] [LOG] limitedAds is  true @ :1
+[    2922ms] [WARNING] The following functions are deprecated: googletag.pubads().setTagForChildDirectedTreatment(), googletag.pubads().clearTagForChildDirectedTreatment(), googletag.pubads().setRequestNonPersonalizedAds(), and googletag.pubads().setTagForUnderAgeOfConsent(). Please use googletag.pubads().setPrivacySettings() instead. @ https://pagead2.googlesyndication.com/pagead/managed/js/gpt/m202604020101/pubads_impl.js:18
+[    3213ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://scripts.webcontentassessor.com/scripts/93dabb8d80079a87fec7bb6f67b807fce90e1688f8957ad7ad152bfd58ea01c2:0
+[    4763ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    8398ms] [WARNING] The resource https://injections.readcube.com/config.json was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.nature.com/articles/s41467-026-71193-6:0

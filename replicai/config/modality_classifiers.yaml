@@ -1,0 +1,184 @@
+# NIH Reproducibility Study — Modality Classification
+# Keywords and MeSH terms for classifying papers into modalities
+
+modalities:
+  genomics_omics:
+    label: "Genomics/Omics"
+    is_computational: true
+    pubmed_filter: >-
+      ("RNA-Seq"[Title/Abstract] OR "single-cell"[Title/Abstract]
+      OR "whole genome sequencing"[Title/Abstract]
+      OR "whole exome sequencing"[Title/Abstract]
+      OR "ATAC-seq"[Title/Abstract] OR "ChIP-seq"[Title/Abstract]
+      OR "proteomics"[Title/Abstract] OR "metabolomics"[Title/Abstract]
+      OR "transcriptomics"[Title/Abstract] OR "epigenomics"[Title/Abstract]
+      OR "metagenomics"[Title/Abstract] OR "multiomics"[Title/Abstract])
+    abstract_keywords:
+      - "RNA-Seq"
+      - "RNA-seq"
+      - "single-cell"
+      - "scRNA"
+      - "whole genome sequencing"
+      - "WGS"
+      - "whole exome"
+      - "WES"
+      - "ATAC-seq"
+      - "ChIP-seq"
+      - "proteomics"
+      - "metabolomics"
+      - "transcriptome"
+      - "epigenome"
+      - "metagenomics"
+      - "multi-omics"
+      - "GWAS"
+      - "variant calling"
+    mesh_terms:
+      - "Sequence Analysis, RNA"
+      - "Whole Genome Sequencing"
+      - "Proteomics"
+      - "Metabolomics"
+      - "Single-Cell Analysis"
+      - "Epigenomics"
+      - "Metagenomics"
+    typical_repos: ["GEO", "SRA", "ENA", "ArrayExpress", "PRIDE", "MetaboLights"]
+
+  imaging:
+    label: "Imaging"
+    is_computational: true
+    pubmed_filter: >-
+      ("MRI"[Title/Abstract] OR "CT scan"[Title/Abstract]
+      OR "PET"[Title/Abstract] OR "ultrasound"[Title/Abstract]
+      OR "X-ray"[Title/Abstract] OR "microscopy"[Title/Abstract]
+      OR "radiology"[Title/Abstract] OR "neuroimaging"[Title/Abstract]
+      OR "pathology" AND "image"[Title/Abstract]
+      OR "deep learning" AND "imaging"[Title/Abstract])
+    abstract_keywords:
+      - "MRI"
+      - "fMRI"
+      - "CT scan"
+      - "computed tomography"
+      - "PET scan"
+      - "positron emission"
+      - "ultrasound"
+      - "X-ray"
+      - "microscopy"
+      - "confocal"
+      - "fluorescence imaging"
+      - "radiology"
+      - "neuroimaging"
+      - "histopathology"
+      - "whole slide image"
+      - "segmentation"
+      - "image classification"
+    mesh_terms:
+      - "Magnetic Resonance Imaging"
+      - "Tomography, X-Ray Computed"
+      - "Positron-Emission Tomography"
+      - "Microscopy"
+      - "Neuroimaging"
+      - "Diagnostic Imaging"
+    typical_repos: ["TCIA", "OpenNeuro", "IDR", "EMPIAR", "Zenodo", "Figshare"]
+
+  clinical_ehr:
+    label: "Clinical/EHR"
+    is_computational: true
+    pubmed_filter: >-
+      ("electronic health records"[Title/Abstract]
+      OR "EHR"[Title/Abstract] OR "EMR"[Title/Abstract]
+      OR "clinical trial"[Title/Abstract]
+      OR "cohort study"[Title/Abstract]
+      OR "claims data"[Title/Abstract]
+      OR "medical records"[Title/Abstract]
+      OR "registry"[Title/Abstract])
+    abstract_keywords:
+      - "electronic health record"
+      - "EHR"
+      - "EMR"
+      - "clinical trial"
+      - "randomized controlled"
+      - "cohort study"
+      - "claims data"
+      - "medical records"
+      - "patient registry"
+      - "observational study"
+      - "retrospective"
+      - "prospective"
+    mesh_terms:
+      - "Electronic Health Records"
+      - "Clinical Trial"
+      - "Cohort Studies"
+      - "Registries"
+      - "Medical Records"
+    typical_repos: ["ClinicalTrials.gov", "PhysioNet", "MIMIC", "Synapse", "Vivli"]
+
+  epidemiology:
+    label: "Epidemiology"
+    is_computational: true
+    pubmed_filter: >-
+      ("epidemiology"[MeSH Terms] OR "population-based"[Title/Abstract]
+      OR "surveillance"[Title/Abstract] OR "prevalence"[Title/Abstract]
+      OR "incidence"[Title/Abstract] OR "risk factor"[Title/Abstract]
+      OR "public health"[Title/Abstract] OR "outbreak"[Title/Abstract])
+    abstract_keywords:
+      - "epidemiology"
+      - "epidemiological"
+      - "population-based"
+      - "surveillance"
+      - "prevalence"
+      - "incidence"
+      - "risk factor"
+      - "odds ratio"
+      - "hazard ratio"
+      - "public health"
+      - "outbreak"
+      - "transmission"
+      - "mortality rate"
+      - "morbidity"
+    mesh_terms:
+      - "Epidemiology"
+      - "Prevalence"
+      - "Incidence"
+      - "Risk Factors"
+      - "Public Health Surveillance"
+      - "Disease Outbreaks"
+    typical_repos: ["CDC WONDER", "WHO GHO", "IHME GBD", "US Census", "NHANES"]
+
+  wet_lab:
+    label: "Wet-Lab/Assay"
+    is_computational: false
+    pubmed_filter: >-
+      ("CRISPR"[Title/Abstract] OR "Western blot"[Title/Abstract]
+      OR "flow cytometry"[Title/Abstract]
+      OR "mass spectrometry"[Title/Abstract]
+      OR "ELISA"[Title/Abstract] OR "cell culture"[Title/Abstract]
+      OR "immunohistochemistry"[Title/Abstract]
+      OR "qPCR"[Title/Abstract] OR "knockout"[Title/Abstract]
+      OR "transfection"[Title/Abstract])
+    abstract_keywords:
+      - "CRISPR"
+      - "Western blot"
+      - "flow cytometry"
+      - "FACS"
+      - "mass spectrometry"
+      - "ELISA"
+      - "cell culture"
+      - "immunohistochemistry"
+      - "IHC"
+      - "qPCR"
+      - "RT-PCR"
+      - "knockout"
+      - "knockdown"
+      - "transfection"
+      - "in vitro"
+      - "in vivo"
+      - "mouse model"
+      - "cell line"
+    mesh_terms:
+      - "CRISPR-Cas Systems"
+      - "Blotting, Western"
+      - "Flow Cytometry"
+      - "Mass Spectrometry"
+      - "Enzyme-Linked Immunosorbent Assay"
+      - "Cell Culture Techniques"
+      - "Immunohistochemistry"
+    typical_repos: ["Addgene", "protocols.io", "ATCC", "Figshare", "Zenodo"]

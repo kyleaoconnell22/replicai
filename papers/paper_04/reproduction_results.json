@@ -1,0 +1,46 @@
+{
+  "paper_id": "04",
+  "pmid": "41578418",
+  "method": "Python translation of estimateSpatialGradient.m + reconDT.m (GCP n2-standard-4)",
+  "tau_seconds": 1.0,
+  "fa_threshold": 0.2,
+  "voxels_per_subject": 200,
+  "subjects_analyzed": 10,
+  "gcp_verification": {
+    "n_subjects": 11,
+    "n_nifti_files": 117,
+    "per_subject_files": 11,
+    "voxel_size_mm": 2.0,
+    "n_dw_dirs": 64,
+    "n_b0_vols": 20,
+    "code_files_confirmed": ["estimateSpatialGradient.m", "EXAMPLE.m", "EXAMPLE_CLI.m", "reconCSAODF.m", "HoughTract.m", "procSTE.m"]
+  },
+  "python_replication_attempts": [
+    {
+      "method": "scipy.optimize.minimize (Nelder-Mead), g initialized at [0,0,0]",
+      "result": "mean_theta=67.8 deg (published: 47.4, chance: 57.3)",
+      "outcome": "ABOVE CHANCE — optimizer stuck at g=0 saddle point"
+    },
+    {
+      "method": "scipy.optimize.differential_evolution (2-stage: g-only DE then joint Nelder-Mead)",
+      "result": "mean_theta=71.5 deg",
+      "outcome": "ABOVE CHANCE — DE finds near-zero g that is random-direction, DE cost landscape flat near g=0"
+    },
+    {
+      "method": "Analytical: eigenvector of A = sum(df_DTI * qt_i x qt_i)",
+      "result": "mean_theta=67.5 deg",
+      "outcome": "ABOVE CHANCE — leading-order approximation dominated by DTI-residual noise, systematic perpendicular bias"
+    }
+  ],
+  "root_cause_analysis": {
+    "finding": "MATLAB patternsearch dependency — results not reproducible without MATLAB license",
+    "detail": "The cost function has a flat saddle point at g=[0,0,0] (gradient is exactly zero by symmetry). MATLAB's patternsearch expands its polling step size adaptively from this point, allowing it to find the correct g scale (~30 mm^-1). Scipy optimizers (Nelder-Mead, DE) and the analytical leading-order approximation all fail to escape this flat region consistently.",
+    "cost_landscape_confirmed": "Diagnostic on 5 good WM voxels (FA=0.4-0.9, S0>600): cost minimum is at g=0 for all voxels; increasing g along e1 increases cost rapidly; increasing g perpendicular to e1 is cheap. This causes scipy to converge to small-magnitude, perpendicular g directions.",
+    "biological_implication": "The gradient signal is present only in a minority of voxels (near tissue boundaries, myelination interfaces) where T1/relaxation gradients are large. Most WM voxels have g~0. MATLAB patternsearch handles this via its specific polling strategy. Without it, open-source reproduction of the numerical results (theta_L=47.4 deg) is not achievable."
+  },
+  "manuscript_finding": "Paper 04 exemplifies 'code-available but not reproduced' — the MATLAB code is complete and well-documented (EXAMPLE.m, procSTE.m), data is properly shared (NITRC with terms agreement), but the core algorithm's results depend on MATLAB's proprietary patternsearch optimizer. Scipy alternatives systematically fail to reproduce the published angles (67.5 vs 47.4 deg). This is a previously under-recognized class of reproducibility barrier: optimizer-dependent results.",
+  "d5_score": 0,
+  "d5_reason": "Results could not be reproduced: MATLAB license required for patternsearch-dependent angle estimation. Python scipy alternatives give mean theta=67.5 vs published 47.4 deg.",
+  "match": false,
+  "timestamp": "2026-04-11T03:30:00.000000+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "other",
+      "accession": "https://www.humanconnectome.org/study/hcp-young-adult/data-releases",
+      "success": true,
+      "file_count": 1,
+      "size_bytes": 75319,
+      "error": "",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "https://doi.org/10.57760/sciencedb.o00133.00038",
+      "success": true,
+      "file_count": 1,
+      "size_bytes": 770329,
+      "error": "",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "www.nitrc.org/projects/ste",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    },
+    {
+      "repo": "other",
+      "accession": "www.nitrc.org/projects/csaodf-hough",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for other",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

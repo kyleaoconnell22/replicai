@@ -1,0 +1,22 @@
+{
+  "paper_id": "01",
+  "pmid": "41610471",
+  "analysis": "RNA-seq DESeq2 (Fig 4A)",
+  "method": "pydeseq2 on GCP e2-standard-4",
+  "normal_lung": {
+    "reproduced_degs": 23,
+    "published_degs": 1390,
+    "pct_difference": -98.3,
+    "up_hdm": 23,
+    "down_hdm": 0
+  },
+  "tumor": {
+    "reproduced_degs": 661,
+    "published_degs": 599,
+    "pct_difference": 10.4,
+    "up_hdm": 162,
+    "down_hdm": 499
+  },
+  "match": false,
+  "timestamp": "2026-04-10T14:34:38.984122+00:00"
+}

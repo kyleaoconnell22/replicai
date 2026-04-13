@@ -1,0 +1,11 @@
+{
+  "paper_id": "08",
+  "pmid": "41917024",
+  "pipeline": "bwa-mem + gatk4 + iqtree3",
+  "n_downloaded": 50,
+  "n_aligned": 50,
+  "n_variants": 9297,
+  "phylo_complete": false,
+  "phylo_failure": "IQ-TREE3 sequence length heterogeneity — samples with poor coverage produced truncated SNP sequences; equal-length alignment required",
+  "timestamp": "2026-04-10T22:51:37.457413+00:00"
+}

@@ -1,0 +1,113 @@
+{
+  "data_references": [
+    {
+      "repo_type": "GEO",
+      "accession_id": "GSE174188",
+      "url": null,
+      "description": "SLE scRNA-seq data from Human Cell Atlas platform",
+      "is_primary": true
+    },
+    {
+      "repo_type": "other",
+      "accession_id": "mgp401",
+      "url": "https://www.mg-rast.org/index.html",
+      "description": "gut microbiome data stored at MG-RAST",
+      "is_primary": true
+    },
+    {
+      "repo_type": "Zenodo",
+      "accession_id": null,
+      "url": "https://zenodo.org/records/13911623",
+      "description": "intermediate data for reproducing analyses",
+      "is_primary": false
+    }
+  ],
+  "code_references": [
+    {
+      "repo_type": "GitHub",
+      "url": "https://github.com/bio-datascience/cosmoDA",
+      "language": "Python",
+      "version": null,
+      "description": "cosmoDA Python package and code for reproducing analyses"
+    },
+    {
+      "repo_type": "GitHub",
+      "url": "https://github.com/FrederickHuangLin/ANCOM-BC",
+      "language": null,
+      "version": null,
+      "description": "code for data preparation adapted from ANCOM-BC"
+    }
+  ],
+  "key_results": [
+    {
+      "result_id": "Fig2",
+      "type": "figure",
+      "description": "Recovery of interaction matrix K improves with sample size and is not impacted by covariate inclusion",
+      "value": "mean AUC 0.782 vs. 0.794 for n=80, 0.965 vs. 0.968 for n=1000",
+      "is_primary": true
+    },
+    {
+      "result_id": "Fig4",
+      "type": "figure",
+      "description": "cosmoDA showed lowest FDR in all scenarios for differential abundance testing",
+      "value": "FDR levels averaging between 0.2 and 0.7 for other methods vs lower for cosmoDA",
+      "is_primary": true
+    },
+    {
+      "result_id": "power_selection",
+      "type": "statistic",
+      "description": "Optimal power selection for lupus dataset",
+      "value": "\u03c6* = 0.22",
+      "is_primary": false
+    },
+    {
+      "result_id": "power_selection_microbiome",
+      "type": "statistic",
+      "description": "Optimal power selection for microbiome dataset",
+      "value": "\u03c6* = 0.13",
+      "is_primary": false
+    }
+  ],
+  "methods_summary": {
+    "study_design": "computational method development with simulation benchmarks and real data applications",
+    "sample_size": "n=352 for lupus data, n=97 for microbiome data, simulations with n=80, 100, 1000",
+    "analysis_pipeline": "1) Extend a-b power interaction models with linear covariate effects 2) Use generalized score matching for parameter estimation 3) Apply L1 regularization for sparse interaction matrix recovery 4) Perform differential abundance testing using studentized test statistics 5) Apply Benjamini-Hochberg correction for multiple testing",
+    "statistical_methods": [
+      "generalized score matching",
+      "L1 regularization",
+      "studentized t-test",
+      "Benjamini-Hochberg correction",
+      "cross-validation",
+      "extended Bayesian Information Criterion",
+      "Procrustes correlation analysis"
+    ],
+    "software_tools": [
+      "Python",
+      "cosmoDA package",
+      "genscore R package",
+      "ANCOM-BC",
+      "CompDA",
+      "DirichletReg",
+      "gglasso"
+    ]
+  },
+  "environment_specs": {
+    "operating_system": null,
+    "programming_languages": [
+      "Python",
+      "R"
+    ],
+    "key_packages": [
+      "genscore",
+      "gglasso",
+      "DirichletReg"
+    ],
+    "containerization": "none mentioned",
+    "workflow_manager": "none mentioned"
+  },
+  "data_availability_statement": "All datasets used in this article are publicly available. The SLE scRNA-seq data were downloaded from the Human Cell Atlas platform (GSE174188). The gut microbiome data is stored at MG-RAST https://www.mg-rast.org/index.html under search string \"mgp401\", code for data preparation was adapted from https://github.com/FrederickHuangLin/ANCOM-BC. Code for reproducing the analyses in this article is available under https://github.com/bio-datascience/cosmoDA, intermediate data can be found at https://zenodo.org/records/13911623.",
+  "code_availability_statement": "cosmoDA is available as a Python package at https://github.com/bio-datascience/cosmoDA. A Python implementation of cosmoDA and the power interaction model without covariates is available at https://github.com/bio-datascience/cosmoDA.",
+  "text_source": "pmc_fulltext",
+  "text_length": 72131,
+  "raw_text_available": true
+}

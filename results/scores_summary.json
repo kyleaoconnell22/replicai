@@ -1,0 +1,73 @@
+{
+  "n_papers": 10,
+  "n_intramural": 5,
+  "n_extramural": 5,
+  "n_computational": 8,
+  "n_wet_lab": 2,
+  "mean_reproducibility_pct": 55.3,
+  "median_reproducibility_pct": 55.0,
+  "std_reproducibility_pct": 25.9,
+  "D1_data_findable_mean": 1.9,
+  "D1_data_findable_median": 2.0,
+  "D2_data_accessible_mean": 1.1,
+  "D2_data_accessible_median": 1.0,
+  "D3_code_methods_available_mean": 1.1,
+  "D3_code_methods_available_median": 1.0,
+  "D4_environment_reconstructable_mean": 0.38,
+  "D4_environment_reconstructable_median": 0.0,
+  "D5_results_match_mean": 0.5,
+  "D5_results_match_median": 0.0,
+  "intramural_mean_pct": 48.7,
+  "intramural_median_pct": 50.0,
+  "extramural_mean_pct": 62.0,
+  "extramural_median_pct": 60.0,
+  "modality_breakdown": {
+    "genomics_omics": {
+      "n": 2,
+      "mean_pct": 45.0
+    },
+    "imaging": {
+      "n": 2,
+      "mean_pct": 40.0
+    },
+    "clinical_ehr": {
+      "n": 2,
+      "mean_pct": 40.0
+    },
+    "epidemiology": {
+      "n": 2,
+      "mean_pct": 60.0
+    },
+    "wet_lab": {
+      "n": 2,
+      "mean_pct": 91.6
+    }
+  },
+  "barriers": {
+    "D1_data_findable": {
+      "failure_count": 0,
+      "total_applicable": 10,
+      "failure_rate": 0.0
+    },
+    "D2_data_accessible": {
+      "failure_count": 3,
+      "total_applicable": 10,
+      "failure_rate": 30.0
+    },
+    "D3_code_methods_available": {
+      "failure_count": 3,
+      "total_applicable": 10,
+      "failure_rate": 30.0
+    },
+    "D4_environment_reconstructable": {
+      "failure_count": 5,
+      "total_applicable": 8,
+      "failure_rate": 62.5
+    },
+    "D5_results_match": {
+      "failure_count": 5,
+      "total_applicable": 8,
+      "failure_rate": 62.5
+    }
+  }
+}

@@ -1,0 +1,146 @@
+# NIH Reproducibility Study — Scoring Rubric
+# D1-D5 dimensions, 0-2 scale each
+
+dimensions:
+  D1_data_findable:
+    name: "Data Findable"
+    description: "Can the datasets used in the study be located from the paper?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not findable"
+        criteria:
+          - "No data availability statement"
+          - "No repository or accession numbers mentioned"
+          - "Only vague references ('data available upon request')"
+      1:
+        label: "Partially findable"
+        criteria:
+          - "Data availability statement exists but links are broken"
+          - "Repository mentioned but accession number missing or invalid"
+          - "Some datasets referenced, others missing"
+          - "Data described as 'available upon reasonable request'"
+      2:
+        label: "Fully findable"
+        criteria:
+          - "Clear data availability statement with working links"
+          - "Valid accession numbers for all datasets"
+          - "Repository and dataset identifiers unambiguous"
+
+  D2_data_accessible:
+    name: "Data Accessible"
+    description: "Can the datasets actually be downloaded without special access?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not accessible"
+        criteria:
+          - "Download fails or times out"
+          - "Repository returns 404 or access denied"
+          - "Data requires institutional credentials"
+          - "Data behind paywall with no public option"
+      1:
+        label: "Partially accessible"
+        criteria:
+          - "Requires free registration (e.g., GEO, TCGA open tier)"
+          - "Some files downloadable, others restricted"
+          - "Data available but format undocumented"
+          - "Supplementary tables accessible but raw data not"
+      2:
+        label: "Fully accessible"
+        criteria:
+          - "All datasets downloadable via direct HTTP/FTP"
+          - "No registration required beyond free public accounts"
+          - "File formats documented or self-describing"
+          - "Complete dataset including raw and processed data"
+
+  D3_code_methods_available:
+    name: "Code/Methods Available"
+    description: "Is the analysis code (or detailed protocol for wet-lab) available?"
+    max_score: 2
+    applies_to: ["computational", "wet_lab"]
+    levels:
+      0:
+        label: "Not available"
+        criteria:
+          - "No code repository linked"
+          - "No analysis scripts provided"
+          - "Methods section lacks detail for reproduction"
+          - "For wet-lab: no protocol, reagent sources, or catalog numbers"
+      1:
+        label: "Partially available"
+        criteria:
+          - "Code repository exists but incomplete (missing key scripts)"
+          - "Pseudocode or high-level description only"
+          - "Key parameters or thresholds not specified"
+          - "For wet-lab: protocol exists but missing critical reagent details"
+      2:
+        label: "Fully available"
+        criteria:
+          - "Complete code repository with all analysis scripts"
+          - "README with execution instructions"
+          - "Parameters and thresholds documented"
+          - "For wet-lab: detailed protocol with catalog numbers, concentrations, timing"
+
+  D4_environment_reconstructable:
+    name: "Environment Reconstructable"
+    description: "Can the computational environment be rebuilt from provided specs?"
+    max_score: 2
+    applies_to: ["computational"]  # N/A for wet-lab
+    levels:
+      0:
+        label: "Cannot reconstruct"
+        criteria:
+          - "No dependency specification (no requirements.txt, environment.yml, Dockerfile)"
+          - "Software versions not mentioned"
+          - "Build fails with unresolvable errors"
+      1:
+        label: "Reconstructable with fixes"
+        criteria:
+          - "Dependency file exists but build fails; fixable with manual edits"
+          - "Some version pins missing, requiring guesswork"
+          - "Docker image referenced but not available; Dockerfile works"
+          - "Minor conflicts resolvable in <30 minutes"
+      2:
+        label: "Clean reconstruction"
+        criteria:
+          - "Environment builds from spec without modification"
+          - "All dependencies pinned to specific versions"
+          - "Docker image available and pulls successfully"
+          - "Conda/pip install completes without conflicts"
+
+  D5_results_match:
+    name: "Results Match"
+    description: "Do re-executed results match the published findings?"
+    max_score: 2
+    applies_to: ["computational"]  # N/A for wet-lab
+    levels:
+      0:
+        label: "No match"
+        criteria:
+          - "Pipeline fails to produce output"
+          - "Results contradict published findings"
+          - "Different direction of effect or conclusion"
+          - "Output format incomparable to published results"
+      1:
+        label: "Qualitative match"
+        criteria:
+          - "Same direction of effect but magnitude differs >5%"
+          - "Figures show same general pattern but differ in detail"
+          - "Key statistics in same ballpark but outside tolerance"
+          - "Most results match but 1-2 key findings differ"
+      2:
+        label: "Quantitative match"
+        criteria:
+          - "Numerical results within 5% relative difference"
+          - "Figures visually identical or near-identical"
+          - "All key statistics (p-values, effect sizes, CIs) match"
+          - "Conclusions identical to published paper"
+
+# Scoring rules
+scoring:
+  computational_max: 10   # D1(2) + D2(2) + D3(2) + D4(2) + D5(2)
+  wet_lab_max: 6          # D1(2) + D2(2) + D3(2), D4/D5 = N/A
+  wet_lab_na_dimensions: ["D4_environment_reconstructable", "D5_results_match"]

@@ -1,0 +1,42 @@
+{
+  "url_checks": [],
+  "download_attempts": [
+    {
+      "repo": "GEO",
+      "accession": "GSE308855",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloadable files found",
+      "requires_auth": false
+    },
+    {
+      "repo": "GEO",
+      "accession": "GSE317298",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloadable files found",
+      "requires_auth": false
+    },
+    {
+      "repo": "SRA",
+      "accession": "PRJNA1402948",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for sra",
+      "requires_auth": false
+    },
+    {
+      "repo": "sra",
+      "accession": "PRJNA",
+      "success": false,
+      "file_count": 0,
+      "size_bytes": 0,
+      "error": "No downloader implemented for sra",
+      "requires_auth": false
+    }
+  ],
+  "code_checks": []
+}

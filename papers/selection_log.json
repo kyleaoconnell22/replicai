@@ -1,0 +1,218 @@
+{
+  "selection_timestamp": "2026-04-09T12:00:00Z",
+  "seed": 42,
+  "pubmed_date_range": "2026/01/01 to 2026/04/09",
+  "selection_criteria": "5 intramural + 5 extramural, 1 per (modality x funding_type), non-dbGaP, PMC preferred",
+
+  "selected": [
+    {
+      "paper_id": "01",
+      "pmid": "41610471",
+      "doi": "10.1016/j.neo.2026.101275",
+      "pmc": "PMC12874334",
+      "title": "Multi-omics profiling reveals microenvironmental remodeling as a key driver of house dust mite-induced lung cancer progression",
+      "journal": "Neoplasia",
+      "funding_type": "intramural",
+      "modality": "genomics_omics",
+      "is_computational": true,
+      "rationale": "WGS + RNA-seq + DNA methylation profiling. NIH intramural (UCSD/NIH). PMC available. Multi-omics computational pipeline."
+    },
+    {
+      "paper_id": "02",
+      "pmid": "41944570",
+      "doi": "10.1002/sim.70534",
+      "pmc": "PMC13055433",
+      "title": "Score Matching for Differential Abundance Testing of Compositional High-Throughput Sequencing Data (cosmoDA)",
+      "journal": "Statistics in Medicine",
+      "funding_type": "extramural",
+      "modality": "genomics_omics",
+      "is_computational": true,
+      "rationale": "Explicit GitHub repo (github.com/bio-datascience/cosmoDA). Methods paper for scRNA-seq + microbiome. PMC available. Strong code audit target."
+    },
+    {
+      "paper_id": "03",
+      "pmid": "41483724",
+      "doi": "10.1016/j.neurobiolaging.2025.12.006",
+      "pmc": "PMC12951793",
+      "title": "Regional growth rates of white matter hyperintensities are associated with beta-amyloid burden",
+      "journal": "Neurobiology of Aging",
+      "funding_type": "intramural",
+      "modality": "imaging",
+      "is_computational": true,
+      "rationale": "Uses 3 PUBLIC datasets (ADNI, AIBL, OASIS3) with harmonized centiloid estimates. MRI + PET imaging. Linear mixed effects models. PMC available."
+    },
+    {
+      "paper_id": "04",
+      "pmid": "41578418",
+      "doi": "10.1002/mrm.70258",
+      "pmc": "PMC12962220",
+      "title": "Spatial Image Gradient Estimation From the Diffusion MRI Profile",
+      "journal": "Magnetic Resonance in Medicine",
+      "funding_type": "extramural",
+      "modality": "imaging",
+      "is_computational": true,
+      "rationale": "Uses PUBLIC Human Connectome Project data + authors made own stimulated-echo data publicly available. dMRI computational method. PMC available."
+    },
+    {
+      "paper_id": "05",
+      "pmid": "41349930",
+      "doi": "10.1016/j.jpeds.2025.114933",
+      "pmc": "PMC13056250",
+      "title": "Body Composition and Fat Deposition in Children with Cushing Disease and Associations with Cardiometabolic Risk Factors",
+      "journal": "Journal of Pediatrics",
+      "funding_type": "intramural",
+      "modality": "clinical_ehr",
+      "is_computational": true,
+      "rationale": "NICHD intramural (Bethesda). Retrospective cohort with DXA. Has ClinicalTrials.gov IDs (NCT00001595, NCT00001723, NCT00001522). Tests data sharing from NIH clinical protocols."
+    },
+    {
+      "paper_id": "06",
+      "pmid": "41840339",
+      "doi": "10.1007/s11606-026-10356-z",
+      "pmc": "PMC13020675",
+      "title": "Pharmacist-Led Taper with Brief Mindfulness-Informed CBT for Benzodiazepine Deprescribing in Older Adults: A Pilot Trial",
+      "journal": "Journal of General Internal Medicine",
+      "funding_type": "extramural",
+      "modality": "clinical_ehr",
+      "is_computational": true,
+      "rationale": "Registered trial NCT06119308. U Pittsburgh. PROMIS outcome measures (standardized). Logistic regression analysis. PMC available."
+    },
+    {
+      "paper_id": "07",
+      "pmid": "40461740",
+      "doi": "10.1007/s11606-025-09631-2",
+      "pmc": "PMC12332972",
+      "title": "Patient-Clinician Sex and Race/Ethnicity Concordance and Adherence to Preventive Services Guidelines: MEPS 2018-2020",
+      "journal": "Journal of General Internal Medicine",
+      "funding_type": "intramural",
+      "modality": "epidemiology",
+      "is_computational": true,
+      "rationale": "NIMHD + NHLBI intramural. Uses PUBLIC MEPS data (ahrq.gov). Multivariable logistic regression. Excellent audit target — public data + statistical analysis."
+    },
+    {
+      "paper_id": "08",
+      "pmid": "41917024",
+      "doi": "10.1038/s41467-026-71193-6",
+      "pmc": null,
+      "title": "The global phylogeography of rapidly expanding multidrug resistant Ural lineage 4.2 Mycobacterium tuberculosis",
+      "journal": "Nature Communications",
+      "funding_type": "extramural",
+      "modality": "epidemiology",
+      "is_computational": true,
+      "rationale": "Uses ~200,000 PUBLIC whole genome sequences from large surveillance dataset. Phylogeographic analysis. Yale SPH. Nat Commun open access."
+    },
+    {
+      "paper_id": "09",
+      "pmid": "41354339",
+      "doi": "10.1016/j.jbc.2025.111009",
+      "pmc": "PMC12810550",
+      "title": "Three mammalian VDAC isoforms distinctly regulate mitochondrial function and proteome to maintain cell metabolism",
+      "journal": "Journal of Biological Chemistry",
+      "funding_type": "intramural",
+      "modality": "wet_lab",
+      "is_computational": false,
+      "rationale": "NICHD intramural (Bethesda). CRISPR KO + comparative proteomics + metabolic assays. Wet-lab — scored D1-D3 only. Tests protocol/data sharing from NIH labs."
+    },
+    {
+      "paper_id": "10",
+      "pmid": "41676480",
+      "doi": "10.1101/2024.10.03.616268",
+      "pmc": "PMC12889455",
+      "title": "Nuclear Histone 3 Post-Translational Modification Profiling in Whole Cells using Spectral Flow Cytometry (EpiFlow)",
+      "journal": "bioRxiv",
+      "funding_type": "extramural",
+      "modality": "wet_lab",
+      "is_computational": false,
+      "rationale": "Explicit open-access GitHub repository with protocols and analysis workflows. Flow cytometry method. Strong reproducibility commitment in abstract."
+    }
+  ],
+
+  "alternates": [
+    {
+      "pmid": "41937210",
+      "doi": "10.1186/s13059-026-04061-7",
+      "title": "Integrative single-nucleus multiomic atlas of the human left ventricle",
+      "journal": "Genome Biology",
+      "modality": "genomics_omics",
+      "rationale": "Massive scRNA+scATAC atlas from 299 donors. U Penn. Alternate for genomics."
+    },
+    {
+      "pmid": "41882174",
+      "doi": "10.1038/s41551-026-01637-3",
+      "title": "A generalizable deep learning system for cardiac MRI",
+      "journal": "Nature Biomedical Engineering",
+      "modality": "imaging",
+      "rationale": "Foundational DL model. Stanford/UPenn. Multi-institution. Alternate for imaging."
+    },
+    {
+      "pmid": "41903051",
+      "doi": "10.1007/s40263-026-01286-9",
+      "title": "Comparative Mortality Risk of SGAs in Alzheimer's Disease (Truveta EHR)",
+      "journal": "CNS Drugs",
+      "modality": "clinical_ehr",
+      "rationale": "Uses Truveta EHR platform. Causal ML. Alternate for clinical."
+    },
+    {
+      "pmid": "41802821",
+      "doi": "10.1136/bmjgh-2025-021747",
+      "title": "Country-specific estimates of misclassification rates of CCVA algorithms",
+      "journal": "BMJ Global Health",
+      "modality": "epidemiology",
+      "rationale": "Open-source R package on GitHub + CRAN. CHAMPS data. Alternate for epi."
+    },
+    {
+      "pmid": "41549311",
+      "doi": "10.1186/s13395-025-00409-y",
+      "title": "ASB5 is a specific marker for muscle satellite cells",
+      "journal": "Skeletal Muscle",
+      "modality": "wet_lab",
+      "rationale": "CRISPR KO, uses public scRNA-seq (Tabula Muris + GSE150366). Alternate for wet-lab."
+    }
+  ],
+
+  "controls": {
+    "positive_controls": [
+      {
+        "pmid": "38666213",
+        "doi": "10.1093/nargab/lqae031",
+        "title": "Scalable and efficient DNA sequencing analysis on different compute infrastructures aiding variant discovery (nf-core/sarek 3)",
+        "journal": "NAR Genomics and Bioinformatics",
+        "year": 2024,
+        "rationale": "Gold standard for reproducible bioinformatics. nf-core pipeline with Docker/Singularity containers, CI/CD testing, public test data, version-pinned dependencies. Explicitly designed for reproducibility. Expected score: 9-10/10.",
+        "expected_score": "9-10/10",
+        "why_positive": "nf-core community gold standard — Docker containers, CI/CD, public test data, pinned versions, explicit reproducibility mandate"
+      },
+      {
+        "label": "cosmoDA validation",
+        "pmid": "41944570",
+        "rationale": "Our own study paper #02 has an explicit GitHub repo and is a methods paper. Can serve as secondary positive control for the code-availability dimensions. Expected D3: 2, D4: likely 2."
+      }
+    ],
+    "negative_controls": [
+      {
+        "label": "RP:CB — Sugimura et al. 2010 (tumor-penetrating peptide)",
+        "original_doi": "10.1126/science.1183057",
+        "replication_doi": "10.7554/eLife.17584",
+        "year": 2010,
+        "rationale": "Declared irreproducible by the Reproducibility Project: Cancer Biology. Ruoslahti lab, Sanford Burnham Prebys. The replication attempt could not reproduce the key finding. Expected score: 0-3/10.",
+        "expected_score": "0-3/10",
+        "why_negative": "Only paper formally declared irreproducible by RP:CB. Missing data, protocols, statistical code."
+      },
+      {
+        "label": "RP:CB — aggregate finding",
+        "source": "eLife Reproducibility Project: Cancer Biology collection",
+        "url": "https://elifesciences.org/collections/9b1e83d1/reproducibility-project-cancer-biology",
+        "rationale": "Across 23 papers: raw data publicly accessible for just 2% of experiments. 27% reported only representative images. Use any RP:CB original paper as negative control — most lacked data, code, and key statistics.",
+        "expected_score": "1-4/10"
+      }
+    ],
+    "notes_for_manuscript": [
+      "Positive controls validate that the pipeline can recognize truly reproducible work (calibration ceiling).",
+      "Negative controls validate that the pipeline correctly identifies known irreproducibility (calibration floor).",
+      "The nf-core/sarek paper (PMID 38666213) is ideal because it was designed for reproducibility: Docker containers, CI/CD, public test data, pinned dependencies. It represents the gold standard of what NIH-funded computational research SHOULD look like.",
+      "The RP:CB papers are ideal negatives because they are the most thoroughly documented cases of irreproducibility in biomedical research, with specific failure modes catalogued by eLife.",
+      "Inter-rater reliability: Kyle will manually score 3 of the 10 study papers + 1 positive control to compute Cohen's kappa vs AI scores.",
+      "Report controls in Supplementary Table: full D1-D5 breakdown for each control paper, with narrative explaining why score matches/differs from expectation."
+    ]
+  }
+}

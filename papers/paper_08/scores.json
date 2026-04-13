@@ -1,0 +1,74 @@
+{
+  "pmid": "41917024",
+  "doi": "10.1038/s41467-026-71193-6",
+  "modality": "epidemiology",
+  "funding_type": "extramural",
+  "is_computational": true,
+  "dimensions": {
+    "D1_data_findable": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "5,909 ENA/SRA run accessions provided in Supplementary Data 1 CSV. Full pipeline described: BWA-MEM\u2192GATK\u2192IQ-TREE\u2192BactDating. All software open source.",
+      "evidence": [
+        "Supplementary Data 1: 5909 accessions (ERR: 3036, SRR: 2794, DRR: 79)",
+        "67 countries represented",
+        "ENA query date: 18 Feb 2024"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D2_data_accessible": {
+      "score": 2,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All sequences available from ENA (European Nucleotide Archive). Supplementary CSV with accessions downloaded and verified.",
+      "evidence": [
+        "ENA: public, no registration required",
+        "Supplementary CSV: saved to paper_08/data/"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D3_code_methods_available": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Detailed methods describe 11-step pipeline with specific tools and parameters. But NO code repository, no scripts, no config files shared. Prior 2024 paper by same group has GitHub (mel-hc/RecentRapidExpansion) but this 2026 paper does not.",
+      "evidence": [
+        "No GitHub repo",
+        "No code availability statement in paper",
+        "Pipeline: BWA-MEM\u2192GATK\u2192IQ-TREE\u2192BactDating\u2192SAASI\u2192treestructure",
+        "All tools open source with versions mentioned"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D4_environment_reconstructable": {
+      "score": 1,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "All tools are open source and installable (BWA, GATK, IQ-TREE, R packages). But no environment spec file, no Docker, no conda config. Would need to reconstruct from methods text.",
+      "evidence": [
+        "Tools: BWA-MEM, SAMtools, GATK, IQ-TREE 2, BactDating (R)",
+        "No requirements.txt/environment.yml/Dockerfile"
+      ],
+      "agent_confidence": 0.95
+    },
+    "D5_results_match": {
+      "score": 0,
+      "max_score": 2,
+      "applicable": true,
+      "justification": "Pipeline failed: no_code",
+      "evidence": [
+        "exit_code=-1",
+        "outputs=0"
+      ],
+      "agent_confidence": 0.9
+    }
+  },
+  "total_score": 6,
+  "max_possible_score": 10,
+  "reproducibility_percentage": 60.0,
+  "audit_timestamp": "2026-04-09T14:00:31.470733+00:00",
+  "audit_duration_minutes": 0.1,
+  "human_override": true,
+  "notes": ""
+}

@@ -1,0 +1,12 @@
+{
+  "pmid": "41354339",
+  "doi": "10.1016/j.jbc.2025.111009",
+  "pmc_id": "PMC12810550",
+  "title": "Three mammalian VDAC isoforms distinctly regulate mitochondrial function and proteome to maintain cell metabolism",
+  "journal": "Journal of Biological Chemistry",
+  "funding_type": "intramural",
+  "modality": "wet_lab",
+  "modality_label": "Wet-Lab/Assay",
+  "is_computational": false,
+  "selection_reason": "NICHD intramural (Bethesda). CRISPR KO + comparative proteomics + metabolic assays. Wet-lab -- scored D1-D3 only. Tests protocol/data sharing from NIH labs."
+}
